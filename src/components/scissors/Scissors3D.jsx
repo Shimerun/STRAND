@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Canvas, useThree } from '@react-three/fiber';
 import { ACESFilmicToneMapping } from 'three';
+import ContextWatch from '../WebGLContextWatch.jsx';
 import { CAMERA, DESKTOP_MIN_PX } from './pose.js';
 import Shears, { CONFIG } from './Shears.jsx';
 import { SHEET_Z } from './sheet.js';
@@ -22,23 +23,6 @@ function median(values) {
   const sorted = [...values].sort((a, b) => a - b);
   const mid = Math.floor(sorted.length / 2);
   return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
-}
-
-// A lost WebGL context hands over to the 2D fallback.
-function ContextWatch({ onLost }) {
-  const gl = useThree((state) => state.gl);
-
-  useEffect(() => {
-    const canvas = gl.domElement;
-    const handleLost = (event) => {
-      event.preventDefault();
-      onLost();
-    };
-    canvas.addEventListener('webglcontextlost', handleLost);
-    return () => canvas.removeEventListener('webglcontextlost', handleLost);
-  }, [gl, onLost]);
-
-  return null;
 }
 
 // Mounts once the model has loaded: forces PROBE.frames renders and calls onSlow when the median

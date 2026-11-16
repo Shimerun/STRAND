@@ -1,7 +1,6 @@
 import { site } from '../../data/site.js';
 import { useBooking } from '../../lib/bookingContext.jsx';
-import { formatDuration, formatPrice } from '../../lib/format.js';
-import { isFromPrice, minPrice } from '../../lib/pricing.js';
+import { formatDuration, formatPriceRange } from '../../lib/format.js';
 import { EVENTS } from '../../lib/track.js';
 import ArrowIcon from '../ArrowIcon.jsx';
 import Button from '../Button.jsx';
@@ -48,7 +47,7 @@ export default function PriceMenu({ services }) {
                 </span>
               </span>
               <span className="flex shrink-0 items-center gap-4 pt-0.5">
-                <span className="text-sm font-bold tabular-nums">{formatPrice(minPrice(service), { from: isFromPrice(service) })}</span>
+                <span className="text-sm font-bold tabular-nums">{formatPriceRange(service.prices, { from: service.from === true })}</span>
                 <PlusIcon />
               </span>
             </summary>

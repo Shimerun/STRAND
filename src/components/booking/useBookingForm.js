@@ -14,7 +14,7 @@ const NO_DATES = new Set();
 
 export function useBookingForm(availability) {
   const { selection, select } = useBooking();
-  const [dates] = useState(() => bookingDates());
+  const [dates, setDates] = useState(bookingDates);
   const [values, setValues] = useState({ name: '', phone: '', date: dates[0] ?? '', time: '', addons: [], comment: '', website: '' });
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle'); // idle | sending | success | error
@@ -40,6 +40,18 @@ export function useBookingForm(availability) {
   const price = visitPrice(extras.services, barber, extras.candidates);
   // A time that is no longer free (refetch, another barber or service) counts as not chosen.
   const time = times.includes(values.time) ? values.time : '';
+
+  // A tab left open past midnight keeps yesterday in the list; refresh it (and drop a now-stale date) on return.
+  useEffect(() => {
+    const refresh = () => {
+      if (document.visibilityState !== 'visible') return;
+      const next = bookingDates();
+      setDates(next);
+      setValues((prev) => (next.includes(prev.date) ? prev : { ...prev, date: next[0] ?? '', time: '' }));
+    };
+    document.addEventListener('visibilitychange', refresh);
+    return () => document.removeEventListener('visibilitychange', refresh);
+  }, []);
 
   useEffect(() => {
     if (!focusRequest) return;

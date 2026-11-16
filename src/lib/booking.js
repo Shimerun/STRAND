@@ -44,20 +44,22 @@ function toBusyItem(item) {
   return { date: item.date, time: item.time, blocks: Number(item.blocks) || 1, barber: item.barber };
 }
 
+function get(action, params = {}) {
+  const url = new URL(ENDPOINT);
+  url.search = new URLSearchParams({ action, ...params }).toString();
+  return request(url, { method: 'GET' }, FETCH_TIMEOUT_MS);
+}
+
 export async function fetchBusy({ from, to }) {
   if (!ENDPOINT) return [];
-  const url = new URL(ENDPOINT);
-  url.search = new URLSearchParams({ action: 'busy', from, to }).toString();
-  const json = await request(url, { method: 'GET' }, FETCH_TIMEOUT_MS);
+  const json = await get('busy', { from, to });
   return Array.isArray(json.busy) ? json.busy.map(toBusyItem).filter(Boolean) : [];
 }
 
 /** Prices from the "Ціни" sheet: { serviceId: { barberSlug: price } }, or null without an endpoint. */
 export async function fetchPrices() {
   if (!ENDPOINT) return null;
-  const url = new URL(ENDPOINT);
-  url.search = new URLSearchParams({ action: 'prices' }).toString();
-  const json = await request(url, { method: 'GET' }, FETCH_TIMEOUT_MS);
+  const json = await get('prices');
   return json.prices && typeof json.prices === 'object' ? json.prices : null;
 }
 
@@ -84,9 +86,7 @@ function toReview(item) {
 /** Google reviews through the web app: { rating, count, url, reviews }, or null without an endpoint. */
 export async function fetchReviews() {
   if (!ENDPOINT) return null;
-  const url = new URL(ENDPOINT);
-  url.search = new URLSearchParams({ action: 'reviews' }).toString();
-  const json = await request(url, { method: 'GET' }, FETCH_TIMEOUT_MS);
+  const json = await get('reviews');
   const reviews = Array.isArray(json.reviews) ? json.reviews.map(toReview).filter(Boolean) : [];
   const rating = Number(json.rating);
   if (!reviews.length || !(rating > 0)) return null;

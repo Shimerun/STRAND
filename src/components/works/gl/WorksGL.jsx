@@ -1,6 +1,7 @@
 import { Suspense, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import ContextWatch from '../../WebGLContextWatch.jsx';
 import { useScroll, useVelocity } from 'framer-motion';
 import { assetUrl } from '../../../lib/assetUrl.js';
 import WorkPlane from './WorkPlane.jsx';
@@ -63,23 +64,6 @@ function Ticker({ running }) {
       cancelAnimationFrame(frame);
     };
   }, [running, invalidate, scrollY]);
-
-  return null;
-}
-
-// A lost WebGL context hands the photos back to the DOM.
-function ContextWatch({ onLost }) {
-  const gl = useThree((state) => state.gl);
-
-  useEffect(() => {
-    const canvas = gl.domElement;
-    const handleLost = (event) => {
-      event.preventDefault();
-      onLost();
-    };
-    canvas.addEventListener('webglcontextlost', handleLost);
-    return () => canvas.removeEventListener('webglcontextlost', handleLost);
-  }, [gl, onLost]);
 
   return null;
 }

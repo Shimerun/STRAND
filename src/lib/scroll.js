@@ -13,10 +13,6 @@ export function setLenis(instance, wake = null) {
   wakeLenis = wake;
 }
 
-export function getLenis() {
-  return lenis;
-}
-
 export function prefersReducedMotion() {
   return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }

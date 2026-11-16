@@ -49,6 +49,8 @@
     color-scheme: dark;
     background-color: theme('colors.bg');
     -webkit-text-size-adjust: 100%;
+    /* The cursor's dot-trail canvas (clip-path only hides its pixels) must not widen the page. */
+    overflow-x: hidden;
   }
 
   body {
@@ -174,14 +176,17 @@ main {
   }
 }
 
-/* Services: the concrete slab the cards are cut from, a shade lighter than the band, with a fine speckle. */
-.slab {
-  background-color: color-mix(in srgb, theme('colors.surface'), theme('colors.concrete') 10%);
-  background-image:
-    radial-gradient(rgb(242 242 242 / 0.06) 1px, transparent 1.2px),
-    radial-gradient(rgb(0 0 0 / 0.35) 1px, transparent 1.2px);
-  background-size: 5px 5px, 7px 7px;
-  background-position: 0 0, 2px 3px;
+/* Footer stencil: a sliver of paper flies off the cut; StencilBand.jsx sets where to and how far it turns. */
+.stencil-chip {
+  opacity: 0.9;
+  animation: stencil-chip 0.8s ease-out forwards;
+}
+
+@keyframes stencil-chip {
+  to {
+    transform: translate(var(--chip-x), var(--chip-y)) rotate(var(--chip-turn));
+    opacity: 0;
+  }
 }
 
 /* Section bands: a soft pool of light on the wall, like the strip lamps over the chairs, alternating sides down
@@ -332,30 +337,9 @@ main {
   }
 }
 
-/* Marquee: every other word drawn as an outline. */
-.marquee-outline {
-  color: transparent;
-  -webkit-text-stroke: 1px theme('colors.concrete');
-}
-
-/* ScrollScale: comb ticks, short every 8px and long every 40px, on a hairline axis. */
-.comb-ticks {
-  background-image:
-    linear-gradient(theme('colors.line'), theme('colors.line')),
-    linear-gradient(to bottom, theme('colors.concrete') 1px, transparent 1px),
-    linear-gradient(to bottom, theme('colors.concrete') 1px, transparent 1px);
-  background-size: 1px 100%, 6px 8px, 12px 40px;
-  background-repeat: no-repeat, repeat-y, repeat-y;
-}
-
 /* Ticket: tear line between the receipt and its stub. */
 .cut-perforation {
   background-image: repeating-linear-gradient(to right, theme('colors.concrete') 0 6px, transparent 6px 11px);
-}
-
-/* Hero cut: dashed "cut here" guide along the path of the shears. */
-.cut-guide {
-  background-image: repeating-linear-gradient(to left, theme('colors.text') 0 8px, transparent 8px 14px);
 }
 
 /* CutReveal: dashed cut line, 6px on / 8px off. */

@@ -1,9 +1,8 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { site } from '../../data/site.js';
 import { useBooking } from '../../lib/bookingContext.jsx';
-import { formatDuration, formatPrice } from '../../lib/format.js';
+import { formatDuration, formatPriceRange } from '../../lib/format.js';
 import { hoverLift } from '../../lib/motion.js';
-import { isFromPrice, minPrice } from '../../lib/pricing.js';
 import { EVENTS } from '../../lib/track.js';
 import ArrowIcon from '../ArrowIcon.jsx';
 import Button from '../Button.jsx';
@@ -44,7 +43,7 @@ export default function Services() {
       <dl className="mt-auto flex flex-wrap items-end gap-x-8 gap-y-4 pt-6">
         <div>
           <dt className={LABEL}>{labels.price}</dt>
-          <dd className="mt-2 text-2xl font-extrabold leading-none">{formatPrice(minPrice(service), { from: isFromPrice(service) })}</dd>
+          <dd className="mt-2 text-2xl font-extrabold leading-none">{formatPriceRange(service.prices, { from: service.from === true })}</dd>
         </div>
         <div>
           <dt className={LABEL}>{labels.duration}</dt>

@@ -31,7 +31,8 @@ export function fullDates({ dates, durationMin, barberSlug, busy, now = kyivNow(
 
 export function freeTimes({ dateISO, durationMin, barberSlug, busy, now = kyivNow() }) {
   const day = site.hours[weekdayOf(dateISO)];
-  if (!day) return [];
+  // A past date (tab left open past midnight) is never bookable; the server rejects it too.
+  if (!day || dateISO < now.dateISO) return [];
 
   const length = blocksFor(durationMin) * slotMinutes;
   const close = toMinutes(day.close);

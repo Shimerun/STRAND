@@ -12,7 +12,6 @@ import Hero from './components/hero/Hero.jsx';
 import Intro from './components/Intro.jsx';
 import MobileBar from './components/MobileBar.jsx';
 import ScissorsLayer from './components/scissors/ScissorsLayer.jsx';
-import ScrollScale from './components/ScrollScale.jsx';
 import ScrollWeight from './components/ScrollWeight.jsx';
 import Reviews from './components/reviews/Reviews.jsx';
 import Services from './components/services/Services.jsx';
@@ -100,11 +99,6 @@ export default function App() {
       {showScissors && (
         <ErrorBoundary>
           <ScissorsLayer />
-        </ErrorBoundary>
-      )}
-      {showScissors && (
-        <ErrorBoundary>
-          <ScrollScale />
         </ErrorBoundary>
       )}
       {showCursor && (

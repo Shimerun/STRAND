@@ -136,8 +136,3 @@ export function cutSoFar(geometry, cutEnd) {
   const inside = geometry.points.filter((point) => point.x < edge.x && point.x > cutEnd.x);
   return [edge, ...inside, cutEnd];
 }
-
-/** SVG path of the whole line. */
-export function cutPath(geometry) {
-  return geometry.points.map((point, i) => `${i ? 'L' : 'M'}${point.x.toFixed(1)} ${point.y.toFixed(1)}`).join(' ');
-}

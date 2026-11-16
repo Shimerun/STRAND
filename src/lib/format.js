@@ -27,6 +27,16 @@ export function formatPrice(n, { from = false } = {}) {
   return from ? `${site.ui.services.from}${NBSP}${price}` : price;
 }
 
+// A service's price across barbers: "400–1 000 ₴", or one price when they all charge the same.
+export function formatPriceRange(prices, { from = false } = {}) {
+  const values = Object.values(prices);
+  const min = Math.min(...values);
+  const max = Math.max(...values);
+  if (min === max) return formatPrice(min, { from });
+  const range = `${priceFormatter.format(min)}–${priceFormatter.format(max)}${NBSP}${units.currency}`;
+  return from ? `${site.ui.services.from}${NBSP}${range}` : range;
+}
+
 const ratingFormatter = new Intl.NumberFormat('uk-UA', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 export function formatRating(n) {
@@ -41,14 +51,9 @@ export function formatDate(iso) {
 }
 
 const weekdayFormatter = new Intl.DateTimeFormat('uk-UA', { weekday: 'short', timeZone: 'UTC' });
-const dayMonthFormatter = new Intl.DateTimeFormat('uk-UA', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 
 export function formatWeekday(iso) {
   return weekdayFormatter.format(new Date(iso));
-}
-
-export function formatDayMonth(iso) {
-  return dayMonthFormatter.format(new Date(iso));
 }
 
 const monthFormatter = new Intl.DateTimeFormat('uk-UA', { month: 'long', year: 'numeric', timeZone: 'UTC' });

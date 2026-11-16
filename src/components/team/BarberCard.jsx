@@ -7,7 +7,7 @@ import Img from '../Img.jsx';
 import InstagramIcon from '../InstagramIcon.jsx';
 import Reveal from '../Reveal.jsx';
 import StarIcon from '../StarIcon.jsx';
-import { barberPhoto, PHOTO_RADIUS, PHOTO_TRANSITION, photoLayoutId } from './photo.js';
+import { barberPhoto, initials, PHOTO_RADIUS, PHOTO_TRANSITION, photoLayoutId } from './photo.js';
 import WorksOrbit from './WorksOrbit.jsx';
 
 // The name button stretches over the whole card and opens the barber's profile, into which the photo morphs
@@ -33,7 +33,19 @@ export default function BarberCard({ barber, index, onOpen }) {
           style={{ borderRadius: PHOTO_RADIUS }}
           className="overflow-hidden border border-line bg-surface"
         >
-          <Img src={barberPhoto(slug)} alt={name} width={800} height={1000} className="aspect-[4/5] w-full object-cover" />
+          <Img
+            src={barberPhoto(slug)}
+            alt={name}
+            width={800}
+            height={1000}
+            className="aspect-[4/5] w-full object-cover"
+            fallback={
+              // The name is right under the card, so the monogram is decoration.
+              <span aria-hidden="true" className="flex aspect-[4/5] w-full items-center justify-center text-6xl font-extrabold text-concrete">
+                {initials(name)}
+              </span>
+            }
+          />
         </motion.div>
         {/* Says the card opens: touch screens have no hover to hint it. */}
         <span

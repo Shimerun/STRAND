@@ -22,7 +22,8 @@ export default function Footer() {
             <a
               href={`tel:${site.phone}`}
               onClick={() => track(EVENTS.callClick, { where: 'footer' })}
-              className="inline-block text-text transition-colors duration-300 hover:text-concrete"
+              // The before: box stretches the tap target to 44px without moving the text.
+              className="relative inline-block text-text transition-colors duration-300 before:absolute before:inset-x-0 before:-inset-y-3 hover:text-concrete"
             >
               {site.phoneDisplay}
             </a>

@@ -29,8 +29,8 @@ export const site = {
     about: "/images/about.webp",
     facade: "/images/facade.webp",
     interior: ["/images/interior-1.webp", "/images/interior-2.webp", "/images/interior-3.webp", "/images/interior-4.webp"],
-    logo: null, // TODO: a transparent SVG/PNG; LOGO.webp is an opaque square, so the text wordmark stays
-    og: "/images/hero.webp", // TODO: a 1200x630 JPG previews best in messengers and Facebook
+    logo: null, // the Montserrat text wordmark (Logo.jsx); an image path here would replace it
+    og: "/images/og.jpg", // 1200x630 link-preview card: logo, tagline, address over the hero photo
     // Booking form thumbnails by service id: per barber slug and/or `all`.
     // A barber without an own photo gets `all`, then another barber's photo of the same service.
     services: {
@@ -61,7 +61,7 @@ export const site = {
       styling: { all: "/images/services/styling.webp" }
       // TODO: "scalp-care" (Nevitaly) has no photo yet
     },
-    favicon: "/images/logo.webp"
+    favicon: "/images/favicon.webp" // LOGO.webp at 192px
   },
   seo: {
     title: "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
@@ -70,8 +70,7 @@ export const site = {
   amenities: ["Безкоштовний Wi-Fi", "Громадська парковка", "Кондиціонер", "Безкоштовні напої", "Кавоварка", "Підходить для дітей", "Доступно для людей з інвалідністю"],
   about: [
     "STRAND Barbershop — простір чоловічого стилю, де бездоганний сервіс поєднується з майстерністю та увагою до деталей.",
-    "Назва походить від англійського strand — «пасмо волосся». Це символ професіоналізму, точності та поваги до кожної деталі: з одного пасма починається новий образ, а з майстерності барбера — впевненість у собі.",
-    "Ми дбаємо про комфортну атмосферу, стерильність інструментів і професійну косметику від перевірених світових брендів. Кожен візит — це персональний підхід і консультація."
+    "Назва походить від англійського strand — «пасмо волосся»: з одного пасма починається новий образ. Ми дбаємо про стерильність інструментів і професійну косметику від перевірених світових брендів. Кожен візит — це персональний підхід і консультація."
   ],
   // featured: shown as a large card in Services (the cuts); the rest make up the compact price menu below them.
   services: [
@@ -168,7 +167,6 @@ export const site = {
     works: { prev: "Попереднє фото", next: "Наступне фото", showAll: "Показати всі роботи" },
     brand: { sub: "Barbershop" },
     reviews: {
-      verified: ["перевірений відгук", "перевірені відгуки", "перевірених відгуків"],
       count: ["відгук", "відгуки", "відгуків"],
       onGoogle: "у Google",
       googleMaps: "Google Maps", // Google's attribution: keep as is, never translate
@@ -222,7 +220,7 @@ export const site = {
         taken: "Цей час щойно зайняли. Список оновлено — оберіть інший.",
         loadFailed: "Не вдалося перевірити вільний час. Ви можете надіслати заявку — ми підтвердимо її по телефону."
       },
-      success: "Дякуємо! Ми зателефонуємо для підтвердження",
+      success: "Дякуємо! Час за вами — ми зателефонуємо, щоб підтвердити запис",
       errorText: "Не вдалося надіслати заявку. Зателефонуйте нам:"
     }
   }

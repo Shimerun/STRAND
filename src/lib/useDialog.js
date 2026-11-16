@@ -8,7 +8,7 @@ const FOCUSABLE = 'a[href], button:not([disabled])';
  * (or the root), keeps Tab inside, closes on Escape and hands focus back to the element that opened it.
  * Returns the keydown handler for the root.
  */
-export function useDialog(rootRef, initialRef, onClose) {
+export function useDialog(rootRef, initialRef, onClose, { restoreFocus = true } = {}) {
   // Captured at first render: under StrictMode the effect re-runs after focus has already moved.
   const [opener] = useState(() => document.activeElement);
 
@@ -17,9 +17,9 @@ export function useDialog(rootRef, initialRef, onClose) {
     (initialRef?.current ?? rootRef.current)?.focus();
     return () => {
       unlockScroll();
-      opener?.focus?.({ preventScroll: true });
+      if (restoreFocus) opener?.focus?.({ preventScroll: true });
     };
-  }, [rootRef, initialRef, opener]);
+  }, [rootRef, initialRef, opener, restoreFocus]);
 
   return (event) => {
     if (event.key === 'Escape') {

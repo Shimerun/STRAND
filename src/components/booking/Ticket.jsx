@@ -2,6 +2,10 @@ import { useCallback, useLayoutEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { site } from '../../data/site.js';
 import { formatLongDay, formatPrice } from '../../lib/format.js';
+import { EVENTS } from '../../lib/track.js';
+import ArrowIcon from '../ArrowIcon.jsx';
+import Button from '../Button.jsx';
+import { ROUTE_URL } from '../Contacts.jsx';
 import TicketSnip from './TicketSnip.jsx';
 
 const STUB_FALL = { y: 140, rotate: 7, opacity: 0, transition: { duration: 0.7, ease: [0.4, 0, 1, 1] } };
@@ -28,6 +32,8 @@ export default function Ticket({ form }) {
     [summary.barber, barber],
     [summary.services, services.map(({ name }) => name).join(', ')],
     [summary.total, form.price ? formatPrice(form.price.value, { from: form.price.from }) : null],
+    // Here, not only on the stub: the stub falls away.
+    [site.ui.contacts.address, site.addressShort],
   ].filter(([, value]) => value);
 
   return (
@@ -47,6 +53,17 @@ export default function Ticket({ form }) {
             </div>
           ))}
         </dl>
+        <Button
+          variant="link"
+          href={ROUTE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          track={{ name: EVENTS.routeClick, where: 'ticket' }}
+          className="mt-4"
+        >
+          {site.ui.cta.route}
+          <ArrowIcon />
+        </Button>
       </div>
 
       {/* Perforation: dashed tear line with a notch at each end; the shears cut along it. */}
