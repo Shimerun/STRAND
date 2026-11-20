@@ -1,6 +1,7 @@
-import { Fragment, useRef } from 'react';
+import { Fragment, useRef, useState } from 'react';
 import { motion, useReducedMotion, useScroll } from 'framer-motion';
-import { maskWord, maskWords, revealViewport } from '../lib/motion.js';
+import { cutSlope } from '../lib/heroCut.js';
+import { EASE_REVEAL, maskWord, maskWords, revealViewport } from '../lib/motion.js';
 import { useScrollWeight } from '../lib/scrollWeight.js';
 import Reveal from './Reveal.jsx';
 
@@ -8,6 +9,9 @@ import Reveal from './Reveal.jsx';
 const LINE_OFFSET = ['start end', 'start 0.6'];
 const H2 = 'text-[1.75rem] leading-tight sm:text-4xl';
 const H2_WEIGHT = 800; // font-extrabold, the h2 base style
+// The title arrives along the hero cut's chord, from `px` to the right (and the chord's rise above), as the shears'
+// cut line crosses its section (CutReveal); once, with the text reveal's length and ease.
+const DRIFT = { px: 16, s: 0.8 };
 
 // The real text stays in the flow, transparent: it sizes the title and is what screen readers, search and
 // selection get. The visible words sit in a layer on top, each rising out of its own mask and thinning with
@@ -41,9 +45,18 @@ export default function SectionTitle({ className = '', children }) {
   const reduce = useReducedMotion();
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: LINE_OFFSET });
+  // Read once: the drift plays once, so a later resize has nothing to move.
+  const [drift] = useState(() => ({ x: DRIFT.px, y: -DRIFT.px * cutSlope(window.innerWidth, window.innerHeight) }));
 
   return (
-    <div ref={ref} className={className}>
+    <motion.div
+      ref={ref}
+      initial={reduce ? false : drift}
+      whileInView={{ x: 0, y: 0 }}
+      viewport={revealViewport}
+      transition={{ duration: DRIFT.s, ease: EASE_REVEAL }}
+      className={className}
+    >
       <Reveal
         aria-hidden="true"
         className="section-index mb-4 flex items-center gap-3 text-xs font-medium tracking-heading text-concrete"
@@ -58,6 +71,6 @@ export default function SectionTitle({ className = '', children }) {
       ) : (
         <MaskedWords text={children} />
       )}
-    </div>
+    </motion.div>
   );
 }

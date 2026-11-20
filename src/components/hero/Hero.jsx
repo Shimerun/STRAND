@@ -68,7 +68,7 @@ export default function Hero({ children }) {
             style={{ y: jolt, scale: cut.swell, originX: cut.origin.x, originY: cut.origin.y }}
             className="relative will-change-transform"
           >
-            <motion.div style={{ y: top.y, rotate: top.rotate, clipPath: top.clip }} className="relative will-change-transform">
+            <motion.div style={{ x: top.x, y: top.y, rotate: top.rotate, clipPath: top.clip }} className="relative will-change-transform">
               <HeroContent parallaxY={parallaxY} />
             </motion.div>
 

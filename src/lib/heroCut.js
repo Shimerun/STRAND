@@ -49,6 +49,12 @@ export function heroCutPhases(scrollY, pin) {
   };
 }
 
+/**
+ * Rise of the cut's chord per px of width (its right end is higher than its left): the one diagonal the page moves
+ * along after the hero (the parting halves, the section under it, the cut lines and titles of the next sections).
+ */
+export const cutSlope = (width, height) => (width > 0 ? ((HERO_CUT.left - HERO_CUT.right) * height) / width : 0);
+
 // The wave is scaled by the width too, so a tall phone screen gets a gentle bend the blades can follow.
 const BEND_PER_WIDTH = 0.6;
 

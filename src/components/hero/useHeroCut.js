@@ -1,6 +1,6 @@
 import { useLayoutEffect } from 'react';
 import { useMotionValue, useMotionValueEvent, useScroll, useTransform } from 'framer-motion';
-import { clamp01, cutGeometry, cutSoFar, cutState, heroCutPhases } from '../../lib/heroCut.js';
+import { clamp01, cutGeometry, cutSlope, cutSoFar, cutState, heroCutPhases } from '../../lib/heroCut.js';
 import { FOLD, creaseAt, fallAt, foldAt, foldTransform, folded, wedged } from './paper.js';
 
 // Once the cut is through, the halves part and swell a little: the top springs up (ease-out, shift in frame
@@ -13,6 +13,9 @@ const SAG = { drop: 0.04, maxTan: 0.1 };
 // point down), so no hairline shows between the two.
 const SEAM = { overlap: 1.5, below: 4 };
 const UNDERLAY_FROM = 0.9; // the next section grows from this scale to 1 as the halves part
+// ...and slides home from this share of the width along the cut's chord (up to the right), as if the camera ran on
+// along the line the shears have just cut.
+const CHORD_SHIFT = 0.06;
 const PARALLAX = 20; // % of the photo height over the whole hero scroll
 const polygon = (points) => `polygon(${points.map(({ x, y }) => `${x}px ${y}px`).join(', ')})`;
 const started = (points) => points?.length > 1; // the cut has entered the frame
@@ -68,6 +71,10 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, enabled) {
   const flapEdge = useTransform([soFar, state], ([points, s]) => (started(points) ? wedged(points, s.press) : points));
   const fold = useTransform(share, foldAt);
   const fall = useTransform([split, width, height], ([s, w, h]) => fallAt(s, w, h));
+  const slope = useTransform([width, height], ([w, h]) => cutSlope(w, h));
+  // The halves part along the normal to the cut's chord: each px they travel up or down moves them `slope` px
+  // sideways, the top piece to the left, the flap to the right. Zero at the start of the split, so no jump.
+  const topY = useTransform([split, height], ([s, h]) => (1 - (1 - s) ** 2) * PART.top.y * h);
   const sag = useTransform([soFar, share, width, height], ([points, sh, w, h]) =>
     started(points) ? Math.min((SAG.drop * h * sh * sh) / Math.max(w - points.at(-1).x, 1), SAG.maxTan) : 0,
   );
@@ -77,14 +84,17 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, enabled) {
     return { x: `${w / 2}px`, y: `${points[points.length >> 1].y}px` };
   });
 
-  // Under the frame the underlay is a bit smaller, so the gap shows it at a distance; it grows to full size as
-  // the halves part. Only the scale is scripted (its place is held by CSS), and as a string, so the style is
-  // written when the scale changes, not on every scroll frame. While scaled it is a layer of its own (otherwise
-  // every frame of the split repaints the whole screen, which Safari on a phone cannot keep up with); once the
-  // pin is over the layer goes, so the text comes back crisp at full size.
-  const underlayScale = useTransform([scrollY, pin, split], ([y, p, s]) =>
-    p > 0 && y < p ? `scale(${UNDERLAY_FROM + (1 - UNDERLAY_FROM) * s})` : '',
-  );
+  // Under the frame the underlay is a bit smaller and off along the chord, so the gap shows it at a distance; it
+  // grows to full size and slides home as the halves part (with the top piece's ease-out, so it keeps pace with
+  // them). Only the transform is scripted (its place is held by CSS), and as a string, so the style is written when
+  // it changes, not on every scroll frame. While moved it is a layer of its own (otherwise every frame of the split
+  // repaints the whole screen, which Safari on a phone cannot keep up with); once the pin is over the layer goes,
+  // so the text comes back crisp at full size.
+  const underlayScale = useTransform([scrollY, pin, split, width, slope], ([y, p, s, w, m]) => {
+    if (!(p > 0 && y < p)) return '';
+    const shift = (1 - s) ** 2 * CHORD_SHIFT * w;
+    return `translate3d(${shift.toFixed(1)}px, ${(-shift * m).toFixed(1)}px, 0) scale(${UNDERLAY_FROM + (1 - UNDERLAY_FROM) * s})`;
+  });
   useMotionValueEvent(underlayScale, 'change', (transform) => {
     const underlay = underlayRef.current;
     if (!underlay) return;
@@ -115,7 +125,8 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, enabled) {
         const seam = x + SEAM.overlap;
         return polygon([{ x: 0, y: 0 }, { x: w, y: 0 }, ...points, { x: seam, y: y + SEAM.below }, { x: seam, y: h }, { x: 0, y: h }]);
       }),
-      y: useTransform([split, height], ([s, h]) => (1 - (1 - s) ** 2) * PART.top.y * h),
+      x: useTransform([topY, slope], ([y, m]) => y * m),
+      y: topY,
       rotate: useTransform(split, (s) => s * PART.top.rotate),
     },
     flap: {
@@ -131,7 +142,7 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, enabled) {
       visibility: useTransform(soFar, (points) => (started(points) ? 'visible' : 'hidden')),
       // The fall, on a wrapper turning about the strip's middle.
       fall: {
-        x: useTransform(fall, (f) => f.x),
+        x: useTransform([fall, slope], ([f, m]) => f.x + f.y * m),
         y: useTransform(fall, (f) => f.y),
         rotate: useTransform(fall, (f) => f.rotate),
         rotateX: useTransform(fall, (f) => f.rotateX),
