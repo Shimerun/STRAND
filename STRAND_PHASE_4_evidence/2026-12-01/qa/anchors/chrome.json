@@ -1,0 +1,78 @@
+{
+  "browser": "158.0.8127.88",
+  "data": [
+    {
+      "id": "top",
+      "focus": "top",
+      "hash": "#top",
+      "y": 0,
+      "docTop": 0,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "about",
+      "focus": "about",
+      "hash": "#about",
+      "y": 971,
+      "docTop": -0.40625,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "services",
+      "focus": "services",
+      "hash": "#services",
+      "y": 1998,
+      "docTop": 72.09375,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "team",
+      "focus": "team",
+      "hash": "#team",
+      "y": 3568,
+      "docTop": 71.59375,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "works",
+      "focus": "works",
+      "hash": "#works",
+      "y": 4275,
+      "docTop": 72.078125,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "reviews",
+      "focus": "reviews",
+      "hash": "#reviews",
+      "y": 6651,
+      "docTop": 72.265625,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "booking",
+      "focus": "booking",
+      "hash": "#booking",
+      "y": 7268,
+      "docTop": 72.265625,
+      "sameHeading": true,
+      "headings": 1
+    },
+    {
+      "id": "contacts",
+      "focus": "contacts",
+      "hash": "#contacts",
+      "y": 7818,
+      "docTop": 72.265625,
+      "sameHeading": true,
+      "headings": 1
+    }
+  ],
+  "errors": []
+}

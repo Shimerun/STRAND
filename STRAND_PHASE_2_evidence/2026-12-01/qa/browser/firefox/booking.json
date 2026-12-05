@@ -1,0 +1,36 @@
+{
+  "invalid": 4,
+  "invalidFocus": "barber",
+  "initialFailureSlots": 0,
+  "calendarClosed": "false",
+  "phone": {
+    "type": "tel",
+    "autocomplete": "",
+    "fontSize": "16px"
+  },
+  "duplicatePosts": 1,
+  "retained": [
+    "Тест Аудит",
+    "+380 50 000 00 00"
+  ],
+  "errorPhone": 1,
+  "success": "ЗАПИС ОНЛАЙН\n\nЗалиште заявку — ми зателефонуємо для підтвердження\n\nЗаявку отримано. Зателефонуємо для підтвердження\n\nВАШ ТАЛОН\n\nSTRAND\n\nВт, 1 грудня\n\n11:00\n\nМайстер\nОлег Док\nПослуги\nСтрижка\nРазом\n900 ₴\nАдреса\nВелика Бердичівська, 49а\nМАРШРУТ\nОФОРМИТИ ЩЕ ОДИН ЗАПИС",
+  "posts": 3,
+  "axe": [],
+  "again": [
+    "Тест Аудит",
+    "+380 50 000 00 00"
+  ],
+  "formAxe": [],
+  "calls": [
+    "busy",
+    "prices",
+    "reviews",
+    "busy",
+    "submit",
+    "busy",
+    "submit",
+    "submit",
+    "busy"
+  ]
+}

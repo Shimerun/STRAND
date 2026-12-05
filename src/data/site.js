@@ -45,8 +45,13 @@ export const site = {
   },
   social: { instagram: "https://www.instagram.com/strand_barbershop/" },
   images: {
-    hero: "/images/hero.webp", // TODO: 680px wide now; a 1600px-wide photo (<= ~200 KB) looks sharp on desktop
-    about: "/images/about.webp",
+    hero: "/images/strand/hero-desktop.webp",
+    heroEnd: "/images/strand/hero-end.webp",
+    heroMobile: "/images/strand/hero-mobile.webp",
+    heroVideo: "/images/strand/hero.mp4",
+    about: "/images/strand/interior.webp",
+    aboutTools: "/images/strand/tools.webp",
+    facade: "/images/strand/facade.webp",
     logo: null, // the Montserrat text wordmark (Logo.jsx); an image path here would replace it
     og: "/images/og.jpg", // 1200x630 link-preview card: logo, tagline, address over the hero photo
     // Booking form thumbnails by service id: per barber slug and/or `all`.
@@ -81,6 +86,7 @@ export const site = {
     },
     // Barber portraits by slug, 4:5. Only the ones that exist: a barber without one shows initials, no request.
     team: { "oleh-dok": "/images/team/oleh-dok.jpg" },
+    teamThumbs: { "oleh-dok": { src: "/images/team/oleh-dok-768.webp", width: 768, fullWidth: 1440 } },
     favicon: "/images/favicon.webp" // LOGO.webp at 192px
   },
   seo: {
@@ -192,13 +198,19 @@ export const site = {
       close: "Закрити"
     },
     status: { open: "Відчинено до {time}", reopens: "Зачинено · з {time}", closed: "Зараз зачинено" }, // {time}: HH:MM from `hours`
-    hero: { subline: "Барбершоп у Житомирі" }, // component appends " · " + site.addressShort
-    alt: { hero: "Барбершоп Strand у Житомирі", about: "Майстер Strand за роботою" }, // barber photos use the barber's name
+    hero: { subline: "Барбершоп у Житомирі", playVideo: "Відтворити відео", pauseVideo: "Призупинити відео" },
+    alt: {
+      hero: "Барбершоп Strand у Житомирі",
+      about: "Зал Strand із барберськими кріслами",
+      aboutTools: "Машинки та інструменти на робочому місці барбера",
+      facade: "Фасад барбершопу з вивіскою STRAND",
+    },
     sections: { about: "Про нас", services: "Послуги", team: "Команда", works: "Роботи", reviews: "Відгуки", contacts: "Контакти" },
+    amenities: "Зручності барбершопу",
     services: { main: "Стрижки та борода", more: "Догляд і колір", priceNote: "Ціна залежить від майстра", from: "від" },
     units: { min: "хв", hour: "год", currency: "₴" },
-    team: { instagram: "Instagram", prices: "Ціни майстра", rating: "Рейтинг", profile: "Профіль майстра", works: "Роботи майстра" },
-    works: { author: "Майстер", prev: "Попереднє фото", next: "Наступне фото", showAll: "Показати всі роботи", collapse: "Згорнути роботи" },
+    team: { instagram: "Instagram", instagramProfile: "Переглянути Instagram", serviceExamples: "Приклади послуг", prices: "Ціни майстра", rating: "Рейтинг", profile: "Профіль майстра", works: "Роботи майстра" },
+    works: { author: "Майстер", openPhoto: "Відкрити фото", prev: "Попереднє фото", next: "Наступне фото", showAll: "Показати всі роботи", collapse: "Згорнути роботи", toGrid: "До сітки" },
     brand: { sub: "Barbershop" },
     reviews: {
       count: ["відгук", "відгуки", "відгуків"],

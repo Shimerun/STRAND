@@ -16,7 +16,6 @@ export const SHEET_Z = -EPS;
 export function createSheet() {
   const planes = [new Plane(new Vector3(0, 0, 1), EPS + DEPTH), new Plane()];
   const blade = new Vector3();
-  let attached = false;
 
   // The model loads after the rig mounts, so its materials are picked up on the first frame they exist.
   function attach(group) {
@@ -28,12 +27,10 @@ export function createSheet() {
         material.clipIntersection = true;
         material.needsUpdate = true;
       });
-      attached = true;
     });
   }
 
   function update({ group, paper, reach, gl, shadow }) {
-    if (!attached) attach(group);
     planes[0].constant = EPS + DEPTH * (1 - paper);
     blade.set(0, 1, 0).transformDirection(group.matrixWorld); // the model's blades point +Y
     planes[1].normal.copy(blade).negate();
@@ -46,6 +43,6 @@ export function createSheet() {
   }
   // Called as soon as the model is mounted, before its shaders are compiled: clipping planes set on the first
   // frame changed every program and made the browser link them again in the middle of that frame.
-  update.attach = (group) => !attached && attach(group);
+  update.attach = attach;
   return update;
 }

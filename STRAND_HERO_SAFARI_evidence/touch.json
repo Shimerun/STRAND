@@ -1,0 +1,19 @@
+{
+  "drag": {
+    "y": 295,
+    "pin": 980,
+    "vis": "visible"
+  },
+  "flick": {
+    "y": 1143,
+    "pin": 980,
+    "vis": "hidden"
+  },
+  "reverse": {
+    "y": 348,
+    "pin": 980,
+    "vis": "visible"
+  },
+  "contextLoss": "SVG",
+  "errors": []
+}

@@ -14,10 +14,17 @@ const navigationType = () => performance.getEntriesByType?.('navigation')[0]?.ty
 // page is partly laid out by script (the hero pin pulls the next section up), so the browser's own jump on load lands
 // in the wrong place: it is switched off, and the jump waits for the fonts and the pins (two frames after them).
 // A page brought back from the back/forward cache keeps its own scroll and is left alone.
-export function usePlaceOnLoad() {
+export function usePlaceOnLoad(ready) {
   useEffect(() => {
+    if (!ready) return undefined;
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    const id = decodeURIComponent(window.location.hash.slice(1));
+    const hash = window.location.hash.slice(1);
+    let id = hash;
+    try {
+      id = decodeURIComponent(hash);
+    } catch {
+      // A malformed fragment can still open the page at the top.
+    }
     const returning = navigationType() !== 'navigate';
     let frame = 0;
     let cancelled = false;
@@ -27,7 +34,7 @@ export function usePlaceOnLoad() {
       else if (id) scrollToId(id, { immediate: true });
     };
     if (returning || id) {
-      const settle = returning ? (document.fonts?.ready ?? Promise.resolve()) : Promise.resolve();
+      const settle = document.fonts?.ready ?? Promise.resolve();
       settle.then(() => {
         if (!cancelled) frame = requestAnimationFrame(() => (frame = requestAnimationFrame(jump)));
       });
@@ -63,7 +70,7 @@ export function usePlaceOnLoad() {
       window.removeEventListener('pagehide', rememberPlace);
       document.removeEventListener('visibilitychange', onHide);
     };
-  }, []);
+  }, [ready]);
 }
 
 // A switch of the motion preference takes out or puts back every pin on the page; the reader stays in the same place.

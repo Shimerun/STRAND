@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "console": [
+    "[booking] could not load busy slots: Error",
+    "[JavaScript Warning: \"This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.\" {file: \"https://www.google.com/maps?q=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008&output=embed\" line: 0}]",
+    "[JavaScript Error: \"Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘http://127.0.0.1:4414’) does not match the recipient window’s origin (‘https://www.google.com’).\" {file: \"http://127.0.0.1:4414/#booking\" line: 0}]",
+    "[JavaScript Error: \"Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘http://127.0.0.1:4414’) does not match the recipient window’s origin (‘https://www.google.com’).\" {file: \"http://127.0.0.1:4414/#booking\" line: 0}]"
+  ],
+  "http": []
+}

@@ -1,8 +1,10 @@
-import { useEffect, useMemo } from 'react';
-import { useFrame } from '@react-three/fiber';
-import { useAnimations, useGLTF } from '@react-three/drei';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import { useFrame, useLoader, useThree } from '@react-three/fiber';
+import { useAnimations } from '@react-three/drei';
 import { Box3, LoopOnce, MathUtils, Matrix4, Quaternion, Vector3 } from 'three';
-import { DESKTOP_MIN_PX } from './pose.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { DETAILED_SCISSORS } from './modelVariant.js';
 
 export const CONFIG = {
   ORIENTATION: [0, 0, -Math.PI / 2], // Euler radians: blades point +Y, rings -Y, shears flat in the XY plane
@@ -11,12 +13,12 @@ export const CONFIG = {
   MAX_OPEN: 30,           // max degrees PER HALF; I tune this by eye so the blades never cross
 };
 
-// Below desktop the shears are at most ~240px long, so phones load a copy made from scissors.glb with
-// @gltf-transform/cli (dequantize → simplify --ratio 0 --error 0.001 → resize 512 → meshopt): 128 KB instead
-// of 894 KB, 11k triangles, a sixteenth of the texture memory, same nodes, bounds and Snip clip. Chosen once, at load.
-const MODEL_FILE = window.matchMedia(`(min-width: ${DESKTOP_MIN_PX}px)`).matches ? 'scissors.glb' : 'scissors-mobile.glb';
+// The desktop preview preserves normals and UVs during mesh simplification and uses 512px textures.
+// The existing 128 KB mobile model is small enough to load directly behind its poster.
+const MODEL_FILE = DETAILED_SCISSORS ? 'scissors.glb' : 'scissors-mobile.glb';
 const MODEL_URL = `${import.meta.env.BASE_URL}models/${MODEL_FILE}`;
-const USE_DRACO = false; // model is meshopt-compressed; never fetch a Draco decoder from a CDN
+const FIRST_MODEL_URL = DETAILED_SCISSORS ? `${import.meta.env.BASE_URL}models/scissors-preview.glb` : MODEL_URL;
+const enableMeshopt = (loader) => loader.setMeshoptDecoder(MeshoptDecoder);
 const SAMPLES = 120;
 
 // Bounding box in the model's own space, independent of where the scene is mounted.
@@ -71,15 +73,19 @@ function buildSnipTimeline(clip) {
   };
 }
 
-export default function Shears({ config = CONFIG, openRef, onInfo }) {
-  const { scene, animations } = useGLTF(MODEL_URL, USE_DRACO);
+function ShearsModel({ model, config, openRef, onInfo, attach }) {
+  const { scene, animations } = model;
   const { actions, mixer } = useAnimations(animations, scene);
   const clip = animations[0];
   const timeline = useMemo(() => (clip ? buildSnipTimeline(clip) : null), [clip]);
   const box = useMemo(() => modelBox(scene), [scene]);
   const pivot = config.PIVOT ?? box.center;
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    attach(scene);
+  }, [attach, scene]);
+
+  useLayoutEffect(() => {
     const action = clip && actions[clip.name];
     if (!action) return undefined;
     action.setLoop(LoopOnce, 1);
@@ -94,7 +100,7 @@ export default function Shears({ config = CONFIG, openRef, onInfo }) {
   }, [onInfo, timeline]);
 
   // <primitive> objects are not disposed by R3F. Free the model's GPU resources; three re-uploads them if the
-  // cached scene is mounted again (StrictMode, HMR), so the useGLTF cache is kept.
+  // cached scene is mounted again (StrictMode, HMR), so the loader cache is kept.
   useEffect(() => () => {
     scene.traverse((object) => {
       if (!object.isMesh) return;
@@ -120,4 +126,38 @@ export default function Shears({ config = CONFIG, openRef, onInfo }) {
   );
 }
 
-useGLTF.preload(MODEL_URL, USE_DRACO);
+// Request the detailed mesh only after the lightweight mesh has actually drawn.
+// Keep drawing the preview, including scroll/snips, while the transfer is pending or fails.
+let detailRequest;
+function loadDetail() {
+  if (!detailRequest) {
+    const loader = new GLTFLoader();
+    enableMeshopt(loader);
+    detailRequest = loader.loadAsync(MODEL_URL).catch(() => {
+      detailRequest = undefined;
+      return null;
+    });
+  }
+  return detailRequest;
+}
+
+export default function Shears({ active, ...props }) {
+  const preview = useLoader(GLTFLoader, FIRST_MODEL_URL, enableMeshopt);
+  const [detail, setDetail] = useState(null);
+  const invalidate = useThree((state) => state.invalidate);
+  useEffect(() => {
+    if (!active || !DETAILED_SCISSORS) return undefined;
+    let mounted = true;
+    loadDetail().then((model) => {
+      if (mounted && model) setDetail(model);
+    });
+    return () => { mounted = false; };
+  }, [active]);
+  useLayoutEffect(() => {
+    if (detail) invalidate();
+  }, [detail, invalidate]);
+  const model = detail ?? preview;
+  return <ShearsModel key={model.scene.uuid} model={model} {...props} />;
+}
+
+useLoader.preload(GLTFLoader, FIRST_MODEL_URL, enableMeshopt);

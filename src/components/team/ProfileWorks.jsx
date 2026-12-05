@@ -14,9 +14,9 @@ const ARROW =
 
 /**
  * A barber's works as a swipe row. The arrows page through it for a mouse, which has no sideways wheel; they
- * show only when the row does not fit and dim at either end. `heading` sits on the arrows' line.
+ * show only when the row does not fit and dim at either end.
  */
-export default function ProfileWorks({ works, heading }) {
+export default function ProfileWorks({ works, title, onOpen }) {
   const reduce = usePrefersReducedMotion();
   const rowRef = useRef(null);
   const [edges, setEdges] = useState({ start: true, end: true });
@@ -47,7 +47,7 @@ export default function ProfileWorks({ works, heading }) {
   return (
     <>
       <div className="flex items-center justify-between gap-4">
-        {heading}
+        <h3 className="text-xs font-medium tracking-heading text-concrete">{title}</h3>
         {!(edges.start && edges.end) && (
           <div className="flex gap-2">
             <button type="button" aria-label={prev} aria-controls={ROW_ID} disabled={edges.start} onClick={() => page(-1)} className={ARROW}>
@@ -62,20 +62,24 @@ export default function ProfileWorks({ works, heading }) {
       <ul
         ref={rowRef}
         id={ROW_ID}
-        className="-mx-5 mt-4 flex snap-x scroll-px-5 gap-3 overflow-x-auto overscroll-x-contain px-5 pb-2 [scrollbar-width:none] lg:mx-0 lg:scroll-px-0 lg:px-0"
+        aria-label={title}
+        tabIndex={edges.start && edges.end ? undefined : 0}
+        className="-mx-5 mt-4 flex snap-x scroll-px-5 gap-3 overflow-x-auto overscroll-x-contain px-5 pb-2 [scrollbar-width:none] focus-visible:outline-offset-[-2px] lg:mx-0 lg:scroll-px-0 lg:px-0"
       >
-        {works.map((work) => (
-          <li key={work.src} className="w-36 shrink-0 snap-start overflow-hidden rounded bg-surface sm:w-44">
-            {/* Cards are 144 / 176 px: the gallery's 600px copy covers them at 3x (the full photo is for the lightbox). */}
-            <Img
-              src={assetUrl(work.src)}
-              srcSet={work.thumb ? `${assetUrl(work.thumb)} 600w, ${assetUrl(work.src)} ${work.width}w` : undefined}
-              sizes={work.thumb ? THUMB_SIZES : undefined}
-              alt={work.alt}
-              width={work.width}
-              height={work.height}
-              className="aspect-[4/5] h-auto w-full object-cover"
-            />
+        {works.map((work, i) => (
+          <li key={work.src} className="w-36 shrink-0 snap-start sm:w-44">
+            <button type="button" aria-haspopup="dialog" aria-label={`${site.ui.works.openPhoto} ${i + 1} / ${works.length} · ${work.alt}`}
+              className="block w-full overflow-hidden rounded bg-surface focus-visible:outline-offset-[-2px]" onClick={event => onOpen(i, event.currentTarget)}>
+              <Img
+                src={assetUrl(work.src)}
+                srcSet={work.thumb ? `${assetUrl(work.thumb)} 600w, ${assetUrl(work.src)} ${work.width}w` : undefined}
+                sizes={work.thumb ? THUMB_SIZES : undefined}
+                alt=""
+                width={work.width}
+                height={work.height}
+                className="aspect-[4/5] h-auto w-full object-cover"
+              />
+            </button>
           </li>
         ))}
       </ul>

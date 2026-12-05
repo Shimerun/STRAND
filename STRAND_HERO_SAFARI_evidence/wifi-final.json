@@ -1,0 +1,50 @@
+{
+  "root": "http://192.168.0.101:4173/STRAND/",
+  "files": {
+    "index.html": {
+      "status": 200,
+      "sha256": "72cb83027d7d50b37418a2ee0fbc45b18dfb27e30e3027e1d8117cf4ea424b9f",
+      "bytes": 7209
+    },
+    "phase4.html": {
+      "status": 200,
+      "sha256": "3a4523704ccaad92576e97cf04aea6ac115425e416baa67bac3f68fde3aec790",
+      "bytes": 7209
+    },
+    "hero-cut-qa.html": {
+      "status": 200,
+      "sha256": "75c5ea85a2351a8b3c8a42cc6587f4b3d9dc6b659d9ebd8b01a619c8e9e0782e",
+      "bytes": 887
+    },
+    "hero-cut-run.html": {
+      "status": 200,
+      "sha256": "2fb280069c4d0d9e53be9e897340c387c2891712415110f2eb589a154ec67a11",
+      "bytes": 7259
+    },
+    "hero-cut-record.js": {
+      "status": 200,
+      "sha256": "0686dc0647575dc2ee04cddb2636da60b36af244a6be8c3d1dd482603f828796",
+      "bytes": 4331
+    },
+    "assets/index-D3D3ea0B.js": {
+      "status": 200,
+      "sha256": "ae64b2bf9ce83c4fca80360f27783ebe13386101cd97c802a70db6b07b0a65d3",
+      "bytes": 453488
+    },
+    "assets/index-C73-jQZ0.css": {
+      "status": 200,
+      "sha256": "8a2f7c7c13e47385b3666137929990a6854140bcbcd791dfbe0ee426383c426c",
+      "bytes": 46223
+    },
+    "assets/Scissors3D-zQktSRpQ.js": {
+      "status": 200,
+      "sha256": "7a2cbd41a81036d6a106fade59a09afd198436fe1dd37dbe38cfdc6d9280727b",
+      "bytes": 83411
+    },
+    "models/scissors-mobile.glb": {
+      "status": 200,
+      "sha256": "848a6914f7f4bb310359d445cc8e3d742cde3e50d42cfe53f36b20d94c4d5d5b",
+      "bytes": 127576
+    }
+  }
+}

@@ -1,0 +1,4126 @@
+{
+  "browser": "159.0",
+  "results": [
+    {
+      "key": "320x568",
+      "issues": [],
+      "width": [
+        320,
+        320,
+        320
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            264,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          320,
+          598.8
+        ],
+        "h1": [
+          20,
+          162,
+          260,
+          151.2
+        ],
+        "size": 36,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              450.9,
+              260,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              510.9,
+              200,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              232,
+              510.9,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 653
+      },
+      "corridor": {
+        "height": 568,
+        "distance": 880
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "321x568",
+      "issues": [],
+      "width": [
+        321,
+        321,
+        321
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            265,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          321,
+          598.8
+        ],
+        "h1": [
+          20,
+          162,
+          261,
+          151.2
+        ],
+        "size": 36,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              450.9,
+              261,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              510.9,
+              201,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              233,
+              510.9,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 653
+      },
+      "corridor": {
+        "height": 568,
+        "distance": 880
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "359x568",
+      "issues": [],
+      "width": [
+        359,
+        359,
+        359
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            303,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          359,
+          568
+        ],
+        "h1": [
+          20,
+          162,
+          299,
+          113.4
+        ],
+        "size": 36,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              420,
+              299,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              480,
+              239,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              271,
+              480,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 653
+      },
+      "corridor": {
+        "height": 568,
+        "distance": 880
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "360x844",
+      "issues": [],
+      "width": [
+        360,
+        360,
+        360
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            304,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          360,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          300,
+          113.4
+        ],
+        "size": 36,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              300,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              240,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              272,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "361x844",
+      "issues": [],
+      "width": [
+        361,
+        361,
+        361
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            305,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          361,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          301,
+          113.4
+        ],
+        "size": 36,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              301,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              241,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              273,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "389x844",
+      "issues": [],
+      "width": [
+        389,
+        389,
+        389
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            333,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          389,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          329,
+          113.4
+        ],
+        "size": 36,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              329,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              269,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              301,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "390x844",
+      "issues": [],
+      "width": [
+        390,
+        390,
+        390
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            334,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          390,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          330,
+          113.4
+        ],
+        "size": 36,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              330,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              270,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              302,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "391x844",
+      "issues": [],
+      "width": [
+        391,
+        391,
+        391
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            335,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          391,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          331,
+          113.4
+        ],
+        "size": 36,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              331,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              271,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              303,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "439x844",
+      "issues": [],
+      "width": [
+        439,
+        439,
+        439
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            383,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          439,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          379,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              379,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              319,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              351,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "440x844",
+      "issues": [],
+      "width": [
+        440,
+        440,
+        440
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            384,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          440,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          380,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              380,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              320,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              352,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "441x844",
+      "issues": [],
+      "width": [
+        441,
+        441,
+        441
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            385,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          441,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          381,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              381,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              321,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              353,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "479x844",
+      "issues": [],
+      "width": [
+        479,
+        479,
+        479
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            423,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          479,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          419,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              419,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              359,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              391,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "480x844",
+      "issues": [],
+      "width": [
+        480,
+        480,
+        480
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            424,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          480,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          420,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              420,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              360,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              392,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "481x844",
+      "issues": [],
+      "width": [
+        481,
+        481,
+        481
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            425,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          481,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          421,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              421,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              361,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              393,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "567x844",
+      "issues": [],
+      "width": [
+        567,
+        567,
+        567
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            511,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          567,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          507,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              507,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              447,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              479,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "568x844",
+      "issues": [],
+      "width": [
+        568,
+        568,
+        568
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            512,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          568,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          508,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              508,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              448,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              480,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "569x844",
+      "issues": [],
+      "width": [
+        569,
+        569,
+        569
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            513,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          569,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          509,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              509,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              449,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              481,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "599x844",
+      "issues": [],
+      "width": [
+        599,
+        599,
+        599
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            543,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          599,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          539,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              539,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              479,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              511,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "600x844",
+      "issues": [],
+      "width": [
+        600,
+        600,
+        600
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            544,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          600,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          540,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              540,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              480,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              512,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "601x844",
+      "issues": [],
+      "width": [
+        601,
+        601,
+        601
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            545,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          601,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          541,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              541,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              481,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              513,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "639x844",
+      "issues": [],
+      "width": [
+        639,
+        639,
+        639
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            583,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          639,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          579,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              696,
+              579,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              20,
+              756,
+              519,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              551,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "640x844",
+      "issues": [],
+      "width": [
+        640,
+        640,
+        640
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            584,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          640,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          580,
+          183.6
+        ],
+        "size": 60,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              756,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              756,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "641x844",
+      "issues": [],
+      "width": [
+        641,
+        641,
+        641
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            585,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          641,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          581,
+          183.6
+        ],
+        "size": 60,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              756,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              756,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "767x844",
+      "issues": [],
+      "width": [
+        767,
+        767,
+        767
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            711,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          767,
+          844
+        ],
+        "h1": [
+          20,
+          162,
+          707,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              756,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              756,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              756,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 971
+      },
+      "corridor": {
+        "height": 844,
+        "distance": 1308
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "768x900",
+      "issues": [],
+      "width": [
+        768,
+        768,
+        768
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            712,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          768,
+          900
+        ],
+        "h1": [
+          20,
+          162,
+          708,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              812,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              812,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              812,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 1035
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1395
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "769x900",
+      "issues": [],
+      "width": [
+        769,
+        769,
+        769
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            713,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          769,
+          900
+        ],
+        "h1": [
+          20,
+          162,
+          709,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              812,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              812,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              812,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 1035
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1395
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "899x900",
+      "issues": [],
+      "width": [
+        899,
+        899,
+        899
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            843,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          899,
+          900
+        ],
+        "h1": [
+          20,
+          162,
+          839,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              812,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              812,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              812,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 1035
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1395
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "900x900",
+      "issues": [],
+      "width": [
+        900,
+        900,
+        900
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            844,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          900,
+          900
+        ],
+        "h1": [
+          20,
+          162,
+          840,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              812,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              812,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              812,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 1035
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1395
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "901x900",
+      "issues": [],
+      "width": [
+        901,
+        901,
+        901
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            845,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          901,
+          900
+        ],
+        "h1": [
+          20,
+          162,
+          841,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              812,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              812,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              812,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 1035
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1395
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1023x900",
+      "issues": [],
+      "width": [
+        1023,
+        1023,
+        1023
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            967,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1023,
+          900
+        ],
+        "h1": [
+          20,
+          162,
+          963,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              812,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              812,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              812,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 1035
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1395
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1024x768",
+      "issues": [],
+      "width": [
+        1024,
+        1024,
+        1024
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            208.2,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            293.5,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            382.2,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            475.8,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            555,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            636.3,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            750.4,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1024,
+          768
+        ],
+        "h1": [
+          20,
+          225.6,
+          454,
+          244.8
+        ],
+        "size": 60,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              574.4,
+              251.8,
+              66
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              283.8,
+              574.4,
+              190.2,
+              66
+            ]
+          }
+        ],
+        "pin": 1306
+      },
+      "corridor": {
+        "height": 768,
+        "distance": 1333
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "1025x768",
+      "issues": [],
+      "width": [
+        1025,
+        1025,
+        1025
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            208.7,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            294,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            382.7,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            476.3,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            555.5,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            636.8,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            751.4,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1025,
+          768
+        ],
+        "h1": [
+          20,
+          225.6,
+          454.5,
+          244.8
+        ],
+        "size": 60,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              574.4,
+              252,
+              66
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              284,
+              574.4,
+              190.5,
+              66
+            ]
+          }
+        ],
+        "pin": 1306
+      },
+      "corridor": {
+        "height": 768,
+        "distance": 1333
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "1120x768",
+      "issues": [],
+      "width": [
+        1120,
+        1120,
+        1120
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            256.2,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            341.5,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            430.2,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            523.8,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            603,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            684.3,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            846.4,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1120,
+          768
+        ],
+        "h1": [
+          20,
+          265.2,
+          502,
+          183.6
+        ],
+        "size": 60,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              552.8,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              552.8,
+              191.9,
+              48
+            ]
+          }
+        ],
+        "pin": 1306
+      },
+      "corridor": {
+        "height": 768,
+        "distance": 1333
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "1279x768",
+      "issues": [],
+      "width": [
+        1279,
+        1279,
+        1279
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            83.5,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            335.7,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            421,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            509.7,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            603.3,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            682.5,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            763.8,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            941.9,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1279,
+          768
+        ],
+        "h1": [
+          83.5,
+          265.2,
+          518,
+          183.6
+        ],
+        "size": 60,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              83.5,
+              552.8,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              349.1,
+              552.8,
+              191.9,
+              48
+            ]
+          }
+        ],
+        "pin": 1306
+      },
+      "corridor": {
+        "height": 768,
+        "distance": 1333
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "1280x900",
+      "issues": [],
+      "width": [
+        1280,
+        1280,
+        1280
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            84,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            306.2,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            403.5,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            504.2,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            609.8,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            701,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            794.3,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            942.4,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1280,
+          900
+        ],
+        "h1": [
+          84,
+          279,
+          518,
+          288
+        ],
+        "size": 72,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              84,
+              671,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              349.6,
+              671,
+              191.9,
+              48
+            ]
+          }
+        ],
+        "pin": 1530
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1562
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "1281x900",
+      "issues": [],
+      "width": [
+        1281,
+        1281,
+        1281
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            84.5,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            306.7,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            404,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            504.7,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            610.3,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            701.5,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            794.8,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            942.9,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1281,
+          900
+        ],
+        "h1": [
+          84.5,
+          279,
+          518,
+          288
+        ],
+        "size": 72,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              84.5,
+              671,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              350.1,
+              671,
+              191.9,
+              48
+            ]
+          }
+        ],
+        "pin": 1530
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1562
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "1440x900",
+      "issues": [],
+      "width": [
+        1440,
+        1440,
+        1440
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            164,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            386.2,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            483.5,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            584.2,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            689.8,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            781,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            874.3,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            1022.4,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "h1": [
+          164,
+          279,
+          518,
+          288
+        ],
+        "size": 72,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              164,
+              671,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              429.6,
+              671,
+              191.9,
+              48
+            ]
+          }
+        ],
+        "pin": 1530
+      },
+      "corridor": {
+        "height": 900,
+        "distance": 1562
+      },
+      "mobileBar": false
+    },
+    {
+      "key": "568x320",
+      "issues": [],
+      "width": [
+        568,
+        568,
+        568
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            512,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          568,
+          320
+        ],
+        "h1": [
+          20,
+          122,
+          232,
+          85.7
+        ],
+        "size": 27.2,
+        "lines": 3,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              272,
+              196,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              272,
+              256,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              480,
+              256,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 368
+      },
+      "corridor": {
+        "height": 320,
+        "distance": 496
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "667x375",
+      "issues": [],
+      "width": [
+        667,
+        667,
+        667
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            611,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          667,
+          375
+        ],
+        "h1": [
+          20,
+          122,
+          331,
+          66.9
+        ],
+        "size": 31.8667,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              371,
+              251,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              371,
+              311,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              579,
+              311,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 431
+      },
+      "corridor": {
+        "height": 375,
+        "distance": 581
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "740x360",
+      "issues": [],
+      "width": [
+        740,
+        740,
+        740
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            684,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          740,
+          360
+        ],
+        "h1": [
+          20,
+          122,
+          404,
+          64.3
+        ],
+        "size": 30.6,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              444,
+              236,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              444,
+              296,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              652,
+              296,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 414
+      },
+      "corridor": {
+        "height": 360,
+        "distance": 558
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "844x390",
+      "issues": [],
+      "width": [
+        844,
+        844,
+        844
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            788,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          844,
+          390
+        ],
+        "h1": [
+          20,
+          122,
+          508,
+          69.6
+        ],
+        "size": 33.15,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              548,
+              266,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              548,
+              326,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              756,
+              326,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 449
+      },
+      "corridor": {
+        "height": 390,
+        "distance": 605
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "932x430",
+      "issues": [],
+      "width": [
+        932,
+        932,
+        932
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            876,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          932,
+          430
+        ],
+        "h1": [
+          20,
+          122,
+          596,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              636,
+              306,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              636,
+              366,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              844,
+              366,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 495
+      },
+      "corridor": {
+        "height": 430,
+        "distance": 667
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1000x499",
+      "issues": [],
+      "width": [
+        1000,
+        1000,
+        1000
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            944,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1000,
+          499
+        ],
+        "h1": [
+          20,
+          122,
+          664,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              704,
+              375,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              704,
+              435,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              912,
+              435,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 574
+      },
+      "corridor": {
+        "height": 499,
+        "distance": 773
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1000x500",
+      "issues": [],
+      "width": [
+        1000,
+        1000,
+        1000
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            944,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1000,
+          500
+        ],
+        "h1": [
+          20,
+          122,
+          664,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              704,
+              376,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              704,
+              436,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              912,
+              436,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 575
+      },
+      "corridor": {
+        "height": 500,
+        "distance": 775
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1000x501",
+      "issues": [],
+      "width": [
+        1000,
+        1000,
+        1000
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            944,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1000,
+          501
+        ],
+        "h1": [
+          20,
+          162,
+          940,
+          122.4
+        ],
+        "size": 60,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              413,
+              253.6,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              285.6,
+              413,
+              191.9,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              489.5,
+              413,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 576
+      },
+      "corridor": {
+        "height": 501,
+        "distance": 777
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1023x480",
+      "issues": [],
+      "width": [
+        1023,
+        1023,
+        1023
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Меню",
+          "box": [
+            967,
+            11.5,
+            48,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1023,
+          480
+        ],
+        "h1": [
+          20,
+          122,
+          687,
+          75.6
+        ],
+        "size": 36,
+        "lines": 2,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              727,
+              356,
+              256,
+              48
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              727,
+              416,
+              196,
+              48
+            ]
+          },
+          {
+            "label": "call",
+            "box": [
+              935,
+              416,
+              48,
+              48
+            ]
+          }
+        ],
+        "pin": 552
+      },
+      "corridor": {
+        "height": 480,
+        "distance": 744
+      },
+      "mobileBar": true
+    },
+    {
+      "key": "1024x480",
+      "issues": [],
+      "width": [
+        1024,
+        1024,
+        1024
+      ],
+      "nav": [
+        {
+          "name": "Strand BarbershopStrandBarbershop",
+          "box": [
+            20,
+            7.5,
+            155,
+            56
+          ]
+        },
+        {
+          "name": "Про нас",
+          "box": [
+            208.2,
+            29,
+            69.3,
+            15
+          ]
+        },
+        {
+          "name": "Послуги",
+          "box": [
+            293.5,
+            29,
+            72.6,
+            15
+          ]
+        },
+        {
+          "name": "Команда",
+          "box": [
+            382.2,
+            29,
+            77.6,
+            15
+          ]
+        },
+        {
+          "name": "Роботи",
+          "box": [
+            475.8,
+            29,
+            63.3,
+            15
+          ]
+        },
+        {
+          "name": "Відгуки",
+          "box": [
+            555,
+            29,
+            65.2,
+            15
+          ]
+        },
+        {
+          "name": "Контакти",
+          "box": [
+            636.3,
+            29,
+            80.9,
+            15
+          ]
+        },
+        {
+          "name": "Записатись онлайн (відкриється EasyWeek у нов",
+          "box": [
+            750.4,
+            11.5,
+            253.6,
+            48
+          ]
+        }
+      ],
+      "hero": {
+        "box": [
+          0,
+          0,
+          1024,
+          640.8
+        ],
+        "h1": [
+          20,
+          162,
+          454,
+          244.8
+        ],
+        "size": 60,
+        "lines": 4,
+        "ctas": [
+          {
+            "label": "book",
+            "box": [
+              20,
+              510.8,
+              251.8,
+              66
+            ]
+          },
+          {
+            "label": "services",
+            "box": [
+              283.8,
+              510.8,
+              190.2,
+              66
+            ]
+          }
+        ],
+        "pin": 0
+      },
+      "corridor": {
+        "height": 480,
+        "distance": 833
+      },
+      "mobileBar": false
+    }
+  ],
+  "errors": []
+}

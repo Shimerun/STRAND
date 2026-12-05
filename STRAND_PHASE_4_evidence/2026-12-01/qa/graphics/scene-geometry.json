@@ -1,0 +1,296 @@
+{
+  "320x568": {
+    "geometry": {
+      "hero": [
+        0,
+        653
+      ],
+      "about": [
+        653,
+        1
+      ],
+      "work": [
+        4167.171875,
+        880
+      ],
+      "footer": [
+        8288.8125,
+        568
+      ]
+    },
+    "shots": [
+      {
+        "file": "320x568-hero-0.32.jpg",
+        "y": 209,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "1",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "320x568-hero-0.62.jpg",
+        "y": 405,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "1",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "320x568-hero-0.91.jpg",
+        "y": 594,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "320x568-about-1.jpg",
+        "y": 654,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "320x568-work-0.5.jpg",
+        "y": 4607,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0.846",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "320x568-footer-0.7.jpg",
+        "y": 8686,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0.999",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "320x568-footer-1.8.jpg",
+        "y": 8994,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0.852",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      }
+    ],
+    "errors": []
+  },
+  "1000x501": {
+    "geometry": {
+      "hero": [
+        0,
+        576
+      ],
+      "about": [
+        576,
+        1
+      ],
+      "work": [
+        5016.796875,
+        777
+      ],
+      "footer": [
+        8807.84375,
+        1002
+      ]
+    },
+    "shots": [
+      {
+        "file": "1000x501-hero-0.jpg",
+        "y": 0,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "1",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      }
+    ],
+    "errors": []
+  },
+  "1440x900": {
+    "geometry": {
+      "hero": [
+        0,
+        1530
+      ],
+      "about": [
+        1530,
+        1
+      ],
+      "work": [
+        4633.5,
+        1562
+      ],
+      "footer": [
+        8901.390625,
+        1800
+      ]
+    },
+    "shots": [
+      {
+        "file": "1440x900-hero-0.32.jpg",
+        "y": 490,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "1",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "1440x900-hero-0.62.jpg",
+        "y": 949,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "1",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "1440x900-hero-0.91.jpg",
+        "y": 1392,
+        "visibleHeading": true,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "1440x900-about-1.jpg",
+        "y": 1531,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "1440x900-work-0.5.jpg",
+        "y": 5415,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0.825",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "1440x900-footer-0.7.jpg",
+        "y": 10161,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0.999",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      },
+      {
+        "file": "1440x900-footer-1.8.jpg",
+        "y": 10849,
+        "visibleHeading": false,
+        "countHeading": 1,
+        "rig": [
+          [
+            "webgl",
+            "0.826",
+            "visible"
+          ]
+        ],
+        "h1Text": "Кожне пасмо має значення",
+        "matchesWidth": true
+      }
+    ],
+    "errors": []
+  }
+}

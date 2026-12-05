@@ -1,0 +1,7 @@
+{
+  "errors": [],
+  "console": [
+    "[booking] could not load busy slots: BookingError: Booking failed: busy\n    at D (http://127.0.0.1:4424/assets/index-BYuVfEvh.js:9:73903)\n    at async ee (http://127.0.0.1:4424/assets/index-BYuVfEvh.js:9:74250)\n    at async http://127.0.0.1:4424/assets/index-BYuVfEvh.js:9:302997"
+  ],
+  "http": []
+}

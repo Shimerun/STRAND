@@ -1,0 +1,9 @@
+{
+  "errors": [],
+  "console": [
+    "[booking] could not load busy slots: BookingError: Booking failed: busy",
+    "Unable to post message to http://127.0.0.1:4424. Recipient has origin https://www.google.com.\n",
+    "Unable to post message to http://127.0.0.1:4424. Recipient has origin https://www.google.com.\n"
+  ],
+  "http": []
+}

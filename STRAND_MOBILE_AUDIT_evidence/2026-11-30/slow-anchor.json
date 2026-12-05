@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "early": {
+      "section": 72,
+      "fontStatus": "loading",
+      "scroll": 6285
+    },
+    "settled": {
+      "section": 245,
+      "fontStatus": "loaded",
+      "scroll": 6285
+    }
+  },
+  "verified": {
+    "early": {
+      "section": 6421,
+      "fontStatus": "loading",
+      "scroll": 0
+    },
+    "settled": {
+      "section": 72,
+      "fontStatus": "loaded",
+      "scroll": 6532
+    }
+  }
+}

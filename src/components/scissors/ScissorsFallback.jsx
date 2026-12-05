@@ -1,30 +1,36 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { FLAT, VIEW_HEIGHT } from './pose.js';
-import { createRigMotion, heroPose } from './rigMotion.js';
-import Shears2D, { SVG } from './Shears2D.jsx';
-import { measureHeroBand, useScissorsSignals } from './useScissorsSignals.js';
+import { useCallback, useLayoutEffect, useRef } from 'react';
+import { CAMERA, FLAT, VIEW_HEIGHT } from './pose.js';
+import { heroPose } from './rigMotion.js';
+import ShearsPreview, { PREVIEW_LENGTH } from './ShearsPreview.jsx';
+import { measureHeroBand } from './useScissorsSignals.js';
 
-const screenOf = (layer) => ({ width: layer.clientWidth, height: layer.clientHeight });
-
-// Moves the SVG with transform only: centre, tilt in the screen plane, yaw / pitch as foreshortening.
-function place(svg, pose) {
-  const { x, y, z } = pose.rotation;
-  const k = pose.length / SVG.length;
-  svg.style.transform =
-    `translate3d(${pose.x - SVG.cx}px, ${pose.y - SVG.cy}px, 0) rotate(${-z}rad) scale(${k * Math.cos(y)}, ${k * Math.cos(x)})`;
+function measureLayer(layer) {
+  const screen = { width: layer.clientWidth, height: layer.clientHeight };
+  layer.style.perspective = `${screen.height * CAMERA.position[2] / VIEW_HEIGHT}px`;
+  return screen;
 }
 
-function openHalves(halfA, halfB, deg) {
-  halfA.setAttribute('transform', `rotate(${-deg} ${SVG.pivot})`);
-  halfB.setAttribute('transform', `rotate(${deg} ${SVG.pivot})`);
+function place(model, pose) {
+  const { x, y, z } = pose.rotation;
+  const scale = pose.length / PREVIEW_LENGTH;
+  model.style.transform =
+    `translate3d(${pose.x}px, ${pose.y}px, 0) rotateX(${-x}rad) rotateY(${y}rad) rotateZ(${-z}rad) rotateY(${pose.roll ?? 0}rad) scale3d(${scale}, ${scale}, ${scale})`;
+}
+
+// The original Snip clip stops at 16 degrees on each half.
+function openHalves(upper, lower, deg) {
+  const angle = Math.min(deg, 16);
+  upper.style.transform = `rotate(${-angle}deg)`;
+  lower.style.transform = `rotate(${angle}deg)`;
 }
 
 // Same motion as the 3D shears (shared rigMotion), drawn on demand with requestAnimationFrame.
-function MovingShears() {
+function MovingShears({ controls, onHandoff }) {
+  const { signals, scrollY, dock, step, poseRef, drawRef, wake } = controls;
   const layerRef = useRef(null);
-  const svgRef = useRef(null);
-  const halfARef = useRef(null);
-  const halfBRef = useRef(null);
+  const modelRef = useRef(null);
+  const upperRef = useRef(null);
+  const lowerRef = useRef(null);
   const loop = useRef({ raf: 0, last: 0, tick: null });
   const requestFrame = useCallback(() => {
     const current = loop.current;
@@ -34,21 +40,24 @@ function MovingShears() {
       current.tick?.(now);
     });
   }, []);
-  const { signals, scrollY, dock } = useScissorsSignals(requestFrame);
-  const [step] = useState(() => createRigMotion());
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     const current = loop.current;
+    const layer = layerRef.current;
+    const model = modelRef.current;
+    const upper = upperRef.current;
+    const lower = lowerRef.current;
+    const handoffStart = performance.now();
     let opacity = -1;
     // The layer's size is read when it changes, never in the frame loop (that forced a layout every frame).
-    let screen = screenOf(layerRef.current);
+    let screen = measureLayer(layer);
     const resized = new ResizeObserver(() => {
-      screen = screenOf(layerRef.current);
-      requestFrame();
+      screen = measureLayer(layer);
+      wake();
     });
-    resized.observe(layerRef.current);
+    resized.observe(layer);
     current.tick = (now) => {
-      const frame = step({
+      // During the brief dissolve the live canvas owns the clock and both layers use its pose.
+      const frame = (onHandoff && poseRef.current) || step({
         dt: current.last ? (now - current.last) / 1000 : 0,
         scrollY: scrollY.get(),
         dock: dock.get(),
@@ -59,24 +68,33 @@ function MovingShears() {
         maxOpen: FLAT.maxOpen,
       });
       current.last = now;
-      place(svgRef.current, frame);
-      openHalves(halfARef.current, halfBRef.current, frame.open);
-      if (frame.opacity !== opacity) layerRef.current.style.opacity = String(frame.opacity);
-      opacity = frame.opacity;
-      if (frame.active) requestFrame();
+      if (!onHandoff) poseRef.current = frame;
+      place(model, frame);
+      openHalves(upper, lower, frame.open);
+      const blend = onHandoff ? Math.max(0, 1 - (now - handoffStart) / 120) : 1;
+      const nextOpacity = frame.opacity * blend;
+      if (nextOpacity !== opacity) layer.style.opacity = String(nextOpacity);
+      opacity = nextOpacity;
+      if (onHandoff) {
+        if (blend > 0) requestFrame();
+        else onHandoff();
+      } else if (frame.active) wake();
     };
-    requestFrame();
+    if (!onHandoff) drawRef.current = requestFrame;
+    if (poseRef.current) current.tick(performance.now());
+    else requestFrame();
     return () => {
+      if (drawRef.current === requestFrame) drawRef.current = null;
       resized.disconnect();
       cancelAnimationFrame(current.raf);
       current.raf = 0;
       current.tick = null;
     };
-  }, [dock, requestFrame, scrollY, signals, step]);
+  }, [dock, drawRef, onHandoff, poseRef, requestFrame, scrollY, signals, step, wake]);
 
   return (
     <div ref={layerRef} className="scissors-layer" style={{ opacity: 0 }} aria-hidden="true">
-      <Shears2D svgRef={svgRef} halfARef={halfARef} halfBRef={halfBRef} />
+      <ShearsPreview modelRef={modelRef} upperRef={upperRef} lowerRef={lowerRef} />
     </div>
   );
 }
@@ -84,12 +102,12 @@ function MovingShears() {
 // Reduced motion: a closed pair in the hero pose that scrolls away with the hero; no travel, no motion.
 function StillShears() {
   const layerRef = useRef(null);
-  const svgRef = useRef(null);
+  const modelRef = useRef(null);
 
   useLayoutEffect(() => {
     const placeStill = () => {
-      const screen = screenOf(layerRef.current);
-      place(svgRef.current, heroPose(screen, screen.height / VIEW_HEIGHT, FLAT.length, 0, 0, measureHeroBand()));
+      const screen = measureLayer(layerRef.current);
+      place(modelRef.current, heroPose(screen, screen.height / VIEW_HEIGHT, FLAT.length, 0, 0, measureHeroBand()));
     };
     placeStill();
     window.addEventListener('resize', placeStill);
@@ -98,12 +116,12 @@ function StillShears() {
 
   return (
     <div ref={layerRef} className="scissors-layer" style={{ position: 'absolute' }} aria-hidden="true">
-      <Shears2D svgRef={svgRef} />
+      <ShearsPreview modelRef={modelRef} />
     </div>
   );
 }
 
-/** 2D SVG shears for devices without (fast) WebGL; still: the reduced-motion variant. */
-export default function ScissorsFallback({ still = false }) {
-  return still ? <StillShears /> : <MovingShears />;
+/** Model renders for devices without (fast) WebGL; still: the reduced-motion variant. */
+export default function ScissorsFallback({ still = false, controls, onHandoff = null }) {
+  return still ? <StillShears /> : <MovingShears controls={controls} onHandoff={onHandoff} />;
 }

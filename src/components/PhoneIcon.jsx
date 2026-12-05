@@ -1,3 +1,4 @@
+import React from 'react';
 import { StrokeIcon } from './ArrowIcon.jsx';
 
 // Handset outline (Feather "phone", MIT).

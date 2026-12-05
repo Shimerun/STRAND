@@ -45,30 +45,54 @@ function buildStudio() {
   return studio;
 }
 
+const LINK_POLL_MS = 10; // as three's compileAsync
+
 // Procedural environment map plus a soft key light; the studio scene is disposed right after baking.
 export default function Studio() {
   const { gl, scene } = useThree();
 
   useEffect(() => {
-    let envMap = null;
-    // Baked in a task of its own, apart from mounting the canvas: together they held the page for a long task.
-    // The shears' shaders are compiled once it is in (Scissors3D waits for scene.environment).
-    const bake = setTimeout(() => {
-      const pmrem = new PMREMGenerator(gl);
-      const studio = buildStudio();
-      envMap = pmrem.fromScene(studio, ROOM.blur).texture;
+    let environment = null;
+    let timer = 0;
+    const pmrem = new PMREMGenerator(gl);
+    const studio = buildStudio();
+    const release = () => {
       studio.traverse((object) => {
         if (!object.isMesh) return;
         object.geometry.dispose();
         object.material.dispose();
       });
       pmrem.dispose();
-      scene.environment = envMap;
+    };
+    // Drawn once every program it needs is linked; the shears' shaders are compiled once it is in (Compile waits
+    // for scene.environment).
+    const bake = () => {
+      if (!gl.info.programs.every((program) => program.isReady())) {
+        timer = setTimeout(bake, LINK_POLL_MS);
+        return;
+      }
+      environment = pmrem.fromScene(studio, ROOM.blur);
+      release();
+      scene.environment = environment.texture;
+    };
+    // In tasks of their own, apart from mounting the canvas. A first pass only compiles (its draws stand in for
+    // compile): every program of the bake is created at once and linked aside (KHR_parallel_shader_compile) while
+    // the page runs on. Drawn straight away, the bake held the page for 0.3 s (4x CPU) waiting for its filter shader.
+    timer = setTimeout(() => {
+      const draw = gl.render;
+      gl.render = (object, camera) => gl.compile(object, camera);
+      try {
+        pmrem.fromScene(studio, ROOM.blur).dispose();
+      } finally {
+        gl.render = draw;
+      }
+      bake();
     }, 0);
     return () => {
-      clearTimeout(bake);
+      clearTimeout(timer);
       scene.environment = null;
-      envMap?.dispose();
+      if (environment) environment.dispose();
+      else release();
     };
   }, [gl, scene]);
 

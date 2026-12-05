@@ -1,0 +1,91 @@
+
+> strand-barbershop@0.0.0 build
+> vite build --outDir C:\Users\illya\AppData\Local\Temp\strand-phase3-2026-12-01\workspace-build --emptyOutDir
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 1147 modules transformed.
+rendering chunks...
+computing gzip size...
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/robots.txt                                  0.06 kB │ gzip:   0.08 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/sitemap.xml                                 0.15 kB │ gzip:   0.14 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/index.html                                  6.96 kB │ gzip:   2.71 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/Cursor-7QUd4R-o.css                  1.58 kB │ gzip:   0.61 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/index-YHoia68m.css                  45.63 kB │ gzip:  10.37 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/rolldown-runtime-XKyaHtl9.js         0.72 kB │ gzip:   0.42 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/Cursor-C7ly9WWx.js                   6.37 kB │ gzip:   2.95 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/lenis-D8KRuS-9.js                   18.64 kB │ gzip:   5.38 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/Scissors3D-Bf0JZQbf.js              83.40 kB │ gzip:  25.60 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/react-three-fiber.esm-B5xygFD1.js  135.15 kB │ gzip:  44.02 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/index-CmYN1pU2.js                  452.95 kB │ gzip: 150.07 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/workspace-build/assets/three.module-BVO8XblM.js           753.02 kB │ gzip: 191.05 kB
+
+✓ built in 5.38s
+entry SHA256 47F8E75CAACAB40F742A430FF48D222ACE9A292C0C8A935E9F4D132F5663B0D1
+
+> strand-barbershop@0.0.0 test
+> node --test
+
+✔ next opening: today before it opens, else the next day with hours (1.7389ms)
+✔ every barber opens their own EasyWeek booking page (4.1639ms)
+✔ phone numbers in the usual Ukrainian spellings normalise to +380XXXXXXXXX (1.046ms)
+✔ phone rule: empty, short and valid numbers (0.4808ms)
+✔ free times: lead time, closing time and the barber's own visits (4.7153ms)
+✔ booking dates start tomorrow once today has no slot left (6.8193ms)
+✔ the request carries ids only; the ticket keeps its own copy (1.1172ms)
+✔ a barber price row opens EasyWeek with that barber and that service (2.0816ms)
+✔ a pair without a checked EasyWeek id falls back to the barber page (1.976ms)
+✔ a service with one id for every barber opens EasyWeek on it, the barber still to choose (2.0988ms)
+✔ a service whose id differs per barber, or nothing chosen, opens the general page (2.586ms)
+✔ every EasyWeek service id belongs to a service the barber offers on the site (0.6273ms)
+✔ a valid booking is written with names and length worked out on the server (48.2907ms)
+✔ text that would run as a formula is stored as plain text (4.8963ms)
+✔ services, add-ons and barbers the site does not offer are rejected (70.2064ms)
+✔ names, phones, dates and times are checked (16.5352ms)
+✔ an overlapping booking is refused, the same booking sent twice is written once (6.6539ms)
+✔ a cancelled booking frees its time (4.9869ms)
+✔ bookings typed in by hand ("18.11.2026", "9:00") still take their time (16.2899ms)
+✔ reading busy slots does not create the bookings sheet (5.0265ms)
+✔ the price sheet decides who does what, like applyPrices on the site (33.5078ms)
+✔ the honeypot answers ok and writes nothing (6.387ms)
+✔ slot length, booking window, lead time and visit length match site.booking (2.9595ms)
+✔ opening hours match site.hours on every day (1.9725ms)
+✔ barbers, services, durations and starting prices match site.team and site.services (0.8968ms)
+✔ the hero cut moves on without jumps: pivot, cut end and blade pressure (93.0554ms)
+✔ the flight through the cut lands the next section at rest, rising at the pace of the scroll (1.1797ms)
+✔ the corridor walks on at every scroll step, slower at each work, and puts each in focus (10.4617ms)
+✔ an untouched hero eases to rest and stops drawing, then wakes without a jump (12.8613ms)
+✔ on its way from the cut to the track the pair is hidden while it crosses the page (9.3108ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2258.9744
+
+> strand-barbershop@0.0.0 build
+> vite build --outDir C:\Users\illya\AppData\Local\Temp\strand-phase3-2026-12-01\pages --emptyOutDir
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 1147 modules transformed.
+rendering chunks...
+computing gzip size...
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/robots.txt                                  0.07 kB │ gzip:   0.09 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/sitemap.xml                                 0.16 kB │ gzip:   0.16 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/index.html                                  7.08 kB │ gzip:   2.72 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/Cursor-7QUd4R-o.css                  1.58 kB │ gzip:   0.61 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/index-B6D2R232.css                  45.65 kB │ gzip:  10.38 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/rolldown-runtime-XKyaHtl9.js         0.72 kB │ gzip:   0.42 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/Cursor-2Y6iP0-S.js                   6.37 kB │ gzip:   2.95 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/lenis-D8KRuS-9.js                   18.64 kB │ gzip:   5.38 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/Scissors3D-CMF_R2ic.js              83.41 kB │ gzip:  25.61 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/react-three-fiber.esm-DpIjomoC.js  135.15 kB │ gzip:  44.02 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/index-Ce9aC6JX.js                  452.96 kB │ gzip: 150.08 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase3-2026-12-01/pages/assets/three.module-BVO8XblM.js           753.02 kB │ gzip: 191.05 kB
+
+✓ built in 3.39s
+{"built":{"canonical":"https://shimerun.github.io/STRAND/","h1":1,"assets":7},"published":{"status":200,"canonical":"https://shimerun.github.io/STRAND/","h1":0,"assets":{"/STRAND/assets/jsx-runtime-BsPR_7g3.js":200,"/STRAND/images/favicon.webp":200,"/STRAND/fonts/montserrat-latin-wght-normal.woff2":200,"/STRAND/assets/index-fv59D1Hr.css":200,"/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2":200,"images/hero.webp":200,"https://shimerun.github.io/STRAND/images/og.jpg":200,"/STRAND/images/hero.webp":200,"/STRAND/assets/index-C9FMZGXO.js":200},"externalHosts":["www.google.com","www.instagram.com"]}}
+Pages prefix 13 HTTP responses 1 H1 0 errors

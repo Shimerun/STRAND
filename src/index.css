@@ -29,10 +29,20 @@
 
 /* Right gutter keeps text and controls clear of the scissors track. */
 :root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --content-left: calc(1.25rem + var(--safe-left));
+  --content-gutter: calc(var(--gutter) + var(--safe-right));
   --gutter: 40px;
   /* Concrete grain: sparse light specks (alpha 0…~6%, ~1% on average) from tileable fractal noise. */
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.95 0 0 0 0 0.95 0 0 0 0 0.95 0 0 0 0.24 -0.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
   --grain-size: 180px;
+}
+
+.safe-area-x {
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
 }
 
 @media (min-width: 1024px) {
@@ -93,6 +103,12 @@
 
   ::selection {
     @apply bg-accent text-bg;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  [data-hero-underlay] > .sticky {
+    clip-path: var(--hero-cover, none);
   }
 }
 
@@ -207,130 +223,10 @@ main {
   background-size: var(--grain-size), auto;
 }
 
-/* BarberCard (WorksOrbit): the works fly out of the portrait onto a ring tilted 70° away from the viewer and
-   circle it, staggered on the way out, all together on the way back. While off, the ring sits pushed back
-   behind the portrait, so the works slide out from behind it as it opens. Only transforms and opacity, so the
-   compositor runs it; the spin is paused, never running, while the orbit is off. Opacity sits on the
-   face only: on an element with 3D children it would flatten them. Reduced motion: the works fade in on the
-   ring and stand still. */
-.works-orbit {
-  --orbit-radius: 42%; /* of the photo width: the swipe row on phones has little room beside the card */
-  transform: translateZ(-120px) rotateX(70deg);
-}
-
-@media (min-width: 768px) {
-  .works-orbit {
-    --orbit-radius: 50%;
-  }
-}
-
-.works-orbit,
-.works-orbit-spin,
-.works-orbit-arm,
-.works-orbit-counter {
-  transform-style: preserve-3d;
-}
-
-.works-orbit-spin {
-  animation: works-orbit-spin 14s linear infinite paused;
-}
-
-.works-orbit,
-.works-orbit-arm,
-.works-orbit-counter {
-  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.works-orbit-arm {
-  transform: rotateZ(var(--orbit-angle)) translateX(calc(var(--orbit-radius) * 0.4));
-}
-
-.works-orbit-counter {
-  transform: rotateZ(calc(var(--orbit-angle) * -1)) scale3d(0.75, 0.75, 0.75);
-}
-
-.works-orbit-face {
-  opacity: 0;
-  animation: works-orbit-face 14s linear infinite paused;
-  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-/* On: the card is hovered or keyboard-focused, or (touch screens) its photo is in view. */
-:is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) :is(.works-orbit-spin, .works-orbit-face) {
-  animation-play-state: running;
-}
-
-.group:hover .works-orbit,
-.group:has(:focus-visible) .works-orbit,
-.works-orbit[data-active] {
-  transform: translateZ(0) rotateX(70deg);
-  transition: transform 1.6s cubic-bezier(0.45, 0, 0.25, 1);
-}
-
-:is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) .works-orbit-arm {
-  transform: rotateZ(var(--orbit-angle)) translateX(var(--orbit-radius));
-}
-
-:is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) .works-orbit-counter {
-  transform: rotateZ(calc(var(--orbit-angle) * -1)) scale3d(1, 1, 1);
-}
-
-:is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) :is(.works-orbit-arm, .works-orbit-counter) {
-  transition: transform 1.6s cubic-bezier(0.45, 0, 0.25, 1) var(--orbit-delay);
-}
-
-:is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) .works-orbit-face {
-  opacity: 1;
-  /* Late and slow: a card that ends in front of the portrait passes through it fading in, not fully drawn. */
-  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1) calc(var(--orbit-delay) + 0.35s);
-}
-
-@keyframes works-orbit-spin {
-  to {
-    transform: rotateZ(360deg);
-  }
-}
-
-/* Undoes the spin, then the ring's tilt (-70deg, matching .works-orbit), so the card faces the viewer. */
-@keyframes works-orbit-face {
-  from {
-    transform: rotateZ(0deg) rotateX(-70deg);
-  }
-  to {
-    transform: rotateZ(-360deg) rotateX(-70deg);
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .works-orbit,
-  .group:hover .works-orbit,
-  .group:has(:focus-visible) .works-orbit,
-  .works-orbit[data-active] {
-    transform: rotateX(70deg);
-    transition: none;
-  }
-
   .barber-pole-stripes,
-  .scroll-cue-glint,
-  .works-orbit-spin,
-  .works-orbit-face {
+  .scroll-cue-glint {
     animation: none;
-  }
-
-  .works-orbit-face {
-    transform: rotateX(-70deg);
-  }
-
-  .works-orbit-arm,
-  :is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) .works-orbit-arm {
-    transform: rotateZ(var(--orbit-angle)) translateX(var(--orbit-radius));
-    transition: none;
-  }
-
-  .works-orbit-counter,
-  :is(.group:hover .works-orbit, .group:has(:focus-visible) .works-orbit, .works-orbit[data-active]) .works-orbit-counter {
-    transform: rotateZ(calc(var(--orbit-angle) * -1));
-    transition: none;
   }
 }
 

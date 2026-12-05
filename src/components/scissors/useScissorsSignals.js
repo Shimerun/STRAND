@@ -2,8 +2,8 @@ import { useCallback, useEffect, useRef } from 'react';
 import { useMotionValue, useMotionValueEvent, useScroll, useSpring } from 'framer-motion';
 import { clamp01 } from '../../lib/heroCut.js';
 import { TOP_ID } from '../../lib/scroll.js';
-import { dockRange } from './pose.js';
-import { END_SELECTOR, bindRig } from './rig.js';
+import { CUT_LINE, dockRange } from './pose.js';
+import { END_SELECTOR, bindRig, getScene } from './rig.js';
 
 const DOCK_SPRING = { stiffness: 120, damping: 24 };
 const FRAME_SELECTOR = '[data-hero-frame]';
@@ -39,11 +39,12 @@ const dockFor = (scrollY, { heroHeight, cutPin }) => {
  * measured here, when the layout changes, so the per-frame motion (rigMotion.js) never reads the DOM. Each
  * change calls requestFrame (renderers draw on demand); nothing is requested while the tab is hidden.
  */
-export function useScissorsSignals(requestFrame) {
-  const signals = useRef({
+export function useScissorsSignals(requestFrame, poseRef) {
+  const signals = useRef(null);
+  signals.current ??= {
     gutter: 0,
-    pageWidth: document.documentElement.clientWidth,
-    pageHeight: document.documentElement.scrollHeight,
+    pageWidth: window.innerWidth,
+    pageHeight: window.innerHeight,
     // The window, measured on resize: reading innerWidth / innerHeight in per-frame code made the browser
     // recompute the layout first, every frame.
     viewWidth: window.innerWidth,
@@ -55,14 +56,18 @@ export function useScissorsSignals(requestFrame) {
     heroVisible: true,
     pageHidden: document.hidden,
     pointer: { x: 0, y: 0 },
-  });
+  };
   const { scrollY } = useScroll();
   const dockTarget = useMotionValue(dockFor(window.scrollY, signals.current));
   const dock = useSpring(dockTarget, DOCK_SPRING);
 
   const wake = useCallback(() => {
-    if (!signals.current.pageHidden) requestFrame();
-  }, [requestFrame]);
+    const { pageHidden, endTop, viewHeight } = signals.current;
+    if (pageHidden) return;
+    // After the booking fade, the footer wakes the rig when it borrows the shears.
+    if (poseRef.current?.opacity === 0 && endTop !== null && endTop - scrollY.get() < viewHeight * CUT_LINE && !getScene()?.weight) return;
+    requestFrame();
+  }, [requestFrame, poseRef, scrollY]);
 
   useMotionValueEvent(scrollY, 'change', (value) => {
     dockTarget.set(dockFor(value, signals.current));
@@ -74,9 +79,9 @@ export function useScissorsSignals(requestFrame) {
 
   useEffect(() => {
     const hero = document.getElementById(TOP_ID);
-    const frame = hero?.querySelector(FRAME_SELECTOR) ?? hero;
     const end = document.querySelector(END_SELECTOR);
     const measure = () => {
+      const frame = hero?.querySelector(FRAME_SELECTOR) ?? hero;
       signals.current.gutter = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gutter')) || 0;
       signals.current.pageWidth = document.documentElement.clientWidth;
       signals.current.pageHeight = document.documentElement.scrollHeight;
@@ -131,5 +136,5 @@ export function useScissorsSignals(requestFrame) {
     return () => window.removeEventListener('pointermove', onMove);
   }, [wake]);
 
-  return { signals, scrollY, dock };
+  return { signals, scrollY, dock, wake };
 }

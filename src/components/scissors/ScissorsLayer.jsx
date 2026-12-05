@@ -1,12 +1,13 @@
-import { lazy, Suspense, useCallback, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { usePrefersReducedMotion } from '../../lib/useMediaQuery.js';
 import { hasWebGL, isLowEndDevice, isWebGLOff, rememberWebGLOff } from '../../lib/webgl.js';
 import ErrorBoundary from '../ErrorBoundary.jsx';
 import CutReveal from './CutReveal.jsx';
 import ScissorsFallback from './ScissorsFallback.jsx';
+import { createRigMotion } from './rigMotion.js';
+import { useScissorsSignals } from './useScissorsSignals.js';
 
-// The 3D chunk (three.js, R3F, the model) loads only when every check below passes, in steps: each module graph is
-// evaluated in a task of its own, so no single task holds the page for long.
+// Yield between module evaluations so the deferred renderer still leaves time for input.
 const nextTask = () => new Promise((resolve) => setTimeout(resolve, 0));
 const Scissors3D = lazy(() =>
   import('three')
@@ -24,32 +25,70 @@ function pickMode() {
 }
 
 /**
- * Signature shears: WebGL when the device can afford it, otherwise the 2D SVG fallback. Reduced motion (followed
+ * Signature shears: WebGL when the device can afford it, otherwise the model's rendered halves. Reduced motion (followed
  * live) unmounts both for the still pair, which stops their frames and listeners.
  */
-export default function ScissorsLayer() {
-  const reduce = usePrefersReducedMotion();
-  const [mode, setMode] = useState(pickMode);
+function MovingScissors() {
+  const [mode, setMode] = useState(null);
+  const [ready, setReady] = useState(false);
+  const [posterFinished, setPosterFinished] = useState(false);
+  const [step] = useState(createRigMotion);
+  const poseRef = useRef(null);
+  const drawRef = useRef(null);
+  const draw = useCallback(() => drawRef.current?.(), []);
+  const controls = { ...useScissorsSignals(draw, poseRef), step, poseRef, drawRef };
+  // The poster follows the first scroll while the renderer starts in the background.
+  useEffect(() => {
+    let idle = 0;
+    let timer = 0;
+    const choose = () => setMode(pickMode());
+    const whenIdle = () => {
+      if ('requestIdleCallback' in window) idle = window.requestIdleCallback(choose, { timeout: 2000 });
+      else timer = window.setTimeout(choose, 200);
+    };
+    if (document.readyState === 'complete') whenIdle();
+    else window.addEventListener('load', whenIdle, { once: true });
+    return () => {
+      window.removeEventListener('load', whenIdle);
+      if (idle) window.cancelIdleCallback(idle);
+      window.clearTimeout(timer);
+    };
+  }, []);
+  const onReady = useCallback(() => setReady(true), []);
+  const finishPoster = useCallback(() => setPosterFinished(true), []);
   const toFlat = useCallback(() => setMode(MODE.flat), []);
   const toFlatForSession = useCallback(() => {
     rememberWebGLOff();
     setMode(MODE.flat);
   }, []);
 
-  if (reduce) return <ScissorsFallback still />;
-
   return (
     <>
       <CutReveal />
-      {mode === MODE.flat ? (
-        <ScissorsFallback />
-      ) : (
-        <ErrorBoundary fallback={<ScissorsFallback />}>
+      {mode === MODE.webgl && (
+        <ErrorBoundary fallback={ready ? <ScissorsFallback controls={controls} /> : null}>
           <Suspense fallback={null}>
-            <Scissors3D onLost={toFlat} onSlow={toFlatForSession} />
+            <Scissors3D controls={controls} active={ready} onReady={onReady} onLost={toFlat} onSlow={toFlatForSession} />
           </Suspense>
         </ErrorBoundary>
       )}
+      {(mode === MODE.flat || !posterFinished) && (
+        <ScissorsFallback controls={controls} onHandoff={mode === MODE.webgl && ready ? finishPoster : null} />
+      )}
     </>
   );
+}
+
+export default function ScissorsLayer() {
+  const reduce = usePrefersReducedMotion();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    // Give the interactive hero a paint before measuring and mounting the decorative rig.
+    let frame = requestAnimationFrame(() => {
+      frame = requestAnimationFrame(() => setMounted(true));
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
+  if (!mounted) return null;
+  return reduce ? <ScissorsFallback still /> : <MovingScissors />;
 }

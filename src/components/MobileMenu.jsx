@@ -21,11 +21,11 @@ const item = {
 };
 const itemFade = { hidden: { opacity: 0 }, visible: { opacity: 1, transition: { duration: 0.5 } } };
 
-export default function MobileMenu({ id, onClose }) {
+// opener: the menu toggle, which gets focus back when the menu closes.
+export default function MobileMenu({ id, opener, onClose }) {
   const rootRef = useRef(null);
   const closeRef = useRef(null);
-  // Header restores focus to the menu toggle itself.
-  const onKeyDown = useDialog(rootRef, closeRef, onClose, { restoreFocus: false });
+  const onKeyDown = useDialog(rootRef, closeRef, onClose, { opener });
   const reduce = usePrefersReducedMotion();
   const { nav, cta } = site.ui;
 
@@ -33,11 +33,12 @@ export default function MobileMenu({ id, onClose }) {
     const desktop = window.matchMedia(DESKTOP_QUERY);
     const onChange = (event) => event.matches && onClose();
     desktop.addEventListener('change', onChange);
+    if (desktop.matches) onClose();
     return () => desktop.removeEventListener('change', onChange);
   }, [onClose]);
 
-  // Scroll must be unlocked before scrolling: a stopped Lenis ignores scrollTo. Closing first, because it hands
-  // focus back to the menu button and scrollToId then moves it on to the section.
+  // Scroll must be unlocked before scrolling: a stopped Lenis ignores scrollTo. The section takes focus once the menu
+  // has gone and the page behind it is no longer inert (useDialog).
   const go = (target) => (event) => {
     event.preventDefault();
     onClose();
@@ -54,15 +55,15 @@ export default function MobileMenu({ id, onClose }) {
       aria-label={cta.menu}
       data-lenis-prevent
       onKeyDown={onKeyDown}
-      className="fixed inset-0 z-50 overflow-y-auto bg-bg lg:hidden"
+      className="safe-area-x fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-bg lg:hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.3, ease: EASE_REVEAL }}
     >
       <div className="flex min-h-full flex-col">
-        <div className="flex h-header shrink-0 items-center justify-between px-5">
-          <span className="flex items-center gap-3">
+        <div className="flex h-header shrink-0 items-center justify-between px-[20px] pt-[var(--safe-top)]">
+          <span className="flex items-center gap-[12px]">
             <SpinningPole />
             <Logo />
           </span>
@@ -76,7 +77,7 @@ export default function MobileMenu({ id, onClose }) {
                 <a
                   href={`#${target}`}
                   onClick={go(target)}
-                  className="block py-2 text-3xl font-extrabold uppercase tracking-heading transition-colors duration-300 hover:text-concrete"
+                  className="block py-2 text-3xl font-extrabold uppercase tracking-heading transition-colors duration-300 [overflow-wrap:anywhere] hover:text-concrete"
                 >
                   {label}
                 </a>

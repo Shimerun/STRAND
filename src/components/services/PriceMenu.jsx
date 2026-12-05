@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { site } from '../../data/site.js';
 import { externalBookingUrl, externalChoiceFor } from '../../lib/booking.js';
 import { useBooking } from '../../lib/bookingContext.jsx';
@@ -70,14 +71,14 @@ function BarberPrices({ service }) {
           <li key={slug} className="border-b border-line">
             <BookButton
               variant="link"
-              className="w-full !justify-between !normal-case !tracking-normal"
-              label={<><span className="sr-only">{site.ui.cta.book}: </span>{name}</>}
+              className="w-full flex-wrap !justify-between gap-y-1 !normal-case !tracking-normal lg:flex-nowrap"
+              label={<span className="min-w-0 text-left [overflow-wrap:anywhere]"><span className="sr-only">{site.ui.cta.book}: </span>{name}</span>}
               barber={slug}
               service={service.id}
               track={{ where: 'price-menu', service: service.id, barber: slug }}
               onClick={() => openBooking({ service: service.id, barber: slug })}
             >
-              <span className="flex items-center gap-3 tabular-nums">
+              <span className="ml-auto flex max-w-full items-center gap-3 tabular-nums [overflow-wrap:anywhere]">
                 {formatPrice(service.prices[slug])}
                 <ArrowIcon className="text-concrete transition-[transform,color] duration-150 group-hover:translate-x-1 group-hover:text-text" />
               </span>
@@ -91,6 +92,37 @@ function BarberPrices({ service }) {
   );
 }
 
+function PriceRow({ service }) {
+  // The summary and description are present immediately. Mount the booking controls once it opens.
+  const [visited, setVisited] = useState(false);
+  return (
+    <li className="break-inside-avoid border-b border-line">
+      <details name={GROUP} className="group/row" onToggle={(event) => {
+        if (event.currentTarget.open) setVisited(true);
+      }}>
+        <summary className="flex min-h-11 cursor-pointer list-none flex-wrap items-start justify-between gap-x-4 gap-y-2 py-4 lg:flex-nowrap [&::-webkit-details-marker]:hidden">
+          <span className="min-w-0 flex-[1_1_min(10ch,100%)] [overflow-wrap:anywhere] lg:flex-initial">
+            <span className="block font-bold leading-snug">{service.name}</span>
+            <span className="mt-1 block text-sm text-concrete">{formatDuration(service.durationMin)}</span>
+            {/* Age limits and the consultation stay on the row itself, not behind the fold. */}
+            {service.note && <span className="mt-1 block text-sm text-accent-light">{service.note}</span>}
+          </span>
+          <span className="flex max-w-full shrink-0 items-center gap-4">
+            <span className="min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]">{formatPriceRange(service.prices, { from: service.from === true })}</span>
+            <PlusIcon />
+          </span>
+        </summary>
+        <div className="pb-5 pr-7">
+          <p className="max-w-prose text-sm leading-relaxed text-concrete [overflow-wrap:anywhere]">{service.description}</p>
+          {visited && (new Set(Object.values(service.prices)).size > 1
+            ? <BarberPrices service={service} />
+            : <BookLink service={service} />)}
+        </div>
+      </details>
+    </li>
+  );
+}
+
 /**
  * The services that are not cards, as a price menu: name, time and price on one row; opening a row shows what
  * the service is and the way to book it (per barber when their prices differ). Native <details>, so it works without script and with a keyboard;
@@ -99,28 +131,7 @@ function BarberPrices({ service }) {
 export default function PriceMenu({ services }) {
   return (
     <ul className="price-menu border-t border-line lg:columns-2 lg:gap-x-16">
-      {services.map((service) => (
-        <li key={service.id} className="break-inside-avoid border-b border-line">
-          <details name={GROUP} className="group/row">
-            <summary className="flex min-h-11 cursor-pointer list-none items-start justify-between gap-4 py-4 [&::-webkit-details-marker]:hidden">
-              <span className="min-w-0">
-                <span className="block font-bold leading-snug">{service.name}</span>
-                <span className="mt-1 block text-sm text-concrete">{formatDuration(service.durationMin)}</span>
-                {/* Age limits and the consultation stay on the row itself, not behind the fold. */}
-                {service.note && <span className="mt-1 block text-sm text-accent-light">{service.note}</span>}
-              </span>
-              <span className="flex shrink-0 items-center gap-4">
-                <span className="font-bold tabular-nums">{formatPriceRange(service.prices, { from: service.from === true })}</span>
-                <PlusIcon />
-              </span>
-            </summary>
-            <div className="pb-5 pr-7">
-              <p className="max-w-prose text-sm leading-relaxed text-concrete">{service.description}</p>
-              {new Set(Object.values(service.prices)).size > 1 ? <BarberPrices service={service} /> : <BookLink service={service} />}
-            </div>
-          </details>
-        </li>
-      ))}
+      {services.map((service) => <PriceRow key={service.id} service={service} />)}
     </ul>
   );
 }

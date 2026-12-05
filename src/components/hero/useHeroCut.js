@@ -13,6 +13,7 @@ const SAG = { drop: 0.04, maxTan: 0.1 };
 // The top piece reaches `overlap` px under the flap (from `below` px under the cutting point down): no hairline.
 const SEAM = { overlap: 1.5, below: 4 };
 const PARALLAX = 20; // % of the photo height over the whole hero scroll
+const CTA_AWAY = 10_000; // px, far below the frame, whose overflow clips it: off screen for the mobile bar
 const polygon = (points) => `polygon(${points.map(({ x, y }) => `${x}px ${y}px`).join(', ')})`;
 const started = (points) => points?.length > 1; // the cut has entered the frame
 
@@ -23,23 +24,30 @@ const started = (points) => points?.length > 1; // the cut has entered the frame
  * whole pin (see Hero.jsx). Then one camera flies through the cut and the underlay comes up to full size.
  * underlayRef: the sticky element holding that content (absent under reduced motion).
  */
-export function useHeroCut(sectionRef, frameRef, underlayRef, enabled) {
+export function useHeroCut(sectionRef, frameRef, underlayRef, ready, enabled, onTallChange) {
   const { scrollY } = useScroll();
   const width = useMotionValue(0);
   const height = useMotionValue(0);
   const pin = useMotionValue(0);
+  const ctaRef = useRef(null); // the booking button's stand-in (HeroContent)
+  const ctaRight = useMotionValue(0);
   const scene = useRef(null); // the planes of the section under the cut (portalPlanes.js)
-  const phases = useTransform([scrollY, pin], ([y, p]) => heroCutPhases(y, p));
+  const progress = useTransform([scrollY, pin], ([y, p]) => (p > 0 ? clamp01(y / p) : 0));
+  const phases = useTransform(progress, (value) => heroCutPhases(value, 1));
   const split = useTransform(phases, (phase) => phase.split);
   const camera = useTransform(split, portalCamera);
   // Where the flight has the section under the cut: camera travel and rise (riseAt); null outside the pin.
   const flight = useTransform([scrollY, pin, camera, height], ([y, p, c, h]) => (p > 0 && y < p ? { c, rise: riseAt(p - y, PORTAL.rise * h) } : null));
   useMotionValueEvent(flight, 'change', (state) => writePlanes(scene.current, state));
 
-  useHeroMeasure({ sectionRef, frameRef, underlayRef, enabled, width, height, pin, flight, scene });
+  useHeroMeasure({ sectionRef, frameRef, underlayRef, ctaRef, ready, enabled, onTallChange, width, height, pin, ctaRight, flight, scene });
 
   const state = useTransform([phases, width, height], ([phase, w, h]) => (w ? cutState(phase.along, w, h) : null));
   const soFar = useTransform([state, width, height], ([s, w, h]) => (s ? cutSoFar(cutGeometry(w, h), s.cutEnd) : null));
+  // The booking button is whole, and can be used, until the cut passes its right edge or the halves part. shortcut:
+  // takes the button to lie below the line, as on every screen that has the mobile bar; test the line's height there
+  // if a layout ever puts it above.
+  const ctaUsable = useTransform([split, soFar, ctaRight], ([s, points, right]) => s === 0 && !(started(points) && points.at(-1).x < right));
   const share = useTransform(state, (s) => s?.share ?? 0);
   const flapEdge = useTransform([soFar, state], ([points, s]) => (started(points) ? wedged(points, s.press) : points));
   const fold = useTransform(share, foldAt);
@@ -57,6 +65,7 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, enabled) {
   return {
     state,
     split,
+    cta: { ref: ctaRef, usable: ctaUsable, away: useTransform(ctaUsable, (usable) => (usable ? 0 : CTA_AWAY)) },
     soFar,
     size: { width, height },
     camera,

@@ -8,7 +8,7 @@ import BookButton from '../BookButton.jsx';
 import InstagramIcon from '../InstagramIcon.jsx';
 import StarIcon from '../StarIcon.jsx';
 import { initials } from './photo.js';
-import ProfileWorks from './ProfileWorks.jsx';
+import BarberWorks from './BarberWorks.jsx';
 
 const LABEL = 'text-xs font-medium tracking-heading text-concrete';
 const ROW = 'flex w-full items-start justify-between gap-4 py-4 text-left';
@@ -31,7 +31,6 @@ function handleOf(url) {
 export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
   const { slug, name, role, rating, instagram } = barber;
   const { cta, team } = site.ui;
-  const works = site.works.filter((work) => work.barber === slug);
 
   const bookService = (serviceId) => {
     track(EVENTS.bookClick, { where: 'profile-price', barber: slug, service: serviceId });
@@ -84,11 +83,7 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
         onClick={() => onBook()}
       />
 
-      {works.length > 0 && (
-        <section aria-label={team.works} className="mt-10">
-          <ProfileWorks works={works} heading={<h3 className={LABEL}>{team.works}</h3>} />
-        </section>
-      )}
+      <BarberWorks barber={barber} inProfile />
 
       <section aria-label={team.prices} className="mt-10">
         <h3 className={LABEL}>{team.prices}</h3>

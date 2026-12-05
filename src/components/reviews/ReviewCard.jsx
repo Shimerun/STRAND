@@ -48,7 +48,7 @@ export function GoogleReview({ review, placeUrl }) {
           </span>
         </span>
       </figcaption>
-      <blockquote className="mt-4 flex-1 leading-relaxed">
+      <blockquote className="mt-4 flex-1 leading-relaxed [overflow-wrap:anywhere]">
         <p className="line-clamp-[8]">{review.text}</p>
       </blockquote>
       <p className="mt-5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-concrete">
@@ -68,7 +68,7 @@ export function GoogleReview({ review, placeUrl }) {
 export function SiteReview({ review }) {
   return (
     <figure>
-      <blockquote className="text-balance text-2xl font-medium leading-snug md:text-4xl md:leading-tight">
+      <blockquote className="text-balance text-2xl font-medium leading-snug [overflow-wrap:anywhere] md:text-4xl md:leading-tight">
         <p>«{review.text}»</p>
       </blockquote>
       <figcaption className="mt-4 text-xs uppercase tracking-heading text-concrete">

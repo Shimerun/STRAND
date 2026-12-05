@@ -60,8 +60,8 @@ export default function BarberProfile({ barber, onClose }) {
         data-lenis-prevent
         className="absolute inset-0 overflow-y-auto overscroll-contain outline-none"
       >
-        <div className="flex min-h-full flex-col">
-          <motion.div {...contentProps} className="sticky top-0 z-10 flex h-header shrink-0 items-center justify-between bg-bg px-5 lg:px-8">
+        <div className="safe-area-x flex min-h-full flex-col">
+          <motion.div {...contentProps} className="sticky top-0 z-10 flex h-header shrink-0 items-center justify-between bg-bg px-5 pt-[var(--safe-top)] lg:px-8">
             {/* The name stays in view however far the works and prices scroll (phones show it alone). */}
             <p className="min-w-0 truncate text-xs font-medium uppercase tracking-heading text-concrete">
               <span className="hidden sm:inline">{team.profile} · </span>

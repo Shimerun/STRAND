@@ -1,0 +1,32 @@
+[
+  {
+    "url": "http://127.0.0.1:4482/STRAND/",
+    "version": "12.8.2",
+    "performance": 91,
+    "accessibility": 100,
+    "seo": 100,
+    "LCP": 2931.8288,
+    "TBT": 161.5,
+    "CLS": 0
+  },
+  {
+    "url": "http://127.0.0.1:4482/STRAND/",
+    "version": "12.8.2",
+    "performance": 93,
+    "accessibility": 100,
+    "seo": 100,
+    "LCP": 2925.2626,
+    "TBT": 50,
+    "CLS": 0
+  },
+  {
+    "url": "http://127.0.0.1:4482/STRAND/",
+    "version": "12.8.2",
+    "performance": 93,
+    "accessibility": 100,
+    "seo": 100,
+    "LCP": 2923.7969000000003,
+    "TBT": 56,
+    "CLS": 0
+  }
+]

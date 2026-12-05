@@ -1,0 +1,505 @@
+{
+  "webkit": [
+    {
+      "percent": 0,
+      "meanAbsoluteChannelDelta": 1.5466,
+      "sharePixelsOver16": 0.017997,
+      "boundingBoxOver16": [
+        26,
+        20,
+        285,
+        606
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 5,
+      "meanAbsoluteChannelDelta": 2.1148,
+      "sharePixelsOver16": 0.023092,
+      "boundingBoxOver16": [
+        26,
+        20,
+        381,
+        742
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 10,
+      "meanAbsoluteChannelDelta": 0.2419,
+      "sharePixelsOver16": 0.003641,
+      "boundingBoxOver16": [
+        26,
+        20,
+        392,
+        461
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 15,
+      "meanAbsoluteChannelDelta": 0.0538,
+      "sharePixelsOver16": 0.000532,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 20,
+      "meanAbsoluteChannelDelta": 0.0,
+      "sharePixelsOver16": 0.0,
+      "boundingBoxOver16": null,
+      "equalGeometry": true
+    },
+    {
+      "percent": 25,
+      "meanAbsoluteChannelDelta": 0.0026,
+      "sharePixelsOver16": 6.9e-05,
+      "boundingBoxOver16": [
+        27,
+        20,
+        34,
+        48
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 30,
+      "meanAbsoluteChannelDelta": 0.0236,
+      "sharePixelsOver16": 0.000329,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        50
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 35,
+      "meanAbsoluteChannelDelta": 0.0414,
+      "sharePixelsOver16": 0.000454,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 40,
+      "meanAbsoluteChannelDelta": 0.0017,
+      "sharePixelsOver16": 3.9e-05,
+      "boundingBoxOver16": [
+        27,
+        24,
+        34,
+        50
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 45,
+      "meanAbsoluteChannelDelta": 0.0072,
+      "sharePixelsOver16": 0.000191,
+      "boundingBoxOver16": [
+        27,
+        20,
+        35,
+        50
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 50,
+      "meanAbsoluteChannelDelta": 0.0283,
+      "sharePixelsOver16": 0.000367,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 55,
+      "meanAbsoluteChannelDelta": 0.0133,
+      "sharePixelsOver16": 0.000251,
+      "boundingBoxOver16": [
+        26,
+        20,
+        35,
+        50
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 60,
+      "meanAbsoluteChannelDelta": 0.0335,
+      "sharePixelsOver16": 0.000397,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 65,
+      "meanAbsoluteChannelDelta": 0.0709,
+      "sharePixelsOver16": 0.000651,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 70,
+      "meanAbsoluteChannelDelta": 0.0729,
+      "sharePixelsOver16": 0.00066,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 75,
+      "meanAbsoluteChannelDelta": 0.0611,
+      "sharePixelsOver16": 0.000579,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 80,
+      "meanAbsoluteChannelDelta": 0.0668,
+      "sharePixelsOver16": 0.000618,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 85,
+      "meanAbsoluteChannelDelta": 0.0677,
+      "sharePixelsOver16": 0.000627,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 90,
+      "meanAbsoluteChannelDelta": 0.0658,
+      "sharePixelsOver16": 0.000609,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 95,
+      "meanAbsoluteChannelDelta": 0.0667,
+      "sharePixelsOver16": 0.000621,
+      "boundingBoxOver16": [
+        26,
+        20,
+        36,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 100,
+      "meanAbsoluteChannelDelta": 0.1365,
+      "sharePixelsOver16": 0.00187,
+      "boundingBoxOver16": [
+        26,
+        20,
+        392,
+        208
+      ],
+      "equalGeometry": true
+    }
+  ],
+  "chromium": [
+    {
+      "percent": 0,
+      "meanAbsoluteChannelDelta": 0.753,
+      "sharePixelsOver16": 0.009073,
+      "boundingBoxOver16": [
+        169,
+        20,
+        1392,
+        846
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 5,
+      "meanAbsoluteChannelDelta": 1.5594,
+      "sharePixelsOver16": 0.015039,
+      "boundingBoxOver16": [
+        169,
+        20,
+        1385,
+        625
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 10,
+      "meanAbsoluteChannelDelta": 0.2841,
+      "sharePixelsOver16": 0.003436,
+      "boundingBoxOver16": [
+        169,
+        20,
+        1439,
+        503
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 15,
+      "meanAbsoluteChannelDelta": 0.0353,
+      "sharePixelsOver16": 0.000281,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 20,
+      "meanAbsoluteChannelDelta": 0.033,
+      "sharePixelsOver16": 0.000272,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 25,
+      "meanAbsoluteChannelDelta": 0.0328,
+      "sharePixelsOver16": 0.000275,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 30,
+      "meanAbsoluteChannelDelta": 0.0347,
+      "sharePixelsOver16": 0.000282,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 35,
+      "meanAbsoluteChannelDelta": 0.0317,
+      "sharePixelsOver16": 0.000272,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 40,
+      "meanAbsoluteChannelDelta": 0.033,
+      "sharePixelsOver16": 0.000279,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 45,
+      "meanAbsoluteChannelDelta": 0.0338,
+      "sharePixelsOver16": 0.000276,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 50,
+      "meanAbsoluteChannelDelta": 0.0335,
+      "sharePixelsOver16": 0.000281,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 55,
+      "meanAbsoluteChannelDelta": 0.0341,
+      "sharePixelsOver16": 0.000281,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 60,
+      "meanAbsoluteChannelDelta": 0.0335,
+      "sharePixelsOver16": 0.000276,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 65,
+      "meanAbsoluteChannelDelta": 0.0336,
+      "sharePixelsOver16": 0.00028,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 70,
+      "meanAbsoluteChannelDelta": 0.034,
+      "sharePixelsOver16": 0.00028,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 75,
+      "meanAbsoluteChannelDelta": 0.0348,
+      "sharePixelsOver16": 0.000282,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 80,
+      "meanAbsoluteChannelDelta": 0.0344,
+      "sharePixelsOver16": 0.000277,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 85,
+      "meanAbsoluteChannelDelta": 0.0333,
+      "sharePixelsOver16": 0.000273,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 90,
+      "meanAbsoluteChannelDelta": 0.035,
+      "sharePixelsOver16": 0.000282,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 95,
+      "meanAbsoluteChannelDelta": 0.0347,
+      "sharePixelsOver16": 0.000281,
+      "boundingBoxOver16": [
+        169,
+        20,
+        180,
+        51
+      ],
+      "equalGeometry": true
+    },
+    {
+      "percent": 100,
+      "meanAbsoluteChannelDelta": 0.0455,
+      "sharePixelsOver16": 0.000654,
+      "boundingBoxOver16": [
+        166,
+        20,
+        1433,
+        336
+      ],
+      "equalGeometry": true
+    }
+  ]
+}

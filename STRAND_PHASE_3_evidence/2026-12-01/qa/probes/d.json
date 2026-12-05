@@ -1,0 +1,58 @@
+{
+  "name": "d",
+  "errors": [],
+  "initial": {
+    "media": [
+      256,
+      101
+    ],
+    "h1": 1,
+    "bodyNodes": 1028,
+    "detailsLinks": 33
+  },
+  "requests": [
+    "/",
+    "/fonts/montserrat-cyrillic-wght-normal.woff2",
+    "/fonts/montserrat-latin-wght-normal.woff2",
+    "/assets/index-BplRwBIb.js",
+    "/assets/rolldown-runtime-XKyaHtl9.js",
+    "/assets/jsx-runtime-NmdJFA-0.js",
+    "/assets/index-YHoia68m.css",
+    "/images/hero.webp",
+    "/images/favicon.webp",
+    "/images/works/work-03.webp",
+    "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+    "/images/about.webp",
+    "/assets/three.module-BVO8XblM.js",
+    "/assets/react-three-fiber.esm-DCk-RAqc.js",
+    "/assets/Scissors3D-Bi9d6ceF.js",
+    "/models/scissors-mobile.glb",
+    "/images/team/oleh-dok-768.webp",
+    "/images/works/work-07.webp",
+    "/images/works/work-09.webp",
+    "/images/works/work-11.webp",
+    "/images/works/work-13.webp",
+    "/images/works/thumbs/work-01.webp",
+    "/images/works/thumbs/work-02.webp",
+    "/images/favicon.webp",
+    "/images/works/thumbs/work-04.webp",
+    "/images/works/thumbs/work-05.webp",
+    "/images/works/thumbs/work-06.webp",
+    "/assets/BarberProfile-s4V339bG.js",
+    "/images/team/oleh-dok.jpg",
+    "/images/works/work-14.webp",
+    "/images/works/work-15.webp"
+  ],
+  "service": {
+    "count": 6,
+    "serviceHref": "https://booking.easyweek.com.ua/strand/team/303068/319634/961628?lang=uk-UA&theme=custom"
+  },
+  "anchor": {
+    "hash": "#about",
+    "focus": "about",
+    "rest": "971",
+    "y": 1044
+  },
+  "dialogDuringDelay": 0,
+  "firstDialogDelayMs": 2337
+}

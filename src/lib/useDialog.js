@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { lockScroll, unlockScroll } from './scroll.js';
+import { lockScroll, takePendingFocus, unlockScroll } from './scroll.js';
 
 const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])';
 
@@ -19,32 +19,36 @@ function pageBehind(root) {
 
 /**
  * Modal dialog behaviour for `rootRef`: locks the page scroll, focuses `initialRef` (or the root), keeps Tab
- * inside, makes the page behind it inert, closes on Escape and hands focus back to the opener. `opener`: the
- * element that opened it; a tap does not always focus it (Safari), so document.activeElement is only the fallback.
- * Returns the root's keydown handler.
+ * inside, makes the page behind it inert, closes on Escape and hands focus back to the opener, or on to the section
+ * a link in it went to (scroll.js takePendingFocus). `opener`: the element that opened it; a tap does not always
+ * focus it (Safari), so document.activeElement is only the fallback. Returns the root's keydown handler.
  */
-export function useDialog(rootRef, initialRef, onClose, { restoreFocus = true, opener: givenOpener = null } = {}) {
+export function useDialog(rootRef, initialRef, onClose, { opener: givenOpener = null, manageScroll = true } = {}) {
   // Captured at first render: under StrictMode the effect re-runs after focus has already moved.
   const [opener] = useState(() => givenOpener ?? document.activeElement);
 
   useEffect(() => {
     const root = rootRef.current;
-    lockScroll();
+    if (manageScroll) lockScroll();
     // A dialog portaled to <body> (profile, lightbox) leaves the whole page behind it; one inside the page
     // (the menu) leaves its siblings up the tree. Neither can then be reached with Tab or a screen reader.
     const behind = root ? pageBehind(root).filter((el) => !el.inert) : [];
     behind.forEach((el) => (el.inert = true));
+    takePendingFocus(); // a stale one from before the dialog opened
     (initialRef?.current ?? root)?.focus();
     return () => {
       behind.forEach((el) => (el.inert = false));
-      unlockScroll();
-      // Not when an action in the dialog already sent focus on (a booking button moves it to the form): the
-      // cleanup runs only after the exit animation and would pull it back.
+      if (manageScroll) unlockScroll();
+      // Runs after the exit animation, with the page interactive again: focus could not move there before. The
+      // section was scrolled to already, so it takes focus where it is.
+      const section = takePendingFocus();
+      if (canTakeFocus(section)) return section.focus({ preventScroll: true });
+      // Not when an action in the dialog already sent focus on: it would be pulled back.
       const active = document.activeElement;
       const lost = !active || active === document.body || root?.contains(active);
-      if (restoreFocus && lost && canTakeFocus(opener)) opener.focus({ preventScroll: true });
+      if (lost && canTakeFocus(opener)) opener.focus({ preventScroll: true });
     };
-  }, [rootRef, initialRef, opener, restoreFocus]);
+  }, [rootRef, initialRef, opener, manageScroll]);
 
   return (event) => {
     if (event.key === 'Escape') return onClose();

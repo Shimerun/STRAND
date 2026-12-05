@@ -1,0 +1,23 @@
+assets/index-3ehYYQQ6.js imports [ 'assets/rolldown-runtime-XKyaHtl9.js' ]
+[["motion-dom",268221],["react-dom",184468],["framer-motion",94511],["components/booking",58606],["components/hero",33955],["components/scissors",29456],["components/team",25273],["components/works",19613],["data/site.js",19062],["react",10055],["components/reviews",8895],["components/services",7110],["components/BarberPole.jsx",6332],["scheduler",5848],["motion-utils",5791],["components/StencilBand.jsx",5474],["components/Contacts.jsx",4995],["lib/heroCut.js",4525]]
+assets/Cursor-DvmDQKNp.js imports [ 'assets/rolldown-runtime-XKyaHtl9.js', 'assets/index-3ehYYQQ6.js' ]
+[["components/cursor",11592]]
+assets/Scissors3D-AtnmiwRx.js imports [
+  'assets/rolldown-runtime-XKyaHtl9.js',
+  'assets/index-3ehYYQQ6.js',
+  'assets/react-three-fiber.esm-CVchRupj.js',
+  'assets/three.module-BVO8XblM.js'
+]
+[["three",118230],["components/scissors",16228],["@react-three/drei",1338],["components/WebGLContextWatch.jsx",505]]
+assets/lenis-D8KRuS-9.js imports []
+[["lenis",28144]]
+assets/react-three-fiber.esm-CVchRupj.js imports [
+  'assets/rolldown-runtime-XKyaHtl9.js',
+  'assets/three.module-BVO8XblM.js',
+  'assets/index-3ehYYQQ6.js'
+]
+[["react-reconciler",136325],["@react-three/fiber",60251],["scheduler",11826],["zustand",4117],["react-use-measure",4010],["its-fine",3952],["suspend-react",1922]]
+assets/rolldown-runtime-XKyaHtl9.js imports []
+[["\u0000rolldown/runtime.js",1419]]
+assets/three.module-BVO8XblM.js imports [ 'assets/rolldown-runtime-XKyaHtl9.js' ]
+[["three",1222448]]

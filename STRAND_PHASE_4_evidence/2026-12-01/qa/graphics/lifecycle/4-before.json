@@ -1,0 +1,349 @@
+{
+  "freeze and resume, then repeated 3D disposal": {
+    "cycles": [
+      {
+        "drop": {
+          "rendererCanvases": 0,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "resume": {
+          "rendererCanvases": 1,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 2,
+              "lost": false,
+              "attached": true,
+              "pixels": [
+                487,
+                1055
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "drop": {
+          "rendererCanvases": 0,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "resume": {
+          "rendererCanvases": 1,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 2,
+              "lost": false,
+              "attached": true,
+              "pixels": [
+                487,
+                1055
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "drop": {
+          "rendererCanvases": 0,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "resume": {
+          "rendererCanvases": 1,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 2,
+              "lost": false,
+              "attached": true,
+              "pixels": [
+                487,
+                1055
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "errors": []
+  }
+}

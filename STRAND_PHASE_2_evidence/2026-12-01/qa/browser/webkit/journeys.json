@@ -1,0 +1,83 @@
+{
+  "amenities keyboard": {
+    "tab": 0,
+    "width": 350,
+    "scroll": 1587,
+    "left": 40
+  },
+  "services and EasyWeek link": {
+    "url": "https://booking.easyweek.com.ua/strand/team/303068/319634/961628?lang=uk-UA&theme=custom",
+    "collapsed": true
+  },
+  "mobile menu repeated and rotation": {
+    "closed": true,
+    "unlocked": [
+      "",
+      false
+    ]
+  },
+  "barber profile": {
+    "initial": "Закрити",
+    "title": "Олег Док",
+    "profileAxe": [],
+    "restored": true
+  },
+  "corridor grid, lightbox and profile handoff": {
+    "expanded": 9,
+    "collapsed": 0,
+    "before": "7 / 15",
+    "next": "8 / 15",
+    "focusBack": true,
+    "nestedFocus": true,
+    "lightboxAxe": []
+  },
+  "scroll restoration and toolbar": {
+    "across": [
+      553,
+      553,
+      553
+    ],
+    "before": 6770,
+    "reload": 6769,
+    "back": 6768
+  },
+  "missing image": {
+    "missingFallback": 1,
+    "heading": true,
+    "heroCta": true
+  },
+  "safe area and text stress": {
+    "safe": {
+      "header": 92,
+      "menu": [
+        31.5,
+        516
+      ],
+      "hero": [
+        64,
+        208
+      ],
+      "viewport": [
+        568,
+        320
+      ],
+      "anchor": 93
+    },
+    "zoom": {
+      "width": [
+        320,
+        320,
+        320
+      ],
+      "clip": [],
+      "cta": [
+        40,
+        1190.4,
+        240,
+        208
+      ],
+      "globalHit": true,
+      "normalFlow": true
+    }
+  }
+}

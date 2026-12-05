@@ -1,0 +1,28 @@
+
+> strand-barbershop@0.0.0 build
+> vite build --outDir C:\Users\illya\AppData\Local\Temp\strand-phase4-2026-12-01\pages --emptyOutDir
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 1147 modules transformed.
+rendering chunks...
+computing gzip size...
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/robots.txt                                  0.07 kB │ gzip:   0.09 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/sitemap.xml                                 0.16 kB │ gzip:   0.16 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/index.html                                  7.20 kB │ gzip:   2.77 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/Cursor-7QUd4R-o.css                  1.58 kB │ gzip:   0.61 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/index-Bh0DooCQ.css                  46.11 kB │ gzip:  10.45 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/rolldown-runtime-XKyaHtl9.js         0.72 kB │ gzip:   0.42 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/Cursor-Dpj1MBTD.js                   6.37 kB │ gzip:   2.95 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/lenis-D8KRuS-9.js                   18.64 kB │ gzip:   5.38 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/Scissors3D-5nU9UR-c.js              83.41 kB │ gzip:  25.61 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/react-three-fiber.esm-B5dkt4fE.js  135.15 kB │ gzip:  44.02 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/index-DqMr1rGM.js                  453.39 kB │ gzip: 150.21 kB
+C:/Users/illya/AppData/Local/Temp/strand-phase4-2026-12-01/pages/assets/three.module-BVO8XblM.js           753.02 kB │ gzip: 191.05 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.38s

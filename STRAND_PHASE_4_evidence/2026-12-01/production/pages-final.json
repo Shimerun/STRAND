@@ -1,0 +1,236 @@
+{
+  "mobile": {
+    "metadata": {
+      "title": "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
+      "lang": "uk",
+      "canonical": "https://shimerun.github.io/STRAND/",
+      "og": "https://shimerun.github.io/STRAND/images/og.jpg",
+      "ogSize": [
+        1200,
+        630
+      ],
+      "ogLocale": "uk_UA",
+      "socialCard": "summary_large_image",
+      "mainHeading": 1,
+      "focus": "about",
+      "json": {
+        "type": "HairSalon",
+        "addressType": "PostalAddress",
+        "hasHours": true,
+        "image": "https://shimerun.github.io/STRAND/images/og.jpg"
+      },
+      "robot": {
+        "status": 200,
+        "text": "User-agent: *\nAllow: /\n\nSitemap: https://shimerun.github.io/STRAND/sitemap.xml\n"
+      },
+      "sitemap": {
+        "status": 200,
+        "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://shimerun.github.io/STRAND/</loc></url>\n</urlset>\n"
+      }
+    },
+    "requests": [
+      [
+        "/STRAND/",
+        200
+      ],
+      [
+        "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+        200
+      ],
+      [
+        "/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+        200
+      ],
+      [
+        "/STRAND/images/hero.webp",
+        200
+      ],
+      [
+        "/STRAND/assets/index-Bh0DooCQ.css",
+        200
+      ],
+      [
+        "/STRAND/assets/rolldown-runtime-XKyaHtl9.js",
+        200
+      ],
+      [
+        "/STRAND/assets/index-DqMr1rGM.js",
+        200
+      ],
+      [
+        "/STRAND/images/favicon.webp",
+        200
+      ],
+      [
+        "/STRAND/images/works/work-03.webp",
+        200
+      ],
+      [
+        "/STRAND/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+        200
+      ],
+      [
+        "/STRAND/images/about.webp",
+        200
+      ],
+      [
+        "/STRAND/assets/three.module-BVO8XblM.js",
+        200
+      ],
+      [
+        "/STRAND/assets/react-three-fiber.esm-B5dkt4fE.js",
+        200
+      ],
+      [
+        "/STRAND/assets/Scissors3D-5nU9UR-c.js",
+        200
+      ],
+      [
+        "/STRAND/models/scissors-mobile.glb",
+        200
+      ],
+      [
+        "/STRAND/images/og.jpg",
+        200
+      ],
+      [
+        "/STRAND/sitemap.xml",
+        200
+      ],
+      [
+        "/STRAND/robots.txt",
+        200
+      ]
+    ],
+    "errors": []
+  },
+  "desktop": {
+    "metadata": {
+      "title": "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
+      "lang": "uk",
+      "canonical": "https://shimerun.github.io/STRAND/",
+      "og": "https://shimerun.github.io/STRAND/images/og.jpg",
+      "ogSize": [
+        1200,
+        630
+      ],
+      "ogLocale": "uk_UA",
+      "socialCard": "summary_large_image",
+      "mainHeading": 1,
+      "focus": "about",
+      "json": {
+        "type": "HairSalon",
+        "addressType": "PostalAddress",
+        "hasHours": true,
+        "image": "https://shimerun.github.io/STRAND/images/og.jpg"
+      },
+      "robot": {
+        "status": 200,
+        "text": "User-agent: *\nAllow: /\n\nSitemap: https://shimerun.github.io/STRAND/sitemap.xml\n"
+      },
+      "sitemap": {
+        "status": 200,
+        "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://shimerun.github.io/STRAND/</loc></url>\n</urlset>\n"
+      }
+    },
+    "requests": [
+      [
+        "/STRAND/",
+        200
+      ],
+      [
+        "/STRAND/assets/index-Bh0DooCQ.css",
+        200
+      ],
+      [
+        "/STRAND/images/hero.webp",
+        200
+      ],
+      [
+        "/STRAND/assets/rolldown-runtime-XKyaHtl9.js",
+        200
+      ],
+      [
+        "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+        200
+      ],
+      [
+        "/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+        200
+      ],
+      [
+        "/STRAND/assets/index-DqMr1rGM.js",
+        200
+      ],
+      [
+        "/STRAND/images/favicon.webp",
+        200
+      ],
+      [
+        "/STRAND/images/works/work-03.webp",
+        200
+      ],
+      [
+        "/STRAND/assets/Cursor-7QUd4R-o.css",
+        200
+      ],
+      [
+        "/STRAND/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+        200
+      ],
+      [
+        "/STRAND/assets/Cursor-Dpj1MBTD.js",
+        200
+      ],
+      [
+        "/STRAND/images/about.webp",
+        200
+      ],
+      [
+        "/STRAND/assets/lenis-D8KRuS-9.js",
+        200
+      ],
+      [
+        "/STRAND/assets/three.module-BVO8XblM.js",
+        200
+      ],
+      [
+        "/STRAND/assets/react-three-fiber.esm-B5dkt4fE.js",
+        200
+      ],
+      [
+        "/STRAND/assets/Scissors3D-5nU9UR-c.js",
+        200
+      ],
+      [
+        "/STRAND/models/scissors.glb",
+        200
+      ],
+      [
+        "/STRAND/images/og.jpg",
+        200
+      ],
+      [
+        "/STRAND/robots.txt",
+        200
+      ],
+      [
+        "/STRAND/sitemap.xml",
+        200
+      ]
+    ],
+    "errors": []
+  },
+  "bundle": {
+    "checked": [
+      "Cursor-Dpj1MBTD.js",
+      "index-DqMr1rGM.js",
+      "lenis-D8KRuS-9.js",
+      "react-three-fiber.esm-B5dkt4fE.js",
+      "rolldown-runtime-XKyaHtl9.js",
+      "Scissors3D-5nU9UR-c.js",
+      "three.module-BVO8XblM.js"
+    ],
+    "leaked": []
+  }
+}

@@ -9,7 +9,7 @@ import { usePrefersReducedMotion } from '../lib/useMediaQuery.js';
 
 // The hairline is drawn by the scroll while the title travels from the bottom edge to 60% of the screen.
 const LINE_OFFSET = ['start end', 'start 0.6'];
-const H2 = 'text-[1.75rem] leading-tight sm:text-4xl';
+const H2 = 'text-[1.75rem] leading-tight [overflow-wrap:anywhere] sm:text-4xl';
 const H2_WEIGHT = 800; // font-extrabold, the h2 base style
 
 // The real text stays in the flow, transparent: it sizes the title and is what screen readers, search and
@@ -29,8 +29,7 @@ function MaskedWords({ text }) {
     const land = (c) => {
       if (landed || c < PORTAL.title) return;
       landed = true;
-      if (c < 1) controls.start('visible');
-      else controls.set('visible');
+      controls.start('visible', c === 1 ? { duration: 0 } : undefined);
     };
     land(camera.get());
     return camera.on('change', land);
@@ -45,8 +44,8 @@ function MaskedWords({ text }) {
           <Fragment key={index}>
             {index > 0 && ' '}
             {/* The padding gives Й and the tails of Д, Ц, Щ room inside the mask. */}
-            <span className="-my-[0.12em] inline-block overflow-hidden py-[0.12em] align-top">
-              <motion.span variants={maskWord} className="inline-block">
+            <span className="-my-[0.12em] inline-block max-w-full overflow-hidden py-[0.12em] align-top">
+              <motion.span variants={maskWord} className="inline-block max-w-full">
                 {word}
               </motion.span>
             </span>

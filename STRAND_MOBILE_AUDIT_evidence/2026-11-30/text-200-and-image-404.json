@@ -1,0 +1,443 @@
+{
+  "chrome": {
+    "version": "158.0.8127.88",
+    "errors": [],
+    "normal": {
+      "width": 320,
+      "doc": 320,
+      "body": 320,
+      "oversized": false,
+      "sections": [
+        [
+          "top",
+          0
+        ],
+        [
+          "about",
+          0
+        ],
+        [
+          "services",
+          0
+        ],
+        [
+          "team",
+          0
+        ],
+        [
+          "works",
+          0
+        ],
+        [
+          "reviews",
+          0
+        ],
+        [
+          "booking",
+          0
+        ],
+        [
+          "contacts",
+          0
+        ]
+      ],
+      "actions": [
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "hit": false,
+          "fullyInViewport": true,
+          "eligible": true
+        },
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            20,
+            451,
+            280,
+            499
+          ],
+          "hit": true,
+          "fullyInViewport": true,
+          "eligible": true
+        }
+      ]
+    },
+    "zoom": {
+      "width": 320,
+      "doc": 320,
+      "body": 320,
+      "oversized": true,
+      "sections": [
+        [
+          "top",
+          0
+        ],
+        [
+          "about",
+          0
+        ],
+        [
+          "services",
+          0
+        ],
+        [
+          "team",
+          0
+        ],
+        [
+          "works",
+          0
+        ],
+        [
+          "reviews",
+          0
+        ],
+        [
+          "booking",
+          0
+        ],
+        [
+          "contacts",
+          0
+        ]
+      ],
+      "actions": [
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "hit": false,
+          "fullyInViewport": true,
+          "eligible": true
+        },
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            20,
+            412,
+            240,
+            556
+          ],
+          "hit": true,
+          "fullyInViewport": true,
+          "eligible": true
+        }
+      ]
+    },
+    "heroAfterScroll": {
+      "position": "static",
+      "top": 136,
+      "bottom": 344,
+      "hit": true
+    },
+    "missing": {
+      "requests": 2,
+      "placeholder": 1,
+      "heading": true
+    }
+  },
+  "webkit": {
+    "version": "27.2",
+    "errors": [],
+    "normal": {
+      "width": 320,
+      "doc": 320,
+      "body": 320,
+      "oversized": false,
+      "sections": [
+        [
+          "top",
+          0
+        ],
+        [
+          "about",
+          0
+        ],
+        [
+          "services",
+          0
+        ],
+        [
+          "team",
+          0
+        ],
+        [
+          "works",
+          0
+        ],
+        [
+          "reviews",
+          0
+        ],
+        [
+          "booking",
+          0
+        ],
+        [
+          "contacts",
+          0
+        ]
+      ],
+      "actions": [
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "hit": false,
+          "fullyInViewport": true,
+          "eligible": true
+        },
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            20,
+            451,
+            280,
+            499
+          ],
+          "hit": true,
+          "fullyInViewport": true,
+          "eligible": true
+        }
+      ]
+    },
+    "zoom": {
+      "width": 320,
+      "doc": 320,
+      "body": 320,
+      "oversized": true,
+      "sections": [
+        [
+          "top",
+          0
+        ],
+        [
+          "about",
+          0
+        ],
+        [
+          "services",
+          0
+        ],
+        [
+          "team",
+          0
+        ],
+        [
+          "works",
+          0
+        ],
+        [
+          "reviews",
+          0
+        ],
+        [
+          "booking",
+          0
+        ],
+        [
+          "contacts",
+          0
+        ]
+      ],
+      "actions": [
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "hit": false,
+          "fullyInViewport": true,
+          "eligible": true
+        },
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            20,
+            412,
+            240,
+            556
+          ],
+          "hit": true,
+          "fullyInViewport": true,
+          "eligible": true
+        }
+      ]
+    },
+    "heroAfterScroll": {
+      "position": "static",
+      "top": 175,
+      "bottom": 383,
+      "hit": true
+    },
+    "missing": {
+      "requests": 2,
+      "placeholder": 1,
+      "heading": true
+    }
+  },
+  "firefox": {
+    "version": "159.0",
+    "errors": [],
+    "normal": {
+      "width": 320,
+      "doc": 320,
+      "body": 320,
+      "oversized": false,
+      "sections": [
+        [
+          "top",
+          0
+        ],
+        [
+          "about",
+          0
+        ],
+        [
+          "services",
+          0
+        ],
+        [
+          "team",
+          0
+        ],
+        [
+          "works",
+          0
+        ],
+        [
+          "reviews",
+          0
+        ],
+        [
+          "booking",
+          0
+        ],
+        [
+          "contacts",
+          0
+        ]
+      ],
+      "actions": [
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "hit": false,
+          "fullyInViewport": true,
+          "eligible": true
+        },
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            20,
+            451,
+            280,
+            499
+          ],
+          "hit": true,
+          "fullyInViewport": true,
+          "eligible": true
+        }
+      ]
+    },
+    "zoom": {
+      "width": 320,
+      "doc": 320,
+      "body": 320,
+      "oversized": true,
+      "sections": [
+        [
+          "top",
+          0
+        ],
+        [
+          "about",
+          0
+        ],
+        [
+          "services",
+          0
+        ],
+        [
+          "team",
+          0
+        ],
+        [
+          "works",
+          0
+        ],
+        [
+          "reviews",
+          0
+        ],
+        [
+          "booking",
+          0
+        ],
+        [
+          "contacts",
+          0
+        ]
+      ],
+      "actions": [
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "hit": false,
+          "fullyInViewport": true,
+          "eligible": true
+        },
+        {
+          "text": "Записатись онлайн (відкриється EasyWeek у новій вкладці)",
+          "rect": [
+            20,
+            412,
+            240,
+            556
+          ],
+          "hit": true,
+          "fullyInViewport": true,
+          "eligible": true
+        }
+      ]
+    },
+    "heroAfterScroll": {
+      "position": "static",
+      "top": 136,
+      "bottom": 344,
+      "hit": true
+    },
+    "missing": {
+      "requests": 2,
+      "placeholder": 1,
+      "heading": true
+    }
+  }
+}

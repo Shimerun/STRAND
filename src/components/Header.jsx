@@ -33,27 +33,25 @@ export default function Header() {
   const toggleRef = useRef(null);
   const { nav, cta } = site.ui;
 
-  const closeMenu = useCallback(() => {
-    setMenuOpen(false);
-    toggleRef.current?.focus();
-  }, []);
+  // Focus goes back to the toggle (or on to the section a link went to) once the menu has gone: useDialog.
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
 
   return (
     <>
       {/* First in the tab order; shown only while focused. */}
       <a
         href={`#${MAIN_ID}`}
-        className="fixed left-4 top-3 z-[110] -translate-y-24 rounded bg-text px-4 py-3 text-sm font-bold text-bg transition-transform duration-150 focus:translate-y-0 motion-reduce:transition-none"
+        className="fixed left-[calc(1rem+var(--safe-left))] top-[calc(0.75rem+var(--safe-top))] z-[110] -translate-y-[calc(100%+1rem+var(--safe-top))] rounded bg-text px-4 py-3 text-sm font-bold text-bg transition-transform duration-150 focus:translate-y-0 motion-reduce:transition-none"
       >
         {cta.skip}
       </a>
       <header
-        className={`fixed inset-x-0 top-0 z-50 h-header border-b transition-colors duration-300 ${
+        className={`safe-area-x fixed inset-x-0 top-0 z-50 h-header border-b pt-[var(--safe-top)] transition-colors duration-300 ${
           scrolled ? 'border-line bg-bg' : 'border-transparent bg-transparent'
         }`}
       >
-        <div className="mx-auto flex h-full max-w-6xl items-center justify-between gap-6 px-5">
-          <a href={`#${TOP_ID}`} onClick={goTo(TOP_ID)} className="flex items-center gap-3 rounded">
+        <div className="mx-auto flex h-full max-w-6xl items-center justify-between gap-[24px] px-[20px]">
+          <a href={`#${TOP_ID}`} onClick={goTo(TOP_ID)} className="flex items-center gap-[12px] rounded">
             <SpinningPole />
             <Intro>
               <Logo />
@@ -87,7 +85,7 @@ export default function Header() {
             aria-expanded={menuOpen}
             aria-controls={MENU_ID}
             onClick={() => setMenuOpen(true)}
-            className="-mr-3 flex h-12 w-12 items-center justify-center rounded lg:hidden"
+            className="-mr-[12px] flex h-[48px] w-[48px] shrink-0 items-center justify-center rounded lg:hidden"
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M3 8h18M3 16h18" stroke="currentColor" strokeWidth="1.5" />
@@ -97,7 +95,7 @@ export default function Header() {
         <ScrollProgress visible={scrolled} />
       </header>
 
-      <AnimatePresence>{menuOpen && <MobileMenu id={MENU_ID} onClose={closeMenu} />}</AnimatePresence>
+      <AnimatePresence>{menuOpen && <MobileMenu id={MENU_ID} opener={toggleRef.current} onClose={closeMenu} />}</AnimatePresence>
     </>
   );
 }

@@ -1,20 +1,32 @@
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 
 export const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)';
 
-export function useMediaQuery(query) {
-  const [matches, setMatches] = useState(() => window.matchMedia(query).matches);
+const queries = new Map();
+const serverMatch = () => false;
+const noSubscription = () => () => {};
 
-  useEffect(() => {
-    const list = window.matchMedia(query);
-    const onChange = (event) => setMatches(event.matches);
-    setMatches(list.matches);
-    list.addEventListener('change', onChange);
-    return () => list.removeEventListener('change', onChange);
-  }, [query]);
-
-  return matches;
+function createQuery(query) {
+  const media = window.matchMedia(query);
+  const listeners = new Set();
+  const notify = () => listeners.forEach((listener) => listener());
+  return {
+    snapshot: () => media.matches,
+    subscribe(listener) {
+      if (!listeners.size) media.addEventListener('change', notify);
+      listeners.add(listener);
+      return () => {
+        listeners.delete(listener);
+        if (!listeners.size) media.removeEventListener('change', notify);
+      };
+    },
+  };
 }
 
-/** prefers-reduced-motion that follows a change made while the page is open (framer's hook reads it once). */
+export function useMediaQuery(query) {
+  if (typeof window !== 'undefined' && !queries.has(query)) queries.set(query, createQuery(query));
+  const store = queries.get(query);
+  return useSyncExternalStore(store?.subscribe ?? noSubscription, store?.snapshot ?? serverMatch, serverMatch);
+}
+
 export const usePrefersReducedMotion = () => useMediaQuery(REDUCED_MOTION_QUERY);

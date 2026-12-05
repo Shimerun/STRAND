@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "visible": 25,
+    "hidden": 0,
+    "resume": 56
+  },
+  "sequence": [
+    {
+      "dpr": 1.25,
+      "ms": 0,
+      "svg": false
+    },
+    {
+      "dpr": 1,
+      "ms": 8056,
+      "svg": false
+    },
+    {
+      "dpr": null,
+      "ms": 17432,
+      "svg": true
+    }
+  ],
+  "errors": []
+}

@@ -5,6 +5,7 @@ import { site } from '../../data/site.js';
 import { assetUrl } from '../../lib/assetUrl.js';
 import { useBooking } from '../../lib/bookingContext.jsx';
 import { hoverLift } from '../../lib/motion.js';
+import { headerHeight, scrollToY } from '../../lib/scroll.js';
 import ArrowIcon from '../ArrowIcon.jsx';
 import Button from '../Button.jsx';
 import PhotoReveal from '../PhotoReveal.jsx';
@@ -22,6 +23,7 @@ const PHOTO_SIZE = { width: 1200, height: 1500 };
 // phones, two rows of three from md), then a button for the rest. The lightbox pages through all of them.
 const LIMIT = 6;
 const FRAME = 'aspect-[4/5] rounded';
+const GRID_GAP = 16; // px between the header and the grid after the jump from the corridor
 
 export default function Works() {
   const [openIndex, setOpenIndex] = useState(null);
@@ -61,6 +63,20 @@ export default function Works() {
   useEffect(() => {
     if (expanded) listRef.current?.children[LIMIT - start]?.querySelector('button')?.focus({ preventScroll: true });
   }, [expanded, start]);
+
+  // From the corridor's start: the grid opens as "show all" opens it, and the page jumps past the walk to it, keyboard
+  // focus on its first work. A jump, not a smooth scroll, which would rush the camera through the corridor.
+  const [jumps, setJumps] = useState(0);
+  const toGrid = () => {
+    setExpanded(true);
+    setJumps((n) => n + 1);
+  };
+  useEffect(() => {
+    const list = listRef.current;
+    if (!jumps || !list) return;
+    list.children[LIMIT - start]?.querySelector('button')?.focus({ preventScroll: true });
+    scrollToY(list.getBoundingClientRect().top + window.scrollY - headerHeight() - GRID_GAP, { immediate: true });
+  }, [jumps, start]);
 
   const toggleWorks = (event) => {
     setExpanded(!expanded);
@@ -164,8 +180,8 @@ export default function Works() {
   return (
     <section id="works" className="band relative scroll-mt-header pb-20 md:pb-28">
       <div aria-hidden="true" className="band-bg" />
-      <Corridor works={works.slice(0, LIMIT)} title={title} onOpen={open} />
-      <div className="mx-auto max-w-6xl pl-5 pr-[var(--gutter)]">{rest}</div>
+      <Corridor works={works.slice(0, LIMIT)} title={title} onOpen={open} onGrid={works.length > LIMIT ? toGrid : null} />
+      <div className="mx-auto max-w-6xl pl-[var(--content-left)] pr-[var(--content-gutter)]">{rest}</div>
     </section>
   );
 }

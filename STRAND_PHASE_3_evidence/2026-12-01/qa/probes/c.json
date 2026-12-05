@@ -1,0 +1,48 @@
+{
+  "name": "c",
+  "errors": [],
+  "initial": {
+    "media": [
+      157,
+      68
+    ],
+    "h1": 1,
+    "bodyNodes": 774,
+    "detailsLinks": 0
+  },
+  "requests": [
+    "/",
+    "/fonts/montserrat-cyrillic-wght-normal.woff2",
+    "/fonts/montserrat-latin-wght-normal.woff2",
+    "/assets/index-DwLtiljW.js",
+    "/assets/rolldown-runtime-XKyaHtl9.js",
+    "/assets/index-YHoia68m.css",
+    "/images/hero.webp",
+    "/images/favicon.webp",
+    "/images/works/work-03.webp",
+    "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+    "/images/about.webp",
+    "/assets/three.module-BVO8XblM.js",
+    "/assets/react-three-fiber.esm-j4eyl8xX.js",
+    "/assets/Scissors3D-BiQ9DchY.js",
+    "/models/scissors-mobile.glb",
+    "/images/team/oleh-dok-768.webp",
+    "/images/works/work-07.webp",
+    "/images/works/work-09.webp",
+    "/images/works/work-11.webp",
+    "/images/works/work-13.webp",
+    "/images/works/thumbs/work-01.webp",
+    "/images/works/thumbs/work-02.webp",
+    "/images/favicon.webp"
+  ],
+  "service": {
+    "count": 6,
+    "serviceHref": "https://booking.easyweek.com.ua/strand/team/303068/319634/961628?lang=uk-UA&theme=custom"
+  },
+  "anchor": {
+    "hash": "#about",
+    "focus": "about",
+    "rest": "971",
+    "y": 1028
+  }
+}

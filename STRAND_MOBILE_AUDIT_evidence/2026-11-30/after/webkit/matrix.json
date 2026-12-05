@@ -1,0 +1,4722 @@
+[
+  {
+    "kind": "direct",
+    "requested": [
+      320,
+      568
+    ],
+    "viewport": [
+      320,
+      568
+    ],
+    "width": [
+      320,
+      320,
+      320
+    ],
+    "y": 0,
+    "pin": 599,
+    "cta": [
+      20,
+      450.8,
+      260,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1252,
+        0
+      ],
+      [
+        "about",
+        1116,
+        0
+      ],
+      [
+        "services",
+        1754,
+        0
+      ],
+      [
+        "team",
+        644,
+        0
+      ],
+      [
+        "works",
+        1706,
+        0
+      ],
+      [
+        "reviews",
+        730,
+        0
+      ],
+      [
+        "booking",
+        630,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1323,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      260,
+      151.2
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      568,
+      320
+    ],
+    "viewport": [
+      568,
+      320
+    ],
+    "width": [
+      568,
+      568,
+      568
+    ],
+    "y": 0,
+    "pin": 320,
+    "cta": [
+      272,
+      196,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        688,
+        0
+      ],
+      [
+        "about",
+        1244,
+        0
+      ],
+      [
+        "services",
+        1420,
+        0
+      ],
+      [
+        "team",
+        868,
+        0
+      ],
+      [
+        "works",
+        1040,
+        0
+      ],
+      [
+        "reviews",
+        584,
+        0
+      ],
+      [
+        "booking",
+        492,
+        0
+      ],
+      [
+        "contacts",
+        922,
+        0
+      ],
+      [
+        "footer",
+        882,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      232,
+      85.6
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      568,
+      320
+    ],
+    "viewport": [
+      568,
+      320
+    ],
+    "width": [
+      568,
+      568,
+      568
+    ],
+    "y": 0,
+    "pin": 320,
+    "cta": [
+      272,
+      196,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        688,
+        0
+      ],
+      [
+        "about",
+        1244,
+        0
+      ],
+      [
+        "services",
+        1420,
+        0
+      ],
+      [
+        "team",
+        868,
+        0
+      ],
+      [
+        "works",
+        1040,
+        0
+      ],
+      [
+        "reviews",
+        584,
+        0
+      ],
+      [
+        "booking",
+        492,
+        0
+      ],
+      [
+        "contacts",
+        922,
+        0
+      ],
+      [
+        "footer",
+        882,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      232,
+      85.6
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      344,
+      720
+    ],
+    "viewport": [
+      344,
+      720
+    ],
+    "width": [
+      344,
+      344,
+      344
+    ],
+    "y": 0,
+    "pin": 720,
+    "cta": [
+      20,
+      572,
+      284,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1548,
+        0
+      ],
+      [
+        "about",
+        1120,
+        0
+      ],
+      [
+        "services",
+        1678,
+        0
+      ],
+      [
+        "team",
+        666,
+        0
+      ],
+      [
+        "works",
+        2078,
+        0
+      ],
+      [
+        "reviews",
+        697,
+        0
+      ],
+      [
+        "booking",
+        579,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1582,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      284,
+      151.2
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      720,
+      344
+    ],
+    "viewport": [
+      720,
+      344
+    ],
+    "width": [
+      720,
+      720,
+      720
+    ],
+    "y": 0,
+    "pin": 344,
+    "cta": [
+      424,
+      220,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        740,
+        0
+      ],
+      [
+        "about",
+        1387,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        778,
+        0
+      ],
+      [
+        "works",
+        1101,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        922,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      384,
+      61.4
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      720,
+      344
+    ],
+    "viewport": [
+      720,
+      344
+    ],
+    "width": [
+      720,
+      720,
+      720
+    ],
+    "y": 0,
+    "pin": 344,
+    "cta": [
+      424,
+      220,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        740,
+        0
+      ],
+      [
+        "about",
+        1387,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        778,
+        0
+      ],
+      [
+        "works",
+        1101,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        922,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      384,
+      61.4
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      360,
+      640
+    ],
+    "viewport": [
+      360,
+      640
+    ],
+    "width": [
+      360,
+      360,
+      360
+    ],
+    "y": 0,
+    "pin": 640,
+    "cta": [
+      20,
+      492,
+      300,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1376,
+        0
+      ],
+      [
+        "about",
+        1088,
+        0
+      ],
+      [
+        "services",
+        1634,
+        0
+      ],
+      [
+        "team",
+        681,
+        0
+      ],
+      [
+        "works",
+        1856,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1446,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      300,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      640,
+      360
+    ],
+    "viewport": [
+      640,
+      360
+    ],
+    "width": [
+      640,
+      640,
+      640
+    ],
+    "y": 0,
+    "pin": 360,
+    "cta": [
+      344,
+      236,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        774,
+        0
+      ],
+      [
+        "about",
+        1287,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        734,
+        0
+      ],
+      [
+        "works",
+        1142,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        950,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      304,
+      96.3
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      640,
+      360
+    ],
+    "viewport": [
+      640,
+      360
+    ],
+    "width": [
+      640,
+      640,
+      640
+    ],
+    "y": 0,
+    "pin": 360,
+    "cta": [
+      344,
+      236,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        774,
+        0
+      ],
+      [
+        "about",
+        1287,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        734,
+        0
+      ],
+      [
+        "works",
+        1142,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        950,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      304,
+      96.3
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      360,
+      800
+    ],
+    "viewport": [
+      360,
+      800
+    ],
+    "width": [
+      360,
+      360,
+      360
+    ],
+    "y": 0,
+    "pin": 800,
+    "cta": [
+      20,
+      652,
+      300,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1720,
+        0
+      ],
+      [
+        "about",
+        1088,
+        0
+      ],
+      [
+        "services",
+        1634,
+        0
+      ],
+      [
+        "team",
+        681,
+        0
+      ],
+      [
+        "works",
+        2264,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1718,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      300,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      800,
+      360
+    ],
+    "viewport": [
+      800,
+      360
+    ],
+    "width": [
+      800,
+      800,
+      800
+    ],
+    "y": 0,
+    "pin": 360,
+    "cta": [
+      504,
+      236,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        774,
+        0
+      ],
+      [
+        "about",
+        1663,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1028,
+        0
+      ],
+      [
+        "works",
+        1182,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        874,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      464,
+      64.2
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      800,
+      360
+    ],
+    "viewport": [
+      800,
+      360
+    ],
+    "width": [
+      800,
+      800,
+      800
+    ],
+    "y": 0,
+    "pin": 360,
+    "cta": [
+      504,
+      236,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        774,
+        0
+      ],
+      [
+        "about",
+        1663,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1028,
+        0
+      ],
+      [
+        "works",
+        1182,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        874,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      464,
+      64.2
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      375,
+      667
+    ],
+    "viewport": [
+      375,
+      667
+    ],
+    "width": [
+      375,
+      375,
+      375
+    ],
+    "y": 0,
+    "pin": 667,
+    "cta": [
+      20,
+      519,
+      315,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1434,
+        0
+      ],
+      [
+        "about",
+        1107,
+        0
+      ],
+      [
+        "services",
+        1634,
+        0
+      ],
+      [
+        "team",
+        694,
+        0
+      ],
+      [
+        "works",
+        1925,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1471,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      315,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      667,
+      375
+    ],
+    "viewport": [
+      667,
+      375
+    ],
+    "width": [
+      667,
+      667,
+      667
+    ],
+    "y": 0,
+    "pin": 375,
+    "cta": [
+      371,
+      251,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        806,
+        0
+      ],
+      [
+        "about",
+        1321,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        749,
+        0
+      ],
+      [
+        "works",
+        1180,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        975,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      331,
+      66.9
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      667,
+      375
+    ],
+    "viewport": [
+      667,
+      375
+    ],
+    "width": [
+      667,
+      667,
+      667
+    ],
+    "y": 0,
+    "pin": 375,
+    "cta": [
+      371,
+      251,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        806,
+        0
+      ],
+      [
+        "about",
+        1321,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        749,
+        0
+      ],
+      [
+        "works",
+        1180,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        975,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      331,
+      66.9
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      375,
+      812
+    ],
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375,
+      375
+    ],
+    "y": 0,
+    "pin": 812,
+    "cta": [
+      20,
+      664,
+      315,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1746,
+        0
+      ],
+      [
+        "about",
+        1107,
+        0
+      ],
+      [
+        "services",
+        1634,
+        0
+      ],
+      [
+        "team",
+        694,
+        0
+      ],
+      [
+        "works",
+        2295,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1718,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      315,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      812,
+      375
+    ],
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812,
+      812
+    ],
+    "y": 0,
+    "pin": 375,
+    "cta": [
+      516,
+      251,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        806,
+        0
+      ],
+      [
+        "about",
+        1678,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1011,
+        0
+      ],
+      [
+        "works",
+        1220,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        899,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      476,
+      66.9
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      812,
+      375
+    ],
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812,
+      812
+    ],
+    "y": 0,
+    "pin": 375,
+    "cta": [
+      516,
+      251,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        806,
+        0
+      ],
+      [
+        "about",
+        1678,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1011,
+        0
+      ],
+      [
+        "works",
+        1220,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        899,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      476,
+      66.9
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      384,
+      832
+    ],
+    "viewport": [
+      384,
+      832
+    ],
+    "width": [
+      384,
+      384,
+      384
+    ],
+    "y": 0,
+    "pin": 832,
+    "cta": [
+      20,
+      684,
+      324,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1789,
+        0
+      ],
+      [
+        "about",
+        1118,
+        0
+      ],
+      [
+        "services",
+        1592,
+        0
+      ],
+      [
+        "team",
+        702,
+        0
+      ],
+      [
+        "works",
+        2346,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1752,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      324,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      832,
+      384
+    ],
+    "viewport": [
+      832,
+      384
+    ],
+    "width": [
+      832,
+      832,
+      832
+    ],
+    "y": 0,
+    "pin": 384,
+    "cta": [
+      536,
+      260,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        826,
+        0
+      ],
+      [
+        "about",
+        1703,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1019,
+        0
+      ],
+      [
+        "works",
+        1243,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        914,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      496,
+      68.5
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      832,
+      384
+    ],
+    "viewport": [
+      832,
+      384
+    ],
+    "width": [
+      832,
+      832,
+      832
+    ],
+    "y": 0,
+    "pin": 384,
+    "cta": [
+      536,
+      260,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        826,
+        0
+      ],
+      [
+        "about",
+        1703,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1019,
+        0
+      ],
+      [
+        "works",
+        1243,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        914,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      496,
+      68.5
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      390,
+      844
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "width": [
+      390,
+      390,
+      390
+    ],
+    "y": 0,
+    "pin": 844,
+    "cta": [
+      20,
+      696,
+      330,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1815,
+        0
+      ],
+      [
+        "about",
+        1100,
+        0
+      ],
+      [
+        "services",
+        1570,
+        0
+      ],
+      [
+        "team",
+        707,
+        0
+      ],
+      [
+        "works",
+        2376,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1772,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      330,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      844,
+      390
+    ],
+    "viewport": [
+      844,
+      390
+    ],
+    "width": [
+      844,
+      844,
+      844
+    ],
+    "y": 0,
+    "pin": 390,
+    "cta": [
+      548,
+      266,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        839,
+        0
+      ],
+      [
+        "about",
+        1718,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1024,
+        0
+      ],
+      [
+        "works",
+        1259,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        925,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      508,
+      69.6
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      844,
+      390
+    ],
+    "viewport": [
+      844,
+      390
+    ],
+    "width": [
+      844,
+      844,
+      844
+    ],
+    "y": 0,
+    "pin": 390,
+    "cta": [
+      548,
+      266,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        839,
+        0
+      ],
+      [
+        "about",
+        1718,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1024,
+        0
+      ],
+      [
+        "works",
+        1259,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        925,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      508,
+      69.6
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      393,
+      852
+    ],
+    "viewport": [
+      393,
+      852
+    ],
+    "width": [
+      393,
+      393,
+      393
+    ],
+    "y": 0,
+    "pin": 852,
+    "cta": [
+      20,
+      704,
+      333,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1832,
+        0
+      ],
+      [
+        "about",
+        1103,
+        0
+      ],
+      [
+        "services",
+        1548,
+        0
+      ],
+      [
+        "team",
+        710,
+        0
+      ],
+      [
+        "works",
+        2397,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        550,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1786,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      333,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      852,
+      393
+    ],
+    "viewport": [
+      852,
+      393
+    ],
+    "width": [
+      852,
+      852,
+      852
+    ],
+    "y": 0,
+    "pin": 393,
+    "cta": [
+      556,
+      269,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        845,
+        0
+      ],
+      [
+        "about",
+        1728,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1028,
+        0
+      ],
+      [
+        "works",
+        1266,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        930,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      516,
+      70.1
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      852,
+      393
+    ],
+    "viewport": [
+      852,
+      393
+    ],
+    "width": [
+      852,
+      852,
+      852
+    ],
+    "y": 0,
+    "pin": 393,
+    "cta": [
+      556,
+      269,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        845,
+        0
+      ],
+      [
+        "about",
+        1728,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1028,
+        0
+      ],
+      [
+        "works",
+        1266,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        930,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      516,
+      70.1
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      402,
+      874
+    ],
+    "viewport": [
+      402,
+      874
+    ],
+    "width": [
+      402,
+      402,
+      402
+    ],
+    "y": 0,
+    "pin": 874,
+    "cta": [
+      20,
+      726,
+      342,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1879,
+        0
+      ],
+      [
+        "about",
+        1115,
+        0
+      ],
+      [
+        "services",
+        1528,
+        0
+      ],
+      [
+        "team",
+        718,
+        0
+      ],
+      [
+        "works",
+        2453,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        521,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1823,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      342,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      874,
+      402
+    ],
+    "viewport": [
+      874,
+      402
+    ],
+    "width": [
+      874,
+      874,
+      874
+    ],
+    "y": 0,
+    "pin": 402,
+    "cta": [
+      578,
+      278,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        864,
+        0
+      ],
+      [
+        "about",
+        1714,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1021,
+        0
+      ],
+      [
+        "works",
+        1289,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        945,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      538,
+      71.7
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      874,
+      402
+    ],
+    "viewport": [
+      874,
+      402
+    ],
+    "width": [
+      874,
+      874,
+      874
+    ],
+    "y": 0,
+    "pin": 402,
+    "cta": [
+      578,
+      278,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        864,
+        0
+      ],
+      [
+        "about",
+        1714,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1021,
+        0
+      ],
+      [
+        "works",
+        1289,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        945,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      538,
+      71.7
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      412,
+      915
+    ],
+    "viewport": [
+      412,
+      915
+    ],
+    "width": [
+      412,
+      412,
+      412
+    ],
+    "y": 0,
+    "pin": 915,
+    "cta": [
+      20,
+      767,
+      352,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1967,
+        0
+      ],
+      [
+        "about",
+        1127,
+        0
+      ],
+      [
+        "services",
+        1506,
+        0
+      ],
+      [
+        "team",
+        727,
+        0
+      ],
+      [
+        "works",
+        2557,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        521,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1893,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      352,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      915,
+      412
+    ],
+    "viewport": [
+      915,
+      412
+    ],
+    "width": [
+      915,
+      915,
+      915
+    ],
+    "y": 0,
+    "pin": 412,
+    "cta": [
+      619,
+      288,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        886,
+        0
+      ],
+      [
+        "about",
+        1737,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1038,
+        0
+      ],
+      [
+        "works",
+        1315,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        962,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      579,
+      73.5
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      915,
+      412
+    ],
+    "viewport": [
+      915,
+      412
+    ],
+    "width": [
+      915,
+      915,
+      915
+    ],
+    "y": 0,
+    "pin": 412,
+    "cta": [
+      619,
+      288,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        886,
+        0
+      ],
+      [
+        "about",
+        1737,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1038,
+        0
+      ],
+      [
+        "works",
+        1315,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        962,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      579,
+      73.5
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      414,
+      896
+    ],
+    "viewport": [
+      414,
+      896
+    ],
+    "width": [
+      414,
+      414,
+      414
+    ],
+    "y": 0,
+    "pin": 896,
+    "cta": [
+      20,
+      748,
+      354,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1926,
+        0
+      ],
+      [
+        "about",
+        1130,
+        0
+      ],
+      [
+        "services",
+        1506,
+        0
+      ],
+      [
+        "team",
+        729,
+        0
+      ],
+      [
+        "works",
+        2509,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        521,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1861,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      354,
+      113.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      896,
+      414
+    ],
+    "viewport": [
+      896,
+      414
+    ],
+    "width": [
+      896,
+      896,
+      896
+    ],
+    "y": 0,
+    "pin": 414,
+    "cta": [
+      600,
+      290,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        890,
+        0
+      ],
+      [
+        "about",
+        1713,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1030,
+        0
+      ],
+      [
+        "works",
+        1320,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        965,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      560,
+      73.9
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      896,
+      414
+    ],
+    "viewport": [
+      896,
+      414
+    ],
+    "width": [
+      896,
+      896,
+      896
+    ],
+    "y": 0,
+    "pin": 414,
+    "cta": [
+      600,
+      290,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        890,
+        0
+      ],
+      [
+        "about",
+        1713,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1030,
+        0
+      ],
+      [
+        "works",
+        1320,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        965,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      560,
+      73.9
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      430,
+      932
+    ],
+    "viewport": [
+      430,
+      932
+    ],
+    "width": [
+      430,
+      430,
+      430
+    ],
+    "y": 0,
+    "pin": 932,
+    "cta": [
+      20,
+      784,
+      370,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2004,
+        0
+      ],
+      [
+        "about",
+        1124,
+        0
+      ],
+      [
+        "services",
+        1506,
+        0
+      ],
+      [
+        "team",
+        743,
+        0
+      ],
+      [
+        "works",
+        2601,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        521,
+        0
+      ],
+      [
+        "contacts",
+        1006,
+        0
+      ],
+      [
+        "footer",
+        1922,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      370,
+      75.6
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      932,
+      430
+    ],
+    "viewport": [
+      932,
+      430
+    ],
+    "width": [
+      932,
+      932,
+      932
+    ],
+    "y": 0,
+    "pin": 430,
+    "cta": [
+      636,
+      306,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        925,
+        0
+      ],
+      [
+        "about",
+        1758,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1045,
+        0
+      ],
+      [
+        "works",
+        1361,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        993,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      596,
+      75.6
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      932,
+      430
+    ],
+    "viewport": [
+      932,
+      430
+    ],
+    "width": [
+      932,
+      932,
+      932
+    ],
+    "y": 0,
+    "pin": 430,
+    "cta": [
+      636,
+      306,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        925,
+        0
+      ],
+      [
+        "about",
+        1758,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1045,
+        0
+      ],
+      [
+        "works",
+        1361,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        993,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      596,
+      75.6
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      440,
+      956
+    ],
+    "viewport": [
+      440,
+      956
+    ],
+    "width": [
+      440,
+      440,
+      440
+    ],
+    "y": 0,
+    "pin": 956,
+    "cta": [
+      20,
+      808,
+      380,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2055,
+        0
+      ],
+      [
+        "about",
+        1136,
+        0
+      ],
+      [
+        "services",
+        1506,
+        0
+      ],
+      [
+        "team",
+        752,
+        0
+      ],
+      [
+        "works",
+        2662,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        521,
+        0
+      ],
+      [
+        "contacts",
+        950,
+        0
+      ],
+      [
+        "footer",
+        1963,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      380,
+      75.6
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      956,
+      440
+    ],
+    "viewport": [
+      956,
+      440
+    ],
+    "width": [
+      956,
+      956,
+      956
+    ],
+    "y": 0,
+    "pin": 440,
+    "cta": [
+      660,
+      316,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        946,
+        0
+      ],
+      [
+        "about",
+        1788,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1055,
+        0
+      ],
+      [
+        "works",
+        1386,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        1010,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      620,
+      75.6
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      956,
+      440
+    ],
+    "viewport": [
+      956,
+      440
+    ],
+    "width": [
+      956,
+      956,
+      956
+    ],
+    "y": 0,
+    "pin": 440,
+    "cta": [
+      660,
+      316,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        946,
+        0
+      ],
+      [
+        "about",
+        1788,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1055,
+        0
+      ],
+      [
+        "works",
+        1386,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        1010,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      620,
+      75.6
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      459,
+      850
+    ],
+    "viewport": [
+      459,
+      850
+    ],
+    "width": [
+      459,
+      459,
+      459
+    ],
+    "y": 0,
+    "pin": 850,
+    "cta": [
+      20,
+      702,
+      399,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1828,
+        0
+      ],
+      [
+        "about",
+        1134,
+        0
+      ],
+      [
+        "services",
+        1440,
+        0
+      ],
+      [
+        "team",
+        770,
+        0
+      ],
+      [
+        "works",
+        2392,
+        0
+      ],
+      [
+        "reviews",
+        617,
+        0
+      ],
+      [
+        "booking",
+        521,
+        0
+      ],
+      [
+        "contacts",
+        950,
+        0
+      ],
+      [
+        "footer",
+        1783,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      399,
+      75.6
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      850,
+      459
+    ],
+    "viewport": [
+      850,
+      459
+    ],
+    "width": [
+      850,
+      850,
+      850
+    ],
+    "y": 0,
+    "pin": 459,
+    "cta": [
+      554,
+      335,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        987,
+        0
+      ],
+      [
+        "about",
+        1726,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1027,
+        0
+      ],
+      [
+        "works",
+        1434,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        1042,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      514,
+      75.6
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      850,
+      459
+    ],
+    "viewport": [
+      850,
+      459
+    ],
+    "width": [
+      850,
+      850,
+      850
+    ],
+    "y": 0,
+    "pin": 459,
+    "cta": [
+      554,
+      335,
+      256,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        987,
+        0
+      ],
+      [
+        "about",
+        1726,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1027,
+        0
+      ],
+      [
+        "works",
+        1434,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        1042,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      122,
+      514,
+      75.6
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      640,
+      900
+    ],
+    "viewport": [
+      640,
+      900
+    ],
+    "width": [
+      640,
+      640,
+      640
+    ],
+    "y": 0,
+    "pin": 900,
+    "cta": [
+      20,
+      812,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1935,
+        0
+      ],
+      [
+        "about",
+        1287,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        734,
+        0
+      ],
+      [
+        "works",
+        2519,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        1868,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      580,
+      183.6
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      900,
+      640
+    ],
+    "viewport": [
+      900,
+      640
+    ],
+    "width": [
+      900,
+      900,
+      900
+    ],
+    "y": 0,
+    "pin": 640,
+    "cta": [
+      20,
+      552,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1376,
+        0
+      ],
+      [
+        "about",
+        1718,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1032,
+        0
+      ],
+      [
+        "works",
+        1896,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        2182,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      840,
+      122.4
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      900,
+      640
+    ],
+    "viewport": [
+      900,
+      640
+    ],
+    "width": [
+      900,
+      900,
+      900
+    ],
+    "y": 0,
+    "pin": 640,
+    "cta": [
+      20,
+      552,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1376,
+        0
+      ],
+      [
+        "about",
+        1718,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1032,
+        0
+      ],
+      [
+        "works",
+        1896,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        2182,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      840,
+      122.4
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      767,
+      1024
+    ],
+    "viewport": [
+      767,
+      1024
+    ],
+    "width": [
+      767,
+      767,
+      767
+    ],
+    "y": 0,
+    "pin": 1024,
+    "cta": [
+      20,
+      936,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2202,
+        0
+      ],
+      [
+        "about",
+        1446,
+        0
+      ],
+      [
+        "services",
+        1425,
+        0
+      ],
+      [
+        "team",
+        804,
+        0
+      ],
+      [
+        "works",
+        2835,
+        0
+      ],
+      [
+        "reviews",
+        589,
+        0
+      ],
+      [
+        "booking",
+        505,
+        0
+      ],
+      [
+        "contacts",
+        927,
+        0
+      ],
+      [
+        "footer",
+        2078,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      707,
+      122.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      1024,
+      767
+    ],
+    "viewport": [
+      1024,
+      767
+    ],
+    "width": [
+      1024,
+      1024,
+      1024
+    ],
+    "y": 0,
+    "pin": 767,
+    "cta": [
+      20,
+      573.9,
+      251.8,
+      66
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2071,
+        0
+      ],
+      [
+        "about",
+        892,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1031,
+        0
+      ],
+      [
+        "works",
+        2363,
+        0
+      ],
+      [
+        "reviews",
+        488,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2499,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      225.1,
+      454,
+      244.8
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      1024,
+      767
+    ],
+    "viewport": [
+      1024,
+      767
+    ],
+    "width": [
+      1024,
+      1024,
+      1024
+    ],
+    "y": 0,
+    "pin": 767,
+    "cta": [
+      20,
+      573.9,
+      251.8,
+      66
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2071,
+        0
+      ],
+      [
+        "about",
+        892,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1031,
+        0
+      ],
+      [
+        "works",
+        2363,
+        0
+      ],
+      [
+        "reviews",
+        488,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2499,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      225.1,
+      454,
+      244.8
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      768,
+      1024
+    ],
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768,
+      768
+    ],
+    "y": 0,
+    "pin": 1024,
+    "cta": [
+      20,
+      936,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2202,
+        0
+      ],
+      [
+        "about",
+        1623,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1015,
+        0
+      ],
+      [
+        "works",
+        2875,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        3334,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      708,
+      122.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      1024,
+      768
+    ],
+    "viewport": [
+      1024,
+      768
+    ],
+    "width": [
+      1024,
+      1024,
+      1024
+    ],
+    "y": 0,
+    "pin": 768,
+    "cta": [
+      20,
+      574.4,
+      251.8,
+      66
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2074,
+        0
+      ],
+      [
+        "about",
+        892,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1031,
+        0
+      ],
+      [
+        "works",
+        2365,
+        0
+      ],
+      [
+        "reviews",
+        488,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2502,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      225.6,
+      454,
+      244.8
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      1024,
+      768
+    ],
+    "viewport": [
+      1024,
+      768
+    ],
+    "width": [
+      1024,
+      1024,
+      1024
+    ],
+    "y": 0,
+    "pin": 768,
+    "cta": [
+      20,
+      574.4,
+      251.8,
+      66
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2074,
+        0
+      ],
+      [
+        "about",
+        892,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1031,
+        0
+      ],
+      [
+        "works",
+        2365,
+        0
+      ],
+      [
+        "reviews",
+        488,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2502,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      225.6,
+      454,
+      244.8
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      820,
+      1180
+    ],
+    "viewport": [
+      820,
+      1180
+    ],
+    "width": [
+      820,
+      820,
+      820
+    ],
+    "y": 0,
+    "pin": 1180,
+    "cta": [
+      20,
+      1092,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2537,
+        0
+      ],
+      [
+        "about",
+        1688,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1014,
+        0
+      ],
+      [
+        "works",
+        3273,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        533,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        3802,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      760,
+      122.4
+    ]
+  },
+  {
+    "kind": "rotated",
+    "requested": [
+      1180,
+      820
+    ],
+    "viewport": [
+      1180,
+      820
+    ],
+    "width": [
+      1180,
+      1180,
+      1180
+    ],
+    "y": 0,
+    "pin": 820,
+    "cta": [
+      34,
+      578.8,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2214,
+        0
+      ],
+      [
+        "about",
+        972,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1051,
+        0
+      ],
+      [
+        "works",
+        2508,
+        0
+      ],
+      [
+        "reviews",
+        443,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2658,
+        0
+      ]
+    ],
+    "title": [
+      34,
+      291.2,
+      518,
+      183.6
+    ]
+  },
+  {
+    "kind": "direct-landscape",
+    "requested": [
+      1180,
+      820
+    ],
+    "viewport": [
+      1180,
+      820
+    ],
+    "width": [
+      1180,
+      1180,
+      1180
+    ],
+    "y": 0,
+    "pin": 820,
+    "cta": [
+      34,
+      578.8,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2214,
+        0
+      ],
+      [
+        "about",
+        972,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1051,
+        0
+      ],
+      [
+        "works",
+        2508,
+        0
+      ],
+      [
+        "reviews",
+        443,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2658,
+        0
+      ]
+    ],
+    "title": [
+      34,
+      291.2,
+      518,
+      183.6
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      1023,
+      768
+    ],
+    "viewport": [
+      1023,
+      768
+    ],
+    "width": [
+      1023,
+      1023,
+      1023
+    ],
+    "y": 0,
+    "pin": 768,
+    "cta": [
+      20,
+      680,
+      253.5,
+      48
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1651,
+        0
+      ],
+      [
+        "about",
+        1872,
+        0
+      ],
+      [
+        "services",
+        1525,
+        0
+      ],
+      [
+        "team",
+        1083,
+        0
+      ],
+      [
+        "works",
+        2222,
+        0
+      ],
+      [
+        "reviews",
+        677,
+        0
+      ],
+      [
+        "booking",
+        503,
+        0
+      ],
+      [
+        "contacts",
+        991,
+        0
+      ],
+      [
+        "footer",
+        2566,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      162,
+      963,
+      122.4
+    ]
+  },
+  {
+    "kind": "direct",
+    "requested": [
+      1024,
+      768
+    ],
+    "viewport": [
+      1024,
+      768
+    ],
+    "width": [
+      1024,
+      1024,
+      1024
+    ],
+    "y": 0,
+    "pin": 768,
+    "cta": [
+      20,
+      574.4,
+      251.8,
+      66
+    ],
+    "heroHit": true,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        2074,
+        0
+      ],
+      [
+        "about",
+        892,
+        0
+      ],
+      [
+        "services",
+        1082,
+        0
+      ],
+      [
+        "team",
+        1031,
+        0
+      ],
+      [
+        "works",
+        2365,
+        0
+      ],
+      [
+        "reviews",
+        488,
+        0
+      ],
+      [
+        "booking",
+        421,
+        0
+      ],
+      [
+        "contacts",
+        629,
+        0
+      ],
+      [
+        "footer",
+        2502,
+        0
+      ]
+    ],
+    "title": [
+      20,
+      225.6,
+      454,
+      244.8
+    ]
+  }
+]

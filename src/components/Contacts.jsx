@@ -1,9 +1,11 @@
 import { site } from '../data/site.js';
+import { assetUrl } from '../lib/assetUrl.js';
 import { formatHours } from '../lib/format.js';
 import { kyivNow } from '../lib/time.js';
 import { EVENTS } from '../lib/track.js';
 import ArrowIcon from './ArrowIcon.jsx';
 import Button from './Button.jsx';
+import Img from './Img.jsx';
 import PhoneLink from './PhoneLink.jsx';
 import Reveal from './Reveal.jsx';
 import Section from './Section.jsx';
@@ -33,7 +35,7 @@ export default function Contacts() {
   return (
     <Section id="contacts" tone="surface">
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-        <div>
+        <div className="min-w-0">
           <SectionTitle>{sections.contacts}</SectionTitle>
 
           <Reveal as="dl" className="mt-8 space-y-6">
@@ -54,7 +56,7 @@ export default function Contacts() {
 
           <Reveal className="mt-8">
             <h3 className={TERM}>{contacts.hours}</h3>
-            <table className="mt-3 w-full max-w-sm text-sm">
+            <table className="mt-3 w-full max-w-sm text-sm [overflow-wrap:anywhere]">
               <tbody>
                 {rows.map(({ key, label, hours }) => {
                   const isToday = key === today;
@@ -88,25 +90,30 @@ export default function Contacts() {
               href={ROUTE_URL}
               target="_blank"
               rel="noopener noreferrer"
+              className="max-w-full [overflow-wrap:anywhere]"
               track={{ name: EVENTS.routeClick, where: 'contacts' }}
             >
               {cta.route}
             </Button>
-            <Button variant="link" href={MAP_URL} target="_blank" rel="noopener noreferrer">
+            <Button variant="link" href={MAP_URL} target="_blank" rel="noopener noreferrer" className="max-w-full [overflow-wrap:anywhere]">
               {cta.openMap}
               <ArrowIcon className="-rotate-45" />
             </Button>
           </div>
         </div>
 
-        <div className="min-h-[320px] overflow-hidden rounded border border-line bg-bg">
-          <iframe
-            src={MAP_EMBED_URL}
-            title={contacts.map}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="h-full min-h-[320px] w-full [filter:grayscale(1)_invert(0.92)_contrast(0.9)]"
-          />
+        <div className="grid min-w-0 gap-4">
+          <Img src={assetUrl(site.images.facade)} alt={site.ui.alt.facade} width={1080} height={720}
+            className="aspect-[3/2] w-full rounded object-cover" />
+          <div className="min-h-[320px] overflow-hidden rounded border border-line bg-bg">
+            <iframe
+              src={MAP_EMBED_URL}
+              title={contacts.map}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="h-full min-h-[320px] w-full [filter:grayscale(1)_invert(0.92)_contrast(0.9)]"
+            />
+          </div>
         </div>
       </div>
     </Section>

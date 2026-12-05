@@ -41,11 +41,29 @@ function External() {
   );
 }
 
-export default function Booking() {
+function OnlineBooking() {
   const availability = useAvailability();
   const form = useBookingForm(availability);
-  const { cta, form: copy } = site.ui;
   const success = form.status === 'success';
+  return (
+    <BookingSection online summary={!success && <BookingSummary form={form} className="mt-10 hidden lg:block" />}>
+      <div aria-live="polite">{success && <SuccessState />}</div>
+      {success ? (
+        <>
+          <Ticket booked={form.booked} />
+          <Button variant="ghost" onClick={form.again} className="mt-6 w-full sm:w-auto">
+            {site.ui.cta.bookAgain}
+          </Button>
+        </>
+      ) : (
+        <BookingForm form={form} availability={availability} />
+      )}
+    </BookingSection>
+  );
+}
+
+function BookingSection({ online, summary, children }) {
+  const { cta, form: copy } = site.ui;
 
   return (
     // The shears fade out as this section comes up, so it needs no gutter for them: the form gets even sides.
@@ -54,38 +72,25 @@ export default function Booking() {
         <div>
           <div className="lg:sticky lg:top-[calc(theme(spacing.header)+2rem)]">
             <SectionTitle>{phoneOnly ? cta.bookByPhone : copy.title}</SectionTitle>
-            {bookingEnabled && (
+            {online && (
               <Reveal as="p" className="mt-4 leading-relaxed text-concrete md:text-lg">
                 {copy.subtitle}
               </Reveal>
             )}
-            {bookingEnabled && !success && <BookingSummary form={form} className="mt-10 hidden lg:block" />}
+            {summary}
           </div>
         </div>
 
         {/* data-own-cta-region: the mobile bar steps aside once the form reaches the middle of the screen. */}
-        <div data-own-cta-region={bookingEnabled || undefined} className="rounded border border-line bg-surface p-4 sm:p-5 md:p-8">
-          {bookingEnabled ? (
-            <>
-              <div aria-live="polite">{success && <SuccessState />}</div>
-              {success ? (
-                <>
-                  <Ticket booked={form.booked} />
-                  <Button variant="ghost" onClick={form.again} className="mt-6 w-full sm:w-auto">
-                    {cta.bookAgain}
-                  </Button>
-                </>
-              ) : (
-                <BookingForm form={form} availability={availability} />
-              )}
-            </>
-          ) : externalBookingUrl ? (
-            <External />
-          ) : (
-            <Unavailable />
-          )}
+        <div data-own-cta-region={online} className="rounded border border-line bg-surface p-4 sm:p-5 md:p-8">
+          {children}
         </div>
       </div>
     </Section>
   );
+}
+
+export default function Booking() {
+  if (bookingEnabled) return <OnlineBooking />;
+  return <BookingSection>{externalBookingUrl ? <External /> : <Unavailable />}</BookingSection>;
 }

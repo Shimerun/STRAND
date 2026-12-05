@@ -1,0 +1,683 @@
+{
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": [
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mr-\\[-0\\.32em\\].text-\\[20px\\].tracking-wordmark"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "html": "<span aria-hidden=\"true\" class=\"mr-[-0.32em] text-[20px] font-extrabold tracking-wordmark\">Strand</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(1)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>B</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(2)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>a</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(3)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>r</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(4)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>b</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(5)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>e</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(6)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>r</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(7)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>s</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(8)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>h</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(9)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>o</span>"
+        },
+        {
+          "target": [
+            ".inline-flex > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(10)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>p</span>"
+        },
+        {
+          "target": [
+            ".will-change-transform.relative > .will-change-transform > .min-h-svh.flex-col[data-hero-content=\"true\"] > .pb-10.pt-\\[calc\\(112px\\+var\\(--safe-top\\)\\)\\].lg\\:justify-center > .lg\\:w-1\\/2.short\\:col-start-1[data-hero-band=\"top\"] > .bg-bg\\/60.px-3.py-1\\.5"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"inline-flex items-center gap-2 rounded border border-line bg-bg/60 px-3 py-1.5 text-xs font-medium uppercase tracking-heading\"><span aria-hidden=\"true\" class=\"h-1.5 w-1.5 rounded-full bg-concrete\"></span>Зачинено · з 10:00</spa"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<h1 class=\"mt-5 text-balance text-[2.25rem] font-extrabold uppercase leading-[1.05] tracking-heading [overflow-wrap:anywhere] sm:text-6xl sm:leading-[1.02] xl:text-7xl short:mt-3 short:text-[length:clamp(1.5rem,8.5svh,2.25rem)] short:leadin"
+        },
+        {
+          "target": [
+            ".will-change-transform.relative > .will-change-transform > .min-h-svh.flex-col[data-hero-content=\"true\"] > .pb-10.pt-\\[calc\\(112px\\+var\\(--safe-top\\)\\)\\].lg\\:justify-center > .lg\\:mt-8.short\\:contents.lg\\:w-1\\/2 > .sm\\:text-base.short\\:row-start-2.short\\:text-xs"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<p data-hero-band=\"bottom\" class=\"text-sm font-medium uppercase leading-relaxed tracking-heading text-text/80 sm:text-base short:col-start-1 short:row-start-2 short:self-end short:text-xs\">Барбершоп у Житомирі · Велика Бердичівська, 49а</p>"
+        },
+        {
+          "target": [
+            ".will-change-transform.relative > .will-change-transform > .min-h-svh.flex-col[data-hero-content=\"true\"] > .pb-10.pt-\\[calc\\(112px\\+var\\(--safe-top\\)\\)\\].lg\\:justify-center > .lg\\:mt-8.short\\:contents.lg\\:w-1\\/2 > .short\\:col-start-2.short\\:row-span-2.short\\:mt-0 > .hover\\:bg-accent.active\\:bg-accent.text-bg"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<a href=\"https://booking.easy...\" class=\"inline-flex min-h-12...\" target=\"_blank\" rel=\"noopener noreferrer\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            ".will-change-transform.relative > .will-change-transform > .min-h-svh.flex-col[data-hero-content=\"true\"] > .pb-10.pt-\\[calc\\(112px\\+var\\(--safe-top\\)\\)\\].lg\\:justify-center > .lg\\:mt-8.short\\:contents.lg\\:w-1\\/2 > .short\\:col-start-2.short\\:row-span-2.short\\:mt-0 > .gap-3.flex > .\\!px-3.hover\\:border-accent[href$=\"#services\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<a href=\"#services\" class=\"inline-flex min-h-12...\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            ".right-\\[calc\\(0\\.75rem\\+var\\(--safe-right\\)\\)\\]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "html": "<button type=\"button\" class=\"absolute right-[calc...\" style=\"opacity: 1; visibili...\">"
+        },
+        {
+          "target": [
+            "#services > .pr-\\[var\\(--content-gutter\\)\\].pl-\\[var\\(--content-left\\)\\].mx-auto > div:nth-child(1) > h2 > .text-transparent"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"text-transparent\">Послуги</span>"
+        },
+        {
+          "target": [
+            "#services > .pr-\\[var\\(--content-gutter\\)\\].pl-\\[var\\(--content-left\\)\\].mx-auto > div:nth-child(1) > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">Послуги</span>"
+        },
+        {
+          "target": [
+            ".md\\:text-base"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<p class=\"mt-6 text-sm text-concrete md:text-base\" style=\"opacity: 1; filter: blur(0px); transform: none;\">Ціна залежить від майстра</p>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > h3"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<h3 class=\"text-sm leading-snug\">Стрижки та борода</h3>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(1) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .leading-snug.block.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"block font-bold leading-snug\">Стрижка</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(1) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .mt-1.block.text-sm"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"mt-1 block text-sm text-concrete\">1&nbsp;год</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(1) > details > summary > .gap-4.shrink-0.max-w-full > .tabular-nums.min-w-0.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]\">400–1&nbsp;000&nbsp;₴</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(2) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .leading-snug.block.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"block font-bold leading-snug\">Стрижка ножицями</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(2) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .mt-1.block.text-sm"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"mt-1 block text-sm text-concrete\">1&nbsp;год</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(2) > details > summary > .gap-4.shrink-0.max-w-full > .tabular-nums.min-w-0.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]\">1&nbsp;000–1&nbsp;300&nbsp;₴</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(3) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .leading-snug.block.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"block font-bold leading-snug\">Коротка стрижка під насадку</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(3) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .mt-1.block.text-sm"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"mt-1 block text-sm text-concrete\">1&nbsp;год</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(3) > details > summary > .gap-4.shrink-0.max-w-full > .tabular-nums.min-w-0.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]\">350–900&nbsp;₴</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(4) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .leading-snug.block.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"block font-bold leading-snug\">Стрижка бороди</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(4) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .mt-1.block.text-sm"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"mt-1 block text-sm text-concrete\">1&nbsp;год</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(4) > details > summary > .gap-4.shrink-0.max-w-full > .tabular-nums.min-w-0.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]\">350–900&nbsp;₴</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(5) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .leading-snug.block.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"block font-bold leading-snug\">Дитяча стрижка</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(5) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .mt-1.block.text-sm:nth-child(2)"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"mt-1 block text-sm text-concrete\">1&nbsp;год</span>"
+        },
+        {
+          "target": [
+            ".break-inside-avoid.border-b:nth-child(5) > details > summary > .flex-\\[1_1_min\\(10ch\\,100\\%\\)\\].lg\\:flex-initial.min-w-0 > .text-accent-light.mt-1.block"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"mt-1 block text-sm text-accent-light\">Для дітей від 5 до 12 років</span>"
+        },
+        {
+          "target": [
+            ".mt-10.md\\:mt-14:nth-child(3) > .mt-4 > .price-menu.lg\\:columns-2.lg\\:gap-x-16 > .break-inside-avoid.border-b:nth-child(5) > details > summary > .gap-4.shrink-0.max-w-full > .tabular-nums.min-w-0.font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]\">350–1&nbsp;000&nbsp;₴</span>"
+        },
+        {
+          "target": [
+            "#team > .pr-\\[var\\(--content-gutter\\)\\].pl-\\[var\\(--content-left\\)\\].mx-auto > div > h2 > .text-transparent"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"text-transparent\">Команда</span>"
+        },
+        {
+          "target": [
+            "#team > .pr-\\[var\\(--content-gutter\\)\\].pl-\\[var\\(--content-left\\)\\].mx-auto > div > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">Команда</span>"
+        },
+        {
+          "target": [
+            ".flex-1.mt-4 > .items-start.justify-between.gap-3 > .text-base.normal-case.tracking-normal > .after\\:absolute.after\\:inset-0.after\\:rounded"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<button type=\"button\" aria-haspopup=\"dialog\" class=\"max-w-full text-left after:absolute after:inset-0 after:rounded focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-2 fo"
+        },
+        {
+          "target": [
+            ".flex-1.mt-4 > .items-start.justify-between.gap-3 > .pt-0\\.5.gap-1"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<p class=\"flex shrink-0 items-center gap-1 pt-0.5 text-xs font-bold\">"
+        },
+        {
+          "target": [
+            ".flex-1.mt-4 > .mt-2.justify-between.gap-3 > .py-0\\.5.px-2.border"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 rounded border border-line px-2 py-0.5 text-xs font-medium uppercase tracking-heading text-concrete [overflow-wrap:anywhere]\">Барбер</span>"
+        },
+        {
+          "target": [
+            "a[aria-label=\"Instagram — Олег Док\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<a href=\"https://www.instagram.com/olegdok_/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Instagram — Олег Док\" class=\"relative z-10 -my-3 -mr-2 flex min-h-11 items-center gap-1.5 rounded px-2 text-xs font-medium text-concrete tra"
+        },
+        {
+          "target": [
+            ".has-\\[\\[data-active\\]\\]\\:z-10 > .group-hover\\:border-text.group-hover\\:bg-text.group-hover\\:text-bg > .min-w-0.\\[overflow-wrap\\:anywhere\\]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"min-w-0 [overflow-wrap:anywhere]\">Профіль майстра</span>"
+        },
+        {
+          "target": [
+            ".gap-x-3 > div > h2 > .text-transparent"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"text-transparent\">Роботи</span>"
+        },
+        {
+          "target": [
+            ".gap-x-3 > div > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">Роботи</span>"
+        },
+        {
+          "target": [
+            ".\\!min-h-11"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<button type=\"button\" class=\"inline-flex min-h-12...\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            ".text-5xl"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"text-5xl font-extrabold leading-none tabular-nums lg:text-7xl\">01</span>"
+        },
+        {
+          "target": [
+            ".pb-1.font-medium.text-xs"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"pb-1 text-xs font-medium uppercase tracking-heading text-concrete\">/ 06 · Майстер Люба Зайнчковська</span>"
+        },
+        {
+          "target": [
+            "button[aria-controls=\"works-grid\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<button type=\"button\" class=\"inline-flex min-h-12...\" aria-expanded=\"false\" aria-controls=\"works-grid\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            ".tabular-nums.text-concrete"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"tabular-nums text-concrete\">15</span>"
+        },
+        {
+          "target": [
+            ".md\\:mt-8 > .hover\\:text-accent-light.active\\:text-accent-light.\\!px-0"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<a href=\"https://www.instagra...\" class=\"inline-flex min-h-12...\" target=\"_blank\" rel=\"noopener noreferrer\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            ".shrink-0 > div:nth-child(1) > h2 > .text-transparent"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"text-transparent\">Відгуки</span>"
+        },
+        {
+          "target": [
+            ".shrink-0 > div:nth-child(1) > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">Відгуки</span>"
+        },
+        {
+          "target": [
+            ".text-7xl"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<p class=\"text-7xl font-extrabold leading-none\"><span class=\"sr-only\">Рейтинг </span>5,0</p>"
+        },
+        {
+          "target": [
+            ".pb-1.min-w-0.\\[overflow-wrap\\:anywhere\\] > .mt-2"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<p class=\"mt-2 text-xs font-medium uppercase tracking-heading text-concrete\">5 відгуків у Google</p>"
+        },
+        {
+          "target": [
+            ".underline-offset-4"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<a href=\"https://www.google.c...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex min-h-11...\">"
+        },
+        {
+          "target": [
+            ".py-8.first\\:pt-0.last\\:pb-0:nth-child(1) > figure > blockquote > p"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<p>«Дуже атмосферно і професійно»</p>"
+        },
+        {
+          "target": [
+            ".py-8.first\\:pt-0.last\\:pb-0:nth-child(1) > figure > figcaption"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<figcaption class=\"mt-4 text-xs uppercase tracking-heading text-concrete\"><cite class=\"font-bold not-italic text-text\">Анонімно</cite> · <time datetime=\"2026-09-05\">5 вересня 2026 р.</time></figcaption>"
+        },
+        {
+          "target": [
+            ".py-8.first\\:pt-0.last\\:pb-0:nth-child(1) > figure > figcaption > cite"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<cite class=\"font-bold not-italic text-text\">Анонімно</cite>"
+        },
+        {
+          "target": [
+            "time[datetime=\"2026-09-05\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<time datetime=\"2026-09-05\">5 вересня 2026 р.</time>"
+        },
+        {
+          "target": [
+            ".py-8.first\\:pt-0.last\\:pb-0:nth-child(2) > figure > blockquote > p"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<p>«Майстер свого діла»</p>"
+        },
+        {
+          "target": [
+            ".py-8.first\\:pt-0.last\\:pb-0:nth-child(2) > figure > figcaption"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<figcaption class=\"mt-4 text-xs uppercase tracking-heading text-concrete\"><cite class=\"font-bold not-italic text-text\">Сергій</cite> · <time datetime=\"2026-08-23\">23 серпня 2026 р.</time></figcaption>"
+        },
+        {
+          "target": [
+            ".py-8.first\\:pt-0.last\\:pb-0:nth-child(2) > figure > figcaption > cite"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<cite class=\"font-bold not-italic text-text\">Сергій</cite>"
+        },
+        {
+          "target": [
+            "time[datetime=\"2026-08-23\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<time datetime=\"2026-08-23\">23 серпня 2026 р.</time>"
+        },
+        {
+          "target": [
+            ".lg\\:sticky > div > h2 > .text-transparent"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"text-transparent\">Запис онлайн</span>"
+        },
+        {
+          "target": [
+            ".lg\\:sticky > div > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top:nth-child(1) > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">Запис</span>"
+        },
+        {
+          "target": [
+            ".lg\\:sticky > div > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top:nth-child(2) > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">онлайн</span>"
+        },
+        {
+          "target": [
+            ".min-w-0 > div:nth-child(1) > h2 > .text-transparent"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<span class=\"text-transparent\">Контакти</span>"
+        },
+        {
+          "target": [
+            ".min-w-0 > div:nth-child(1) > h2 > .select-none.\\[contain\\:layout_size\\].pointer-events-none > .-my-\\[0\\.12em\\].py-\\[0\\.12em\\].align-top > .inline-block.max-w-full"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<span class=\"inline-block max-w-full\" style=\"transform: none;\">Контакти</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > dt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<dt class=\"text-xs font-medium uppercase tracking-heading text-concrete\">Адреса</dt>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > dd"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<dd class=\"mt-1 text-lg\">Велика Бердичівська, 49а, Житомир, 10008</dd>"
+        },
+        {
+          "target": [
+            "div:nth-child(2) > dt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<dt class=\"text-xs font-medium uppercase tracking-heading text-concrete\">Телефон</dt>"
+        },
+        {
+          "target": [
+            "dd > .before\\:absolute.before\\:inset-x-0.before\\:-inset-y-3"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<a href=\"tel:+380673112099\" class=\"relative text-lg font-bold transition-colors duration-300 before:absolute before:inset-x-0 before:-inset-y-3 hover:text-concrete\">+380 67 311 2099</a>"
+        },
+        {
+          "target": [
+            ".mt-8:nth-child(3) > h3"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<h3 class=\"text-xs font-medium uppercase tracking-heading text-concrete\">Графік роботи</h3>"
+        },
+        {
+          "target": [
+            "th"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<th scope=\"row\" class=\"py-2.5 text-left font-[inherit]\">Щодня</th>"
+        },
+        {
+          "target": [
+            "td"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<td class=\"py-2.5 text-right tabular-nums\">10:00–21:00</td>"
+        },
+        {
+          "target": [
+            ".gap-x-8 > .hover\\:border-accent.active\\:border-accent.border-edge"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<a href=\"https://www.google.c...\" class=\"inline-flex min-h-12...\" target=\"_blank\" rel=\"noopener noreferrer\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            ".gap-x-8 > .hover\\:text-accent-light.active\\:text-accent-light.\\!px-0"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "html": "<a href=\"https://www.google.c...\" class=\"inline-flex min-h-12...\" target=\"_blank\" rel=\"noopener noreferrer\" tabindex=\"0\">"
+        },
+        {
+          "target": [
+            "text"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+          "html": "<text x=\"20\" y=\"192\" font-size=\"205\" font-weight=\"800\" textLength=\"960\" lengthAdjust=\"spacing\" class=\"fill-text\">STRAND</text>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mr-\\[-0\\.32em\\].text-\\[20px\\].tracking-wordmark"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "html": "<span aria-hidden=\"true\" class=\"mr-[-0.32em] text-[20px] font-extrabold tracking-wordmark\">Strand</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(1)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>B</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(2)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>a</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(3)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>r</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(4)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>b</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(5)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>e</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(6)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>r</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(7)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>s</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(8)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>h</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(9)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>o</span>"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > .inline-flex.items-center > .leading-none.flex-col.relative > .mt-\\[6px\\].text-\\[10px\\].justify-between > span:nth-child(10)"
+          ],
+          "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "html": "<span>p</span>"
+        },
+        {
+          "target": [
+            "address > p"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "html": "<p>Велика Бердичівська, 49а, Житомир, 10008</p>"
+        },
+        {
+          "target": [
+            "address > .before\\:absolute.before\\:inset-x-0.before\\:-inset-y-3"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "html": "<a href=\"tel:+380673112099\" class=\"relative inline-block text-text transition-colors duration-300 before:absolute before:inset-x-0 before:-inset-y-3 hover:text-concrete\">+380 67 311 2099</a>"
+        },
+        {
+          "target": [
+            ".gap-4.flex.items-center > p"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "html": "<p class=\"text-xs text-concrete\">© 2026 Strand</p>"
+        }
+      ]
+    },
+    {
+      "id": "frame-tested",
+      "impact": "critical",
+      "nodes": [
+        {
+          "target": [
+            "iframe"
+          ],
+          "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core",
+          "html": "<iframe src=\"https://www.google.c...\" title=\"Strand на карті Goog...\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\" class=\"h-full min-h-[320px]...\">"
+        }
+      ]
+    }
+  ],
+  "rulesPassed": 51
+}

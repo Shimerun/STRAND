@@ -1,0 +1,23 @@
+
+> strand-barbershop@0.0.0 build
+> vite build --outDir C:\Users\illya\AppData\Local\Temp\strand-phase3-2026-12-01\trial-form --emptyOutDir
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 1147 modules transformed.
+rendering chunks...
+computing gzip size...
+../trial-form/robots.txt                                  0.06 kB │ gzip:   0.08 kB
+../trial-form/sitemap.xml                                 0.15 kB │ gzip:   0.14 kB
+../trial-form/index.html                                  6.83 kB │ gzip:   2.71 kB
+../trial-form/assets/Cursor-7QUd4R-o.css                  1.58 kB │ gzip:   0.61 kB
+../trial-form/assets/index-YHoia68m.css                  45.63 kB │ gzip:  10.37 kB
+../trial-form/assets/rolldown-runtime-XKyaHtl9.js         0.72 kB │ gzip:   0.42 kB
+../trial-form/assets/Cursor-Dx61d25A.js                   6.37 kB │ gzip:   2.95 kB
+../trial-form/assets/lenis-D8KRuS-9.js                   18.64 kB │ gzip:   5.38 kB
+../trial-form/assets/Scissors3D-D_oaNi6T.js              83.40 kB │ gzip:  25.60 kB
+../trial-form/assets/react-three-fiber.esm-B_hhormS.js  135.15 kB │ gzip:  44.02 kB
+../trial-form/assets/index-ZxyUkg5n.js                  452.80 kB │ gzip: 150.01 kB
+../trial-form/assets/three.module-BVO8XblM.js           753.02 kB │ gzip: 191.05 kB
+
+✓ built in 1.46s

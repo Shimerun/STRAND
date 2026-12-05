@@ -30,7 +30,7 @@ export default {
         wordmark: '0.32em',
       },
       spacing: {
-        header: '72px',
+        header: 'calc(72px + var(--safe-top))',
       },
     },
   },

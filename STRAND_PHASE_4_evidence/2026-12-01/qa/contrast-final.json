@@ -1,0 +1,761 @@
+[
+  {
+    "name": "320x568",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7041,
+        "worst": 4.008227984335348,
+        "p05": 6.057240431225398,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 193,
+        "worst": 4.993823946609069,
+        "p05": 5.137315221391613,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "320x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7042,
+        "worst": 4.483757672773786,
+        "p05": 8.459164554714919,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 189,
+        "worst": 5.497019970341065,
+        "p05": 5.634191630492927,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "320x699",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7050,
+        "worst": 5.336437148451769,
+        "p05": 7.853307014195324,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 193,
+        "worst": 5.650374306188369,
+        "p05": 6.112564968770262,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "320x700",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7049,
+        "worst": 5.262097261807806,
+        "p05": 7.853307014195324,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 198,
+        "worst": 5.706610530479773,
+        "p05": 6.058369579516204,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "320x740",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7054,
+        "worst": 5.462681104084849,
+        "p05": 8.777249950703062,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 189,
+        "worst": 6.0352053724975265,
+        "p05": 6.306398039694837,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "344x568",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7043,
+        "worst": 4.192090304492741,
+        "p05": 5.986314529908449,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 192,
+        "worst": 4.840938670239876,
+        "p05": 5.057555620653371,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "361x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7057,
+        "worst": 6.076260817196731,
+        "p05": 6.979830039142122,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 194,
+        "worst": 5.347948211906346,
+        "p05": 5.517993375355809,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "375x667",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7061,
+        "worst": 6.227977669865374,
+        "p05": 7.066516702784869,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 191,
+        "worst": 5.634191630492927,
+        "p05": 5.655894326977829,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "375x740",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7077,
+        "worst": 5.462681104084849,
+        "p05": 7.177809951748631,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 187,
+        "worst": 6.203023634798386,
+        "p05": 6.306398039694837,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7060,
+        "worst": 6.195378619082018,
+        "p05": 7.662016719872878,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 195,
+        "worst": 5.427244743154206,
+        "p05": 5.628621632173569,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x700",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7065,
+        "worst": 6.284644259059527,
+        "p05": 7.1057317967088265,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 196,
+        "worst": 5.6447675713246825,
+        "p05": 6.02925372665983,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x760",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7070,
+        "worst": 5.877780554760448,
+        "p05": 7.186508725962255,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 193,
+        "worst": 6.112564968770262,
+        "p05": 6.437637973200934,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x767",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7070,
+        "worst": 6.38311995948183,
+        "p05": 7.210739606124449,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 191,
+        "worst": 6.220721605899301,
+        "p05": 6.4744379356574875,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x768",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7079,
+        "worst": 4.6413150011789375,
+        "p05": 5.489766370528956,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 204,
+        "worst": 4.78024647353171,
+        "p05": 4.930912732707076,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x769",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7079,
+        "worst": 4.765434281380322,
+        "p05": 5.489766370528956,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 203,
+        "worst": 4.733765970949529,
+        "p05": 4.930912732707076,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "390x844",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7083,
+        "worst": 4.997987099436891,
+        "p05": 5.586654722862624,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 211,
+        "worst": 5.265038900583503,
+        "p05": 5.347948211906346,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "414x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7045,
+        "worst": 5.609228202313103,
+        "p05": 7.527879407245336,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 193,
+        "worst": 5.353168356554317,
+        "p05": 5.562607604848484,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "430x568",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7064,
+        "worst": 5.719127640304508,
+        "p05": 7.097484930006221,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 194,
+        "worst": 4.724578000680781,
+        "p05": 4.902436417777469,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "430x720",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7084,
+        "worst": 6.673850589921584,
+        "p05": 7.098284876711738,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 201,
+        "worst": 5.95287285737792,
+        "p05": 6.11859173743052,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "440x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7073,
+        "worst": 6.2570451987808955,
+        "p05": 6.979581501509642,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 194,
+        "worst": 5.353168356554317,
+        "p05": 5.573161087290786,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "479x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7077,
+        "worst": 6.264018908534665,
+        "p05": 7.050438734461099,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 197,
+        "worst": 5.347948211906346,
+        "p05": 5.497019970341065,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "480x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7077,
+        "worst": 6.264018908534665,
+        "p05": 7.050438734461099,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 197,
+        "worst": 5.347948211906346,
+        "p05": 5.497019970341065,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "568x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7067,
+        "worst": 6.2570451987808955,
+        "p05": 7.137469951378016,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 194,
+        "worst": 5.368342393548037,
+        "p05": 5.599819861090718,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "600x600",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7061,
+        "worst": 6.483320429214909,
+        "p05": 7.365353471758131,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 201,
+        "worst": 5.497019970341065,
+        "p05": 5.671927283219171,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "639x720",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 7062,
+        "worst": 6.556199620202153,
+        "p05": 7.55089101869691,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 197,
+        "worst": 6.550976935391507,
+        "p05": 6.5694916276215505,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "640x640",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 21564,
+        "worst": 4.153174806190646,
+        "p05": 7.705111995567285,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 550,
+        "worst": 6.834680286157992,
+        "p05": 7.007643574040295,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "700x740",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 21532,
+        "worst": 6.11823091518816,
+        "p05": 7.373660662484991,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 549,
+        "worst": 8.381740443169814,
+        "p05": 8.482757007934799,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "767x767",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 21529,
+        "worst": 6.284644259059527,
+        "p05": 7.333224245188684,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 549,
+        "worst": 8.45426509963012,
+        "p05": 8.562510295120731,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "568x320",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 3670,
+        "worst": 5.145294968935263,
+        "p05": 6.666150156829666,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 148,
+        "worst": 8.252383933365415,
+        "p05": 8.482757007934799,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "667x375",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 5367,
+        "worst": 3.70599818869348,
+        "p05": 6.878171048818471,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 144,
+        "worst": 8.757202496459126,
+        "p05": 9.065319653162414,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "768x1024",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 21565,
+        "worst": 5.052557747167816,
+        "p05": 6.227977669865374,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 549,
+        "worst": 8.374499759951732,
+        "p05": 8.576552312308957,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "1440x900",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 31575,
+        "worst": 5.798063727621811,
+        "p05": 8.042148503059835,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 546,
+        "worst": 5.622965552483038,
+        "p05": 6.1969224163499375,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  },
+  {
+    "name": "1920x1080",
+    "contrasts": [
+      {
+        "selector": "#top h1",
+        "minimum": 3,
+        "count": 31564,
+        "worst": 6.277624575173889,
+        "p05": 10.017095371202341,
+        "below": 0,
+        "rgb": "rgb(242, 242, 242)"
+      },
+      {
+        "selector": "#top [data-hero-band=bottom]",
+        "minimum": 4.5,
+        "count": 549,
+        "worst": 4.784850603396391,
+        "p05": 5.774578286958516,
+        "below": 0,
+        "rgb": "rgba(242, 242, 242, 0.8)"
+      }
+    ]
+  }
+]

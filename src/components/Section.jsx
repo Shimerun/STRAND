@@ -7,7 +7,7 @@ export default function Section({ id, tone = 'base', gutter = true, className = 
   return (
     <section id={id} className={`band relative scroll-mt-header py-20 md:py-28 ${className}`} {...rest}>
       <div aria-hidden="true" className={TONES[tone]} />
-      <div className={`mx-auto max-w-6xl pl-5 ${gutter ? 'pr-[var(--gutter)]' : 'pr-5'}`}>{children}</div>
+      <div className={`mx-auto max-w-6xl pl-[var(--content-left)] ${gutter ? 'pr-[var(--content-gutter)]' : 'pr-[calc(1.25rem+var(--safe-right))]'}`}>{children}</div>
     </section>
   );
 }

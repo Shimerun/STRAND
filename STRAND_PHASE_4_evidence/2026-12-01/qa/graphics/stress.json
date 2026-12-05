@@ -1,0 +1,574 @@
+{
+  "shell navigation and focus during delayed JavaScript": {
+    "same": "book",
+    "href": "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+    "errors": []
+  },
+  "anchor before JavaScript starts": {
+    "hash": "#services",
+    "focus": "services",
+    "top": 72.09375
+  },
+  "handoff while the cut is moving and recovery after context loss": {
+    "pin": 971,
+    "pre": {
+      "time": 229,
+      "y": 214,
+      "n": [
+        {
+          "kind": "svg",
+          "v": true,
+          "opacity": "1"
+        }
+      ],
+      "sig": "[{\"kind\":\"svg\",\"v\":true,\"opacity\":\"1\"}]"
+    },
+    "active": {
+      "time": 1082,
+      "y": 379,
+      "n": [
+        {
+          "kind": "webgl",
+          "v": true,
+          "opacity": "1"
+        }
+      ],
+      "sig": "[{\"kind\":\"webgl\",\"v\":true,\"opacity\":\"1\"}]"
+    },
+    "loss": true,
+    "resources": [
+      {
+        "lost": true,
+        "attached": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "lost": true,
+        "attached": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "gaps": 0,
+    "duplicates": 0,
+    "frames": [
+      {
+        "time": 93,
+        "y": 0,
+        "n": []
+      },
+      {
+        "time": 216,
+        "y": 214,
+        "n": [
+          {
+            "kind": "svg",
+            "v": false,
+            "opacity": "0"
+          }
+        ]
+      },
+      {
+        "time": 229,
+        "y": 214,
+        "n": [
+          {
+            "kind": "svg",
+            "v": true,
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "time": 727,
+        "y": 282,
+        "n": [
+          {
+            "kind": "svg",
+            "v": true,
+            "opacity": "1"
+          },
+          {
+            "kind": "webgl",
+            "v": false,
+            "opacity": "0"
+          }
+        ]
+      },
+      {
+        "time": 1078,
+        "y": 379,
+        "n": [
+          {
+            "kind": "svg",
+            "v": true,
+            "opacity": "1"
+          },
+          {
+            "kind": "webgl",
+            "v": false,
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "time": 1082,
+        "y": 379,
+        "n": [
+          {
+            "kind": "webgl",
+            "v": true,
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "time": 1435,
+        "y": 291,
+        "n": [
+          {
+            "kind": "svg",
+            "v": true,
+            "opacity": "1"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "failed": []
+  },
+  "disabled WebGL and failed 3D import": [
+    {
+      "fail": "no-context",
+      "h1": true,
+      "booking": true,
+      "rigs": [
+        [
+          false,
+          "1",
+          "visible"
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "fail": "chunk-404",
+      "h1": true,
+      "booking": true,
+      "rigs": [
+        [
+          false,
+          "1",
+          "visible"
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "fail": "model-404",
+      "h1": true,
+      "booking": true,
+      "rigs": [
+        [
+          false,
+          "1",
+          "visible"
+        ]
+      ],
+      "errors": []
+    }
+  ],
+  "fast, reverse and interrupted scroll, rotate, reload, back and forward": {
+    "original": 971,
+    "before": 447,
+    "wide": {
+      "pin": 368,
+      "y": 169,
+      "size": [
+        568,
+        320
+      ]
+    },
+    "after": 446,
+    "reload": 446,
+    "back": 446,
+    "forward": "/audit-away.html",
+    "errors": []
+  },
+  "book during cut, rapid dialog cycles and interrupted lightbox": {
+    "taps": [
+      [
+        0.21,
+        "sticky",
+        "booking.easyweek.com.ua"
+      ],
+      [
+        0.49,
+        "sticky",
+        "booking.easyweek.com.ua"
+      ],
+      [
+        0.79,
+        "sticky",
+        "booking.easyweek.com.ua"
+      ]
+    ],
+    "menuCycles": 5,
+    "profileCycles": 4,
+    "profile": "Олег Док",
+    "focus": true,
+    "lock": [
+      "",
+      false
+    ],
+    "errors": []
+  },
+  "freeze and resume, then repeated 3D disposal": {
+    "cycles": [
+      {
+        "drop": {
+          "rendererCanvases": 0,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "resume": {
+          "rendererCanvases": 1,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 2,
+              "lost": false,
+              "attached": true,
+              "pixels": [
+                487,
+                1055
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "drop": {
+          "rendererCanvases": 0,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "resume": {
+          "rendererCanvases": 1,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 2,
+              "lost": false,
+              "attached": true,
+              "pixels": [
+                487,
+                1055
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "drop": {
+          "rendererCanvases": 0,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "resume": {
+          "rendererCanvases": 1,
+          "lifecycle": [],
+          "contexts": [
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 10,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 0,
+              "deleted": 0,
+              "lost": true,
+              "attached": false,
+              "pixels": [
+                0,
+                0
+              ]
+            },
+            {
+              "made": 15,
+              "deleted": 2,
+              "lost": false,
+              "attached": true,
+              "pixels": [
+                487,
+                1055
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "errors": []
+  }
+}

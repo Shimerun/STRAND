@@ -1,0 +1,41 @@
+{
+  "chromium": {
+    "before": {
+      "y": 7490,
+      "top": -149.734375,
+      "reviews": 617
+    },
+    "after": {
+      "y": 7743,
+      "top": -150.234375,
+      "reviews": 869.5
+    },
+    "errors": []
+  },
+  "webkit": {
+    "before": {
+      "y": 7490,
+      "top": -149.734375,
+      "reviews": 617
+    },
+    "after": {
+      "y": 7743,
+      "top": -150.234375,
+      "reviews": 869.5
+    },
+    "errors": []
+  },
+  "firefox": {
+    "before": {
+      "y": 7490.2998046875,
+      "top": -150,
+      "reviews": 617
+    },
+    "after": {
+      "y": 7743.2998046875,
+      "top": -150.5,
+      "reviews": 869.5
+    },
+    "errors": []
+  }
+}

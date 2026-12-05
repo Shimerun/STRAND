@@ -4,11 +4,12 @@ import { site } from '../../data/site.js';
 import { assetUrl } from '../../lib/assetUrl.js';
 import { scrollToY } from '../../lib/scroll.js';
 import { useMediaQuery } from '../../lib/useMediaQuery.js';
+import ArrowIcon from '../ArrowIcon.jsx';
+import Button from '../Button.jsx';
 import Img from '../Img.jsx';
 import { CORRIDOR, cameraAt, corridorScreens, focusProgress, framePose } from './corridor.js';
 
 const WIDE = '(min-width: 1024px)';
-const VANISH_Y = '56%'; // the corridor's vanishing point, below the middle so the title above has room
 const PHOTO_SIZE = { width: 1200, height: 1500 };
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -29,14 +30,13 @@ function Frame({ work, index, count, camera, width, look, onOpen, onFocusFrame }
         opacity,
         zIndex: count - index, // nearer frames over farther ones (no 3D context sorts them)
         pointerEvents: useTransform(opacity, (o) => (o > 0.5 ? 'auto' : 'none')),
-        top: VANISH_Y,
       }}
-      className="group absolute left-1/2 aspect-[4/5] w-[68vw] overflow-hidden rounded bg-surface will-change-transform lg:h-[60svh] lg:w-auto"
+      className="group absolute left-1/2 top-[var(--corridor-vanish-y)] aspect-[4/5] w-[68vw] overflow-hidden rounded bg-surface will-change-transform short:w-[30svh] lg:h-[60svh] lg:w-auto"
     >
       <Img
         src={assetUrl(work.src)}
         srcSet={work.thumb ? `${assetUrl(work.thumb)} 600w, ${assetUrl(work.src)} ${work.width ?? PHOTO_SIZE.width}w` : undefined}
-        sizes="(min-width: 1024px) 48svh, 68vw"
+        sizes="(min-width: 1024px) 48svh, (orientation: landscape) and (max-height: 500px) 30svh, 68vw"
         alt={work.alt}
         width={work.width ?? PHOTO_SIZE.width}
         height={work.height ?? PHOTO_SIZE.height}
@@ -52,8 +52,9 @@ function Frame({ work, index, count, camera, width, look, onOpen, onFocusFrame }
  * The works as a corridor of facing mirrors (corridor.js): pinned for a few screens while the camera walks down it,
  * each work turning to face the viewer as it comes level, then passing to its side. A counter names the work in
  * front and its barber. title: the section heading, shown above the corridor. onOpen(index, opener): open that work.
+ * onGrid: the way past the walk to the grid under it, beside the heading and before the frames in the tab order.
  */
-export default function Corridor({ works, title, onOpen }) {
+export default function Corridor({ works, title, onOpen, onGrid }) {
   const pinRef = useRef(null);
   const stageRef = useRef(null);
   const wide = useMediaQuery(WIDE);
@@ -69,7 +70,6 @@ export default function Corridor({ works, title, onOpen }) {
   useLayoutEffect(() => {
     const stage = stageRef.current;
     const measure = () => width.set(stage.offsetWidth);
-    measure();
     const observer = new ResizeObserver(measure);
     observer.observe(stage);
     return () => observer.disconnect();
@@ -87,17 +87,30 @@ export default function Corridor({ works, title, onOpen }) {
 
   return (
     <div ref={pinRef} style={{ height: `${(1 + screens) * 100}svh` }} className="relative">
-      <div ref={stageRef} className="sticky top-0 h-svh overflow-hidden">
-        <div className="relative z-20 mx-auto max-w-6xl pl-5 pr-[var(--gutter)] pt-[calc(theme(spacing.header)+2rem)]">{title}</div>
-        <div className="absolute inset-0" style={{ perspective: `${look.perspective}px`, perspectiveOrigin: `50% ${VANISH_Y}` }}>
+      <div className="sticky top-0 h-svh overflow-hidden">
+        {/* Beside the heading, not under it: on a 320x568 screen a second line ran onto the first frame. */}
+        <div className="relative z-20 mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-x-3 pl-[var(--content-left)] pr-[var(--content-gutter)] pt-[calc(theme(spacing.header)+2rem)] short:pt-[calc(theme(spacing.header)+0.25rem)] short:[&_.section-index]:mb-0">
+          {title}
+          {onGrid && (
+            <Button variant="link" onClick={onGrid} className="!min-h-11 !text-xs">
+              {site.ui.works.toGrid}
+              <ArrowIcon className="rotate-90" />
+            </Button>
+          )}
+        </div>
+        <div
+          ref={stageRef}
+          className="absolute inset-0 [--corridor-vanish-y:56%] short:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] short:left-[clamp(7rem,29vw,10rem)] short:top-[calc(theme(spacing.header)+3.5rem)] short:overflow-clip short:[--corridor-vanish-y:50%]"
+          style={{ perspective: `${look.perspective}px`, perspectiveOrigin: '50% var(--corridor-vanish-y)' }}
+        >
           {works.map((item, index) => (
             <Frame key={item.src} work={item} index={index} count={n} camera={camera} width={width} look={look} onOpen={onOpen} onFocusFrame={focusFrame} />
           ))}
         </div>
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-[calc(6rem+env(safe-area-inset-bottom))] z-20 lg:bottom-10">
-          <div className="mx-auto flex max-w-6xl items-end gap-4 pl-5 pr-[var(--gutter)]">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-[calc(6rem+env(safe-area-inset-bottom))] z-20 short:bottom-[calc(5rem+env(safe-area-inset-bottom))] lg:bottom-10">
+          <div className="mx-auto flex max-w-6xl items-end gap-4 pl-[var(--content-left)] pr-[var(--content-gutter)] short:max-w-none short:flex-col short:items-start short:gap-0">
             <span className="text-5xl font-extrabold leading-none tabular-nums lg:text-7xl">{pad(active + 1)}</span>
-            <span className="pb-1 text-xs font-medium uppercase tracking-heading text-concrete">
+            <span className="pb-1 text-xs font-medium uppercase tracking-heading text-concrete short:max-w-[8rem]">
               / {pad(n)}
               {author && ` · ${site.ui.works.author} ${author.name}`}
             </span>

@@ -1,5 +1,7 @@
 import { loadEnv } from 'vite';
 import { site } from '../src/data/site.js';
+import { HERO_DESKTOP_MEDIA, HERO_MOBILE_MEDIA } from '../src/components/hero/HeroLayout.js';
+import { initialHero } from './initialHero.js';
 
 const THEME_COLOR = '#0A0A0A';
 const LOCALE = 'uk_UA';
@@ -39,7 +41,7 @@ const assetUrl = (path, baseUrl) => `${baseUrl}${path.replace(/^\/+/, '')}`;
 function jsonLd(siteUrl) {
   const data = {
     '@context': 'https://schema.org',
-    '@type': 'BarberShop',
+    '@type': 'HairSalon',
     name: site.name,
     address: {
       '@type': 'PostalAddress',
@@ -86,7 +88,9 @@ function headTags(siteUrl, baseUrl) {
       meta('name', 'twitter:card', 'summary_large_image'),
     );
   }
-  if (site.images.hero) tags.push(`<link rel="preload" as="image" href="${escapeHtml(assetUrl(site.images.hero, baseUrl))}" fetchpriority="high" />`);
+  for (const [path, media] of [[site.images.hero, HERO_DESKTOP_MEDIA], [site.images.heroMobile, HERO_MOBILE_MEDIA]]) {
+    if (path) tags.push(`<link rel="preload" as="image" href="${escapeHtml(assetUrl(path, baseUrl))}" media="${escapeHtml(media)}" fetchpriority="high" />`);
+  }
   tags.push(jsonLd(siteUrl));
   return tags.map((tag) => `    ${tag}`).join('\n');
 }
@@ -104,6 +108,7 @@ export default function siteMeta() {
   let siteUrl = '';
   let baseUrl = '/';
   let logger = null;
+  let shell = '';
 
   return {
     name: 'site-meta',
@@ -112,9 +117,16 @@ export default function siteMeta() {
       baseUrl = config.base;
       const env = loadEnv(config.mode, config.envDir || config.root, 'VITE_');
       siteUrl = readSiteUrl(env.VITE_SITE_URL);
+      const photos = {
+        photoUrl: site.images.hero && assetUrl(site.images.hero, baseUrl),
+        mobilePhotoUrl: site.images.heroMobile && assetUrl(site.images.heroMobile, baseUrl),
+      };
+      shell = initialHero(photos, Boolean(env.VITE_BOOKING_ENDPOINT) || config.command === 'serve');
     },
     transformIndexHtml(html) {
-      return html.replace(/\s*<\/head>/, `\n${headTags(siteUrl, baseUrl)}\n  </head>`);
+      return html
+        .replace(/\s*<\/head>/, `\n${headTags(siteUrl, baseUrl)}\n  </head>`)
+        .replace('<div id="root"></div>', () => `<div id="root">${shell}</div>`);
     },
     generateBundle() {
       if (!siteUrl) {

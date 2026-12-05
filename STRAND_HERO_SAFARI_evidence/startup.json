@@ -1,0 +1,56 @@
+[
+  {
+    "version": "12.8.2",
+    "url": "http://127.0.0.1:4480/STRAND/",
+    "performance": 93,
+    "accessibility": 100,
+    "seo": 100,
+    "LCP": 2927.9598,
+    "TBT": 56.5,
+    "CLS": 0,
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "version": "12.8.2",
+    "url": "http://127.0.0.1:4480/STRAND/",
+    "performance": 94,
+    "accessibility": 100,
+    "seo": 100,
+    "LCP": 2796.5112,
+    "TBT": 83,
+    "CLS": 0,
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  {
+    "version": "12.8.2",
+    "url": "http://127.0.0.1:4480/STRAND/",
+    "performance": 91,
+    "accessibility": 100,
+    "seo": 100,
+    "LCP": 2970.0624000000003,
+    "TBT": 180.5,
+    "CLS": 0,
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  }
+]

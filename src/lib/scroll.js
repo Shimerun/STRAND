@@ -1,6 +1,6 @@
-// Matches the fixed header height (tailwind spacing.header).
-export const HEADER_HEIGHT = 72;
-const HEADER_OFFSET = -HEADER_HEIGHT;
+// Read the actual fixed header, including the top safe area.
+const BASE_HEADER_HEIGHT = 72;
+export const headerHeight = () => document.querySelector('header')?.offsetHeight || BASE_HEADER_HEIGHT;
 
 export const TOP_ID = 'top';
 export const MAIN_ID = 'main';
@@ -13,6 +13,7 @@ let wakeLenis = null;
 export function setLenis(instance, wake = null) {
   lenis = instance;
   wakeLenis = wake;
+  if (lenis && document.documentElement.style.overflow === 'hidden') lenis.stop();
 }
 
 export function prefersReducedMotion() {
@@ -20,17 +21,28 @@ export function prefersReducedMotion() {
 }
 
 export const MOUSE_QUERY = '(hover: hover) and (pointer: fine)';
-export const hasMouse = () => window.matchMedia(MOUSE_QUERY).matches;
+export const hasMouse = () => typeof window !== 'undefined' && window.matchMedia(MOUSE_QUERY).matches;
 
-// Lenis is absent under reduced motion and on touch screens, so fall back to locking the root element.
+// The root stays locked even if Lenis loads or is removed while a dialog is open.
 export function lockScroll() {
-  if (lenis) lenis.stop();
-  else document.documentElement.style.overflow = 'hidden';
+  document.documentElement.style.overflow = 'hidden';
+  lenis?.stop();
 }
 
 export function unlockScroll() {
-  if (lenis) lenis.start();
-  else document.documentElement.style.overflow = '';
+  lenis?.start();
+  document.documentElement.style.overflow = '';
+}
+
+// A section that could not take focus because an open dialog keeps the page inert; the dialog hands focus to it once
+// the page is interactive again (useDialog).
+let pendingFocus = null;
+
+/** The section a link in a dialog went to, once (null when focus already got there or nothing asked for it). */
+export function takePendingFocus() {
+  const el = pendingFocus;
+  pendingFocus = null;
+  return el;
 }
 
 // Keyboard focus and the address bar follow the scroll: the next Tab starts inside the section, and the link
@@ -38,6 +50,7 @@ export function unlockScroll() {
 function arriveAt(el, id) {
   if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
   el.focus({ preventScroll: true });
+  pendingFocus = document.activeElement === el ? null : el;
   history.replaceState(null, '', `#${id}`);
 }
 
@@ -49,13 +62,13 @@ export function scrollToId(id, { immediate = false } = {}) {
   // A section that is held on screen part of the time (the one pinned under the hero) is not where it looks:
   // its holder names the page position it comes to rest at, and that is the place to scroll to.
   const rest = el.parentElement?.dataset.restTop;
-  scrollToY(rest ? Number(rest) : el.getBoundingClientRect().top + window.scrollY + HEADER_OFFSET, { immediate });
+  scrollToY(rest ? Number(rest) : el.getBoundingClientRect().top + window.scrollY - headerHeight(), { immediate });
 }
 
 // The reader's place, kept for a reload or a return through history: the section at the top of the screen and how
 // far into it, since the page above can come out a little taller or shorter next time (fonts, reviews, pins).
 const PLACE_KEY = 'strand:place';
-const PLACE_ANCHORS = 'main > section[id], main [data-hero-underlay] section[id], footer';
+const PLACE_ANCHORS = 'main section[id], footer';
 
 // Page top of a section: where a pinned one comes to rest (see scrollToId), else its box.
 function restTopOf(el) {
@@ -70,7 +83,7 @@ function anchors() {
 /** Saves where the reader is (sessionStorage; nothing when storage is blocked). */
 export function rememberPlace() {
   const y = window.scrollY;
-  const line = y + HEADER_HEIGHT;
+  const line = y + headerHeight();
   const current = anchors().filter(({ top }) => top <= line).at(-1);
   const offset = current ? y - current.top : y;
   const place = {
@@ -103,7 +116,7 @@ export function savedPlaceTop() {
   const top = restTopOf(el);
   const height = el.offsetHeight;
   if (place.width !== window.innerWidth && place.share !== null) return top + place.share * height;
-  return top + Math.min(place.offset, Math.max(height - HEADER_HEIGHT, 0));
+  return top + Math.min(place.offset, Math.max(height - headerHeight(), 0));
 }
 
 /** Scrolls the page to `top` (px): smoothly through Lenis where it runs, natively otherwise. */

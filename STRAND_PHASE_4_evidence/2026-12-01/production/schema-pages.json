@@ -1,0 +1,20 @@
+{
+  "folder": "pages",
+  "registry": "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+  "type": "HairSalon",
+  "vocabulary": [
+    [
+      "BarberShop",
+      false
+    ],
+    [
+      "HairSalon",
+      true
+    ],
+    [
+      "HairSalon",
+      true
+    ]
+  ],
+  "valid": true
+}

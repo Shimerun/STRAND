@@ -8,7 +8,7 @@ export const PortalCamera = createContext(null);
 
 // Position of `el` in the box of `ancestor` (an offset parent up its chain): layout only, so transforms already on it
 // never skew the measure.
-function offsetIn(el, ancestor) {
+export function offsetIn(el, ancestor) {
   let left = 0;
   let top = 0;
   for (let node = el; node && node !== ancestor; node = node.offsetParent) {

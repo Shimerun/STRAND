@@ -1,5 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
-import Lenis from 'lenis';
+import { lazy, startTransition, Suspense, useEffect, useState } from 'react';
 import { useLivePrices } from './lib/livePrices.js';
 import { usePrefersReducedMotion } from './lib/useMediaQuery.js';
 import { useKeepPlaceAcross, usePlaceOnLoad } from './lib/usePlace.js';
@@ -22,99 +21,91 @@ import Works from './components/works/Works.jsx';
 // The custom cursor (and its CSS) loads only on devices with a mouse.
 const Cursor = lazy(() => import('./components/cursor/Cursor.jsx'));
 
-const IDLE_TIMEOUT_MS = 2000;
-const IDLE_FALLBACK_MS = 200;
-
-// Mount heavy, non-critical UI (the shears) once the page has loaded and the browser is idle: the headline and
-// the booking button never wait for it, nor share the network or the main thread with it.
-function useAfterLoad() {
-  const [ready, setReady] = useState(false);
-
-  useEffect(() => {
-    let idle = 0;
-    let timer = 0;
-    const whenIdle = () => {
-      if ('requestIdleCallback' in window) idle = window.requestIdleCallback(() => setReady(true), { timeout: IDLE_TIMEOUT_MS });
-      else timer = window.setTimeout(() => setReady(true), IDLE_FALLBACK_MS);
-    };
-    if (document.readyState === 'complete') whenIdle();
-    else window.addEventListener('load', whenIdle, { once: true });
-    return () => {
-      window.removeEventListener('load', whenIdle);
-      if (idle) window.cancelIdleCallback(idle);
-      window.clearTimeout(timer);
-    };
-  }, []);
-
-  return ready;
+function startLenis(Lenis) {
+  const lenis = new Lenis({ duration: 1.1 });
+  // A stopped animation does not need a frame loop.
+  let frame = 0;
+  const loop = (time) => {
+    lenis.raf(time);
+    frame = lenis.animate.isRunning ? requestAnimationFrame(loop) : 0;
+  };
+  const wake = () => {
+    if (frame) return;
+    lenis.raf(performance.now()); // the first step does not include the time spent idle
+    frame = requestAnimationFrame(loop);
+  };
+  lenis.on('virtual-scroll', ({ event }) => event.type === 'wheel' && wake());
+  setLenis(lenis, wake);
+  return () => {
+    cancelAnimationFrame(frame);
+    lenis.destroy();
+    setLenis(null);
+  };
 }
 
 function useLenis(reduce) {
   useEffect(() => {
-    // Touch screens scroll natively and Lenis would only listen to every scroll event there; anchors then use
-    // the browser's smooth scroll (scrollToId) and dialogs lock the root element (lockScroll).
     if (reduce || !hasMouse()) return undefined;
-    const lenis = new Lenis({ duration: 1.1 });
-    // Frames only while Lenis animates (after a wheel turn or a scrollTo): a loop that never stops makes the
-    // browser run a whole rendering pass 60 times a second on a page standing still.
-    let frame = 0;
-    const loop = (time) => {
-      lenis.raf(time);
-      frame = lenis.animate.isRunning ? requestAnimationFrame(loop) : 0;
-    };
-    const wake = () => {
-      if (frame) return;
-      lenis.raf(performance.now()); // restarts Lenis's clock, so its first step does not span the pause
-      frame = requestAnimationFrame(loop);
-    };
-    lenis.on('virtual-scroll', ({ event }) => event.type === 'wheel' && wake());
-    setLenis(lenis, wake);
+    let cancelled = false;
+    let stop;
+    import('lenis').then(({ default: Lenis }) => {
+      if (!cancelled) stop = startLenis(Lenis);
+    }).catch(() => { /* Native scrolling remains available if the chunk fails. */ });
     return () => {
-      cancelAnimationFrame(frame);
-      lenis.destroy();
-      setLenis(null);
+      cancelled = true;
+      stop?.();
     };
   }, [reduce]);
 }
 
 export default function App() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    startTransition(() => setReady(true));
+  }, []);
   const reduce = usePrefersReducedMotion();
-  useLenis(reduce);
+  useLenis(reduce || !ready);
   useKeepPlaceAcross(reduce);
-  usePlaceOnLoad();
-  useLivePrices(); // re-renders the page when prices from the Google Sheet arrive
-  const showScissors = useAfterLoad();
+  usePlaceOnLoad(ready);
+  useLivePrices(ready);
   const [showCursor] = useState(hasMouse);
+  const [tallHero, setTallHero] = useState(false);
 
   return (
     <>
-      {!reduce && <ScrollWeight />}
-      <Header />
-      <main id={MAIN_ID} tabIndex={-1}>
+      {ready && !reduce && <ScrollWeight />}
+      {ready && <Header />}
+      <main id={MAIN_ID} tabIndex={-1} data-initial-hero={ready ? undefined : ''}>
         {/* The section inside the hero is what shows through its cut. */}
-        <Hero>
-          <About />
+        <Hero ready={ready} tall={tallHero} onTallChange={setTallHero}>
+          {ready && <About />}
         </Hero>
-        <Services />
-        <Team />
-        <Works />
-        <Reviews />
-        <Booking />
-        <Contacts />
+        {ready && (
+          <>
+            <Services />
+            <Team />
+            <Works />
+            <Reviews />
+            <Booking />
+            <Contacts />
+          </>
+        )}
       </main>
-      <Footer />
-      <MobileBar />
-      {showScissors && (
-        <ErrorBoundary>
-          <ScissorsLayer />
-        </ErrorBoundary>
-      )}
-      {showCursor && (
-        <ErrorBoundary>
-          <Suspense fallback={null}>
-            <Cursor />
-          </Suspense>
-        </ErrorBoundary>
+      {ready && (
+        <>
+          <Footer />
+          <MobileBar tallHero={tallHero} />
+          <ErrorBoundary>
+            <ScissorsLayer />
+          </ErrorBoundary>
+          {showCursor && (
+            <ErrorBoundary>
+              <Suspense fallback={null}>
+                <Cursor />
+              </Suspense>
+            </ErrorBoundary>
+          )}
+        </>
       )}
     </>
   );
