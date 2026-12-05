@@ -18,7 +18,9 @@ function Stars({ value }) {
 }
 
 // A review from Google: author with photo and profile link, stars, text, and a link to it on Google Maps.
-export function GoogleReview({ review }) {
+// placeUrl: the place's own Google page, the way to the full text when a long review has no link of its own.
+export function GoogleReview({ review, placeUrl }) {
+  const link = review.url ?? placeUrl;
   const { open, translated } = site.ui.reviews;
   const author = review.authorUrl ? (
     <a href={review.authorUrl} {...EXTERNAL} className={LINK}>
@@ -46,13 +48,13 @@ export function GoogleReview({ review }) {
           </span>
         </span>
       </figcaption>
-      <blockquote className="mt-4 flex-1 leading-relaxed">
+      <blockquote className="mt-4 flex-1 leading-relaxed [overflow-wrap:anywhere]">
         <p className="line-clamp-[8]">{review.text}</p>
       </blockquote>
       <p className="mt-5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-concrete">
         {review.translated && <span>{translated}</span>}
-        {review.url && (
-          <a href={review.url} {...EXTERNAL} className={LINK}>
+        {link && (
+          <a href={link} {...EXTERNAL} className={`${LINK} inline-flex min-h-11 items-center font-bold text-text`}>
             {open}
           </a>
         )}
@@ -66,7 +68,7 @@ export function GoogleReview({ review }) {
 export function SiteReview({ review }) {
   return (
     <figure>
-      <blockquote className="text-balance text-2xl font-medium leading-snug md:text-4xl md:leading-tight">
+      <blockquote className="text-balance text-2xl font-medium leading-snug [overflow-wrap:anywhere] md:text-4xl md:leading-tight">
         <p>«{review.text}»</p>
       </blockquote>
       <figcaption className="mt-4 text-xs uppercase tracking-heading text-concrete">

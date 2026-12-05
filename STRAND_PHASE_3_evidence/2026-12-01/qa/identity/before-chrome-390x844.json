@@ -1,0 +1,30 @@
+{
+  "label": "before",
+  "engine": "chrome",
+  "before": {
+    "heading": [
+      20,
+      162,
+      330,
+      113.390625
+    ],
+    "href": "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+    "focus": true
+  },
+  "after": {
+    "heading": [
+      20,
+      162,
+      330,
+      113.390625
+    ],
+    "sameHeading": false,
+    "sameAction": false,
+    "focus": true,
+    "activeId": "",
+    "count": 1,
+    "hash": ""
+  },
+  "errors": [],
+  "consoleErrors": []
+}

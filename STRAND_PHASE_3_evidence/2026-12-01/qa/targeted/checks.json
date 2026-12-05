@@ -1,0 +1,428 @@
+{
+  "chrome": {
+    "errors": [],
+    "about": {
+      "text": "Про нас",
+      "sectionFocus": "about",
+      "wordOffsets": [
+        0,
+        0
+      ]
+    },
+    "gallery": [
+      {
+        "pct": 0,
+        "titleBottom": 127.1875,
+        "top": 128.1875,
+        "bottom": 248.1875,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.2,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.5,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.7,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 1,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      }
+    ],
+    "footer": {
+      "geometry": [
+        6985.6875,
+        320,
+        396
+      ],
+      "samples": [
+        {
+          "pct": 0.5,
+          "y": 7146,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 326,
+          "ctaBottom": 374
+        },
+        {
+          "pct": 0.6,
+          "y": 7178,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 311,
+          "ctaBottom": 359
+        },
+        {
+          "pct": 0.8,
+          "y": 7242,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 302,
+          "ctaBottom": 350
+        },
+        {
+          "pct": 1,
+          "y": 7306,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 302,
+          "ctaBottom": 350
+        },
+        {
+          "pct": 1.45,
+          "y": 7450,
+          "stageTop": -144,
+          "opacity": "0",
+          "cta": true,
+          "sticky": false,
+          "ctaTop": 158,
+          "ctaBottom": 206
+        },
+        {
+          "pct": 1.65,
+          "y": 7514,
+          "stageTop": -208,
+          "opacity": "0",
+          "cta": true,
+          "sticky": false,
+          "ctaTop": 94,
+          "ctaBottom": 142
+        },
+        {
+          "pct": 1.9,
+          "y": 7594,
+          "stageTop": -288,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 14,
+          "ctaBottom": 62
+        },
+        {
+          "pct": 2.4,
+          "y": 7670,
+          "stageTop": -364,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": -62,
+          "ctaBottom": -14
+        }
+      ]
+    }
+  },
+  "webkit": {
+    "errors": [],
+    "about": {
+      "text": "Про нас",
+      "sectionFocus": "about",
+      "wordOffsets": [
+        0,
+        0
+      ]
+    },
+    "gallery": [
+      {
+        "pct": 0,
+        "titleBottom": 127.1875,
+        "top": 128.1875,
+        "bottom": 248.1875,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.2,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.5,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.7,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 1,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      }
+    ],
+    "footer": {
+      "geometry": [
+        6985.6875,
+        320,
+        396
+      ],
+      "samples": [
+        {
+          "pct": 0.5,
+          "y": 7145,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 326,
+          "ctaBottom": 374
+        },
+        {
+          "pct": 0.6,
+          "y": 7177,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 311,
+          "ctaBottom": 359
+        },
+        {
+          "pct": 0.8,
+          "y": 7241,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 302,
+          "ctaBottom": 350
+        },
+        {
+          "pct": 1,
+          "y": 7305,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 302,
+          "ctaBottom": 350
+        },
+        {
+          "pct": 1.45,
+          "y": 7449,
+          "stageTop": -143,
+          "opacity": "0",
+          "cta": true,
+          "sticky": false,
+          "ctaTop": 159,
+          "ctaBottom": 207
+        },
+        {
+          "pct": 1.65,
+          "y": 7513,
+          "stageTop": -207,
+          "opacity": "0",
+          "cta": true,
+          "sticky": false,
+          "ctaTop": 95,
+          "ctaBottom": 143
+        },
+        {
+          "pct": 1.9,
+          "y": 7593,
+          "stageTop": -287,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 15,
+          "ctaBottom": 63
+        },
+        {
+          "pct": 2.4,
+          "y": 7670,
+          "stageTop": -364,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": -62,
+          "ctaBottom": -14
+        }
+      ]
+    }
+  },
+  "firefox": {
+    "errors": [],
+    "about": {
+      "text": "Про нас",
+      "sectionFocus": "about",
+      "wordOffsets": [
+        0,
+        0
+      ]
+    },
+    "gallery": [
+      {
+        "pct": 0,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.2,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.5,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 0.7,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      },
+      {
+        "pct": 1,
+        "titleBottom": 127,
+        "top": 128,
+        "bottom": 248,
+        "left": 160,
+        "counterRight": 148
+      }
+    ],
+    "footer": {
+      "geometry": [
+        6985.68310546875,
+        320,
+        396
+      ],
+      "samples": [
+        {
+          "pct": 0.5,
+          "y": 7146,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 326,
+          "ctaBottom": 374
+        },
+        {
+          "pct": 0.6,
+          "y": 7178,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 311,
+          "ctaBottom": 359
+        },
+        {
+          "pct": 0.8,
+          "y": 7242,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 302,
+          "ctaBottom": 350
+        },
+        {
+          "pct": 1,
+          "y": 7306,
+          "stageTop": 0,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 302,
+          "ctaBottom": 350
+        },
+        {
+          "pct": 1.45,
+          "y": 7450,
+          "stageTop": -144,
+          "opacity": "0",
+          "cta": true,
+          "sticky": false,
+          "ctaTop": 158,
+          "ctaBottom": 206
+        },
+        {
+          "pct": 1.65,
+          "y": 7514,
+          "stageTop": -208,
+          "opacity": "0",
+          "cta": true,
+          "sticky": false,
+          "ctaTop": 94,
+          "ctaBottom": 142
+        },
+        {
+          "pct": 1.9,
+          "y": 7594,
+          "stageTop": -288,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": 14,
+          "ctaBottom": 62
+        },
+        {
+          "pct": 2.4,
+          "y": 7670,
+          "stageTop": -364,
+          "opacity": "0",
+          "cta": false,
+          "sticky": true,
+          "ctaTop": -62,
+          "ctaBottom": -14
+        }
+      ]
+    }
+  }
+}

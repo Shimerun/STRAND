@@ -1,0 +1,240 @@
+{
+  "samples": [
+    {
+      "phase": "before",
+      "pair": 1,
+      "version": "12.8.2",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "values": {
+        "first-contentful-paint": 2101.3829,
+        "largest-contentful-paint": 2912.8829,
+        "total-blocking-time": 54,
+        "cumulative-layout-shift": 0,
+        "total-byte-weight": 785422
+      }
+    },
+    {
+      "phase": "after",
+      "pair": 1,
+      "version": "12.8.2",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "values": {
+        "first-contentful-paint": 1951.1484,
+        "largest-contentful-paint": 2922.1484,
+        "total-blocking-time": 57,
+        "cumulative-layout-shift": 0,
+        "total-byte-weight": 785665
+      }
+    },
+    {
+      "phase": "after",
+      "pair": 2,
+      "version": "12.8.2",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "values": {
+        "first-contentful-paint": 2101.402,
+        "largest-contentful-paint": 2922.402,
+        "total-blocking-time": 53,
+        "cumulative-layout-shift": 0,
+        "total-byte-weight": 785665
+      }
+    },
+    {
+      "phase": "before",
+      "pair": 2,
+      "version": "12.8.2",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "values": {
+        "first-contentful-paint": 1951.5911,
+        "largest-contentful-paint": 2920.0911,
+        "total-blocking-time": 53.5,
+        "cumulative-layout-shift": 0,
+        "total-byte-weight": 785422
+      }
+    },
+    {
+      "phase": "before",
+      "pair": 3,
+      "version": "12.8.2",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "values": {
+        "first-contentful-paint": 1951.1250999999997,
+        "largest-contentful-paint": 2915.1250999999997,
+        "total-blocking-time": 56,
+        "cumulative-layout-shift": 0,
+        "total-byte-weight": 785422
+      }
+    },
+    {
+      "phase": "after",
+      "pair": 3,
+      "version": "12.8.2",
+      "settings": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "seo": 100
+      },
+      "values": {
+        "first-contentful-paint": 1951.4334,
+        "largest-contentful-paint": 2926.9334,
+        "total-blocking-time": 126.5,
+        "cumulative-layout-shift": 0,
+        "total-byte-weight": 785665
+      }
+    }
+  ],
+  "summary": {
+    "before": {
+      "performance": {
+        "median": 94,
+        "min": 93,
+        "max": 94
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "first-contentful-paint": {
+        "median": 1951.5911,
+        "min": 1951.1250999999997,
+        "max": 2101.3829
+      },
+      "largest-contentful-paint": {
+        "median": 2915.1250999999997,
+        "min": 2912.8829,
+        "max": 2920.0911
+      },
+      "total-blocking-time": {
+        "median": 54,
+        "min": 53.5,
+        "max": 56
+      },
+      "cumulative-layout-shift": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "total-byte-weight": {
+        "median": 785422,
+        "min": 785422,
+        "max": 785422
+      }
+    },
+    "after": {
+      "performance": {
+        "median": 93,
+        "min": 92,
+        "max": 94
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "first-contentful-paint": {
+        "median": 1951.4334,
+        "min": 1951.1484,
+        "max": 2101.402
+      },
+      "largest-contentful-paint": {
+        "median": 2922.402,
+        "min": 2922.1484,
+        "max": 2926.9334
+      },
+      "total-blocking-time": {
+        "median": 57,
+        "min": 53,
+        "max": 126.5
+      },
+      "cumulative-layout-shift": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "total-byte-weight": {
+        "median": 785665,
+        "min": 785665,
+        "max": 785665
+      }
+    }
+  }
+}

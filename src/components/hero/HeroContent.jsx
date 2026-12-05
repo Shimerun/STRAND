@@ -1,69 +1,83 @@
+import React from 'react';
 import { motion } from 'framer-motion';
 import { site } from '../../data/site.js';
-import { assetUrl } from '../../lib/assetUrl.js';
 import { BOOKING_ID, scrollToId } from '../../lib/scroll.js';
 import { EVENTS } from '../../lib/track.js';
 import Button from '../Button.jsx';
 import Img from '../Img.jsx';
 import OpenBadge from '../OpenBadge.jsx';
-import Reveal from '../Reveal.jsx';
+import PhoneIcon from '../PhoneIcon.jsx';
+import HeroLayout, { HERO_MOBILE_MEDIA, HERO_PHOTO } from './HeroLayout.js';
 
-const TAGLINE =
-  'mt-5 text-balance text-[2.25rem] font-extrabold uppercase leading-[1.05] tracking-heading sm:text-6xl sm:leading-[1.02] xl:text-7xl';
+const SERVICES_ID = 'services';
+const PHONE = 'tel:' + site.phone;
+const HIDDEN_BADGE = 'invisible inline-flex items-center gap-2 rounded border px-3 py-1.5 text-xs font-medium uppercase tracking-heading';
 
-/**
- * Photo, headline and calls to action of the first screen. parallaxY: motion value for the photo shift
- * (none under reduced motion). copy: the duplicate drawn for the lower half of the cut, kept out of the
- * accessibility tree by its parent, so it carries no h1 and no alt text. Its buttons still take clicks (the
- * top piece is clipped away under them while the flap sags) but are left out of the tab order.
- * Both sets of buttons are marked data-own-cta, which keeps the mobile bar away while either is on screen
- * (each is partly clipped away during the cut, so neither alone covers the whole of it).
- */
-export default function HeroContent({ parallaxY, copy = false }) {
-  const { cta, hero } = site.ui;
+function followSection(event, id) {
+  // A link used before the rest of the page mounts leaves a hash for usePlaceOnLoad.
+  if (!document.getElementById(id) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  scrollToId(id);
+}
+
+// A native fragment still offers booking by phone if the form's JavaScript fails to load.
+export function HeroBookingFallback() {
+  return (
+    <section id={BOOKING_ID} tabIndex={-1} aria-label={site.ui.form.title}
+      className="mx-auto hidden max-w-6xl py-8 pl-[var(--content-left)] pr-[var(--content-gutter)] target:block">
+      <Button href={PHONE} magnetic={false}>{site.ui.cta.bookByPhone}</Button>
+    </section>
+  );
+}
+
+/** The painted face is shared by the build, hydrated hero and the decorative flap. */
+export default function HeroContent({ photoUrl, mobilePhotoUrl, video, form, initial = false, parallaxY, copy = false, cta: cut, actionsAvailable = true }) {
+  const { cta, status } = site.ui;
+  const external = !form && site.booking.externalUrl;
+  const phoneOnly = !form && !external;
   const tabIndex = copy ? -1 : undefined;
+  const badge = initial ? (
+    <span aria-hidden="true" className={HIDDEN_BADGE}>
+      <span className="h-1.5 w-1.5" />{status.reopens.replace('{time}', '00:00')}
+    </span>
+  ) : <OpenBadge />;
 
   return (
-    <div className="relative flex min-h-svh flex-col overflow-hidden">
-      {/* Oversized to 120% so the parallax shift never reveals a gap. */}
-      <motion.div
-        className={`absolute inset-x-0 top-0 h-[120%] ${parallaxY ? 'will-change-transform' : ''}`}
-        style={parallaxY ? { y: parallaxY } : undefined}
-      >
-        <Img src={assetUrl(site.images.hero)} alt={copy ? '' : site.ui.alt.hero} width={1600} height={1067} priority className="h-full w-full object-cover" />
-      </motion.div>
-      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-bg/80 via-bg/40 to-bg" />
-
-      <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col pb-10 pl-5 pr-[var(--gutter)] pt-28 lg:justify-center lg:pb-16">
-        <div className="lg:w-1/2">
-          <OpenBadge />
-          {/* The copy is only seen once the cut starts, long after the reveal, so it is drawn revealed. */}
-          {copy ? (
-            <p className={TAGLINE}>{site.tagline}</p>
-          ) : (
-            <Reveal as="h1" className={TAGLINE}>
-              {site.tagline}
-            </Reveal>
-          )}
-        </div>
-
-        {/* Room for the shears under the headline on mobile; on desktop they take the right half. */}
-        <div aria-hidden="true" className="min-h-[22svh] flex-1 lg:hidden" />
-
-        <div className="lg:mt-8 lg:w-1/2">
-          <p className="text-sm font-medium uppercase leading-relaxed tracking-heading text-text/80 sm:text-base">
-            {hero.subline} · {site.addressShort}
-          </p>
-          <div data-own-cta className="mt-6 flex flex-col gap-3 sm:flex-row">
-            <Button tabIndex={tabIndex} track={{ name: EVENTS.bookClick, where: 'hero' }} onClick={() => scrollToId(BOOKING_ID)}>
-              {cta.book}
-            </Button>
-            <Button tabIndex={tabIndex} variant="ghost" href={`tel:${site.phone}`} track={{ name: EVENTS.callClick, where: 'hero' }}>
-              {cta.call}
-            </Button>
-          </div>
-        </div>
+    <HeroLayout
+      copy={copy}
+      actionsAvailable={actionsAvailable}
+      badge={badge}
+      photo={
+        <motion.div className={HERO_PHOTO + (parallaxY ? ' will-change-transform' : '')} style={parallaxY ? { y: parallaxY } : undefined}>
+          <picture className="block h-full w-full">
+            {mobilePhotoUrl && <source media={HERO_MOBILE_MEDIA} srcSet={mobilePhotoUrl} width="864" height="1080" />}
+            <Img src={photoUrl} alt={copy ? '' : site.ui.alt.hero} width={1440} height={810} priority
+              checkEarlyFailure={!copy} className="h-full w-full object-contain object-[center_45%] lg:object-cover lg:object-center" />
+          </picture>
+          {video}
+        </motion.div>
+      }
+    >
+      <Button data-hero-action="book" tabIndex={tabIndex} href={form ? '#' + BOOKING_ID : external || PHONE}
+        target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined}
+        magnetic={!initial} onClick={form && !initial ? (event) => followSection(event, BOOKING_ID) : undefined}
+        track={{ name: phoneOnly ? EVENTS.callClick : EVENTS.bookClick, where: 'hero' }}
+        data-own-cta={(!cut && !copy) || undefined}
+        className={'[overflow-wrap:anywhere]' + (cut ? ' relative' : '')}>
+        {phoneOnly ? cta.bookByPhone : cta.book}
+        {external && <span className="sr-only"> ({cta.newTab})</span>}
+        {cut && <motion.span ref={cut.ref} aria-hidden="true" data-own-cta style={{ y: cut.away }} className="pointer-events-none absolute inset-0" />}
+      </Button>
+      <div className="flex gap-3">
+        <Button data-hero-action="services" tabIndex={tabIndex} variant="ghost" className="flex-1 !px-3"
+          href={'#' + SERVICES_ID} onClick={(event) => followSection(event, SERVICES_ID)}>{cta.services}</Button>
+        {!phoneOnly && (
+          <Button data-hero-action="call" tabIndex={tabIndex} variant="ghost" aria-label={cta.call}
+            className="w-12 shrink-0 !px-0 lg:hidden" href={PHONE} track={{ name: EVENTS.callClick, where: 'hero' }}>
+            <PhoneIcon />
+          </Button>
+        )}
       </div>
-    </div>
+    </HeroLayout>
   );
 }

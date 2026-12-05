@@ -1,10 +1,11 @@
 import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import { hydrateRoot } from 'react-dom/client';
 import App from './App.jsx';
 import { BookingProvider } from './lib/bookingContext.jsx';
 import './index.css';
 
-createRoot(document.getElementById('root')).render(
+const root = document.getElementById('root');
+hydrateRoot(root,
   <StrictMode>
     <BookingProvider>
       <App />

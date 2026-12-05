@@ -1,0 +1,33 @@
+{
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": [
+        {
+          "target": [
+            "p[aria-live=\"polite\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "html": "<p aria-live=\"polite\" class=\"text-xs font-medium tracking-heading text-concrete\">8 / 15</p>"
+        },
+        {
+          "target": [
+            ".min-h-14 > p > .text-concrete"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "html": "<span class=\"text-concrete\">Майстер: </span>"
+        },
+        {
+          "target": [
+            "p > .font-bold"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "html": "<span class=\"font-bold\">Люба Зайнчковська</span>"
+        }
+      ]
+    }
+  ],
+  "rulesPassed": 30
+}

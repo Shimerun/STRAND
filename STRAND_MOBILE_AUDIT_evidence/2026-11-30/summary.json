@@ -1,0 +1,125 @@
+{
+  "tests": {
+    "chrome": {
+      "matrix": 59,
+      "desktop": 4,
+      "baselineClipping": 41,
+      "layoutErrors": 0,
+      "formRequests": 3,
+      "axeCheck": [],
+      "zoomBody": 320
+    },
+    "webkit": {
+      "matrix": 59,
+      "desktop": 4,
+      "baselineClipping": 41,
+      "layoutErrors": 0,
+      "formRequests": 3,
+      "axeCheck": [],
+      "zoomBody": 320
+    },
+    "firefox": {
+      "matrix": 59,
+      "desktop": 4,
+      "baselineClipping": 41,
+      "layoutErrors": 0,
+      "formRequests": 3,
+      "axeCheck": [],
+      "zoomBody": 320
+    }
+  },
+  "lighthouse": {
+    "baseline": [
+      {
+        "score": 80,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3569.3816,
+        "fcp": 2115.3816,
+        "tbt": 372.50000000000045,
+        "cls": 0,
+        "transfer": 848825,
+        "server": 7.537000000000001,
+        "main": 3795.135999999985,
+        "boot": 1771.932000000003
+      },
+      {
+        "score": 81,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3569.5818,
+        "fcp": 2102.5818,
+        "tbt": 329.5,
+        "cls": 0,
+        "transfer": 848825,
+        "server": 0.934,
+        "main": 3906.14799999999,
+        "boot": 1760.7160000000054
+      },
+      {
+        "score": 83,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3409.2897000000003,
+        "fcp": 2102.2897,
+        "tbt": 303,
+        "cls": 0,
+        "transfer": 848825,
+        "server": 0.4570000000000001,
+        "main": 3893.3919999999825,
+        "boot": 1720.1320000000019
+      }
+    ],
+    "final": [
+      {
+        "score": 88,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3397.1863,
+        "fcp": 2102.1863000000003,
+        "tbt": 146,
+        "cls": 0,
+        "transfer": 765635,
+        "server": 0.3889999999999998,
+        "main": 3225.779999999999,
+        "boot": 1418.6920000000039
+      },
+      {
+        "score": 87,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3403.6229000000003,
+        "fcp": 2102.1229000000003,
+        "tbt": 176.5,
+        "cls": 0,
+        "transfer": 765635,
+        "server": 0.93,
+        "main": 3435.396,
+        "boot": 1541.720000000007
+      },
+      {
+        "score": 84,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3397.9002999999993,
+        "fcp": 1951.4002999999998,
+        "tbt": 293,
+        "cls": 0,
+        "transfer": 765635,
+        "server": 0.45899999999999996,
+        "main": 3396.74400000001,
+        "boot": 1545.7960000000078
+      }
+    ]
+  },
+  "entry": {
+    "baseline": {
+      "raw": 473412,
+      "gzip": 154555
+    },
+    "final": {
+      "raw": 449704,
+      "gzip": 147519
+    }
+  }
+}

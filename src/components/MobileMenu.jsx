@@ -1,15 +1,16 @@
 import { useEffect, useRef } from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { site } from '../data/site.js';
 import { EASE_REVEAL } from '../lib/motion.js';
+import { phoneOnly } from '../lib/booking.js';
 import { BOOKING_ID, scrollToId, unlockScroll } from '../lib/scroll.js';
-import { EVENTS } from '../lib/track.js';
 import { useDialog } from '../lib/useDialog.js';
-import Button from './Button.jsx';
+import BookButton from './BookButton.jsx';
 import CloseButton from './CloseButton.jsx';
 import Logo from './Logo.jsx';
 import PhoneLink from './PhoneLink.jsx';
 import SpinningPole from './SpinningPole.jsx';
+import { usePrefersReducedMotion } from '../lib/useMediaQuery.js';
 
 const DESKTOP_QUERY = '(min-width: 1024px)';
 
@@ -20,27 +21,29 @@ const item = {
 };
 const itemFade = { hidden: { opacity: 0 }, visible: { opacity: 1, transition: { duration: 0.5 } } };
 
-export default function MobileMenu({ id, onClose }) {
+// opener: the menu toggle, which gets focus back when the menu closes.
+export default function MobileMenu({ id, opener, onClose }) {
   const rootRef = useRef(null);
   const closeRef = useRef(null);
-  // Header restores focus to the menu toggle itself.
-  const onKeyDown = useDialog(rootRef, closeRef, onClose, { restoreFocus: false });
-  const reduce = useReducedMotion();
+  const onKeyDown = useDialog(rootRef, closeRef, onClose, { opener });
+  const reduce = usePrefersReducedMotion();
   const { nav, cta } = site.ui;
 
   useEffect(() => {
     const desktop = window.matchMedia(DESKTOP_QUERY);
     const onChange = (event) => event.matches && onClose();
     desktop.addEventListener('change', onChange);
+    if (desktop.matches) onClose();
     return () => desktop.removeEventListener('change', onChange);
   }, [onClose]);
 
-  // Scroll must be unlocked before scrolling: a stopped Lenis ignores scrollTo.
+  // Scroll must be unlocked before scrolling: a stopped Lenis ignores scrollTo. The section takes focus once the menu
+  // has gone and the page behind it is no longer inert (useDialog).
   const go = (target) => (event) => {
     event.preventDefault();
+    onClose();
     unlockScroll();
     scrollToId(target);
-    onClose();
   };
 
   return (
@@ -52,15 +55,15 @@ export default function MobileMenu({ id, onClose }) {
       aria-label={cta.menu}
       data-lenis-prevent
       onKeyDown={onKeyDown}
-      className="fixed inset-0 z-50 overflow-y-auto bg-bg lg:hidden"
+      className="safe-area-x fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-bg lg:hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.3, ease: EASE_REVEAL }}
     >
       <div className="flex min-h-full flex-col">
-        <div className="flex h-header shrink-0 items-center justify-between px-5">
-          <span className="flex items-center gap-3">
+        <div className="flex h-header shrink-0 items-center justify-between px-[20px] pt-[var(--safe-top)]">
+          <span className="flex items-center gap-[12px]">
             <SpinningPole />
             <Logo />
           </span>
@@ -74,7 +77,7 @@ export default function MobileMenu({ id, onClose }) {
                 <a
                   href={`#${target}`}
                   onClick={go(target)}
-                  className="block py-2 text-3xl font-extrabold uppercase tracking-heading transition-colors duration-300 hover:text-concrete"
+                  className="block py-2 text-3xl font-extrabold uppercase tracking-heading transition-colors duration-300 [overflow-wrap:anywhere] hover:text-concrete"
                 >
                   {label}
                 </a>
@@ -84,13 +87,14 @@ export default function MobileMenu({ id, onClose }) {
         </nav>
 
         <div className="shrink-0 space-y-5 px-5 pb-[max(2rem,env(safe-area-inset-bottom))]">
-          <Button className="w-full" track={{ name: EVENTS.bookClick, where: 'menu' }} onClick={go(BOOKING_ID)}>
-            {cta.book}
-          </Button>
-          <PhoneLink
-            where="menu"
-            className="block text-center text-sm font-medium tracking-heading text-concrete transition-colors duration-300 hover:text-text"
-          />
+          <BookButton className="w-full" track={{ where: 'menu' }} onClick={go(BOOKING_ID)} />
+          {/* When booking is by phone only, the button above is the call already. */}
+          {!phoneOnly && (
+            <PhoneLink
+              where="menu"
+              className="flex min-h-11 items-center justify-center text-sm font-medium tracking-heading text-concrete transition-colors duration-150 hover:text-text"
+            />
+          )}
         </div>
       </div>
     </motion.div>

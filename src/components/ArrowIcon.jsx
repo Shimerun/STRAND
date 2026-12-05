@@ -1,3 +1,5 @@
+import React from 'react';
+
 // The round-capped stroke icon shell, shared with CheckIcon.
 export function StrokeIcon({ d, size, strokeWidth, className }) {
   return (

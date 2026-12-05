@@ -1,0 +1,1350 @@
+{
+  "lighthouse": {
+    "measurements": {
+      "baseline": [
+        {
+          "performance": 90,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 3357.4748,
+          "fcp": 1951.4748,
+          "tbt": 98.5,
+          "cls": 0,
+          "bytes": 768109,
+          "ttfb": 0.7,
+          "reflow": 67.664,
+          "parse": 4.499999999999998,
+          "evaluate": 1244.7520000000038,
+          "interactive": 4123
+        },
+        {
+          "performance": 90,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 3366.2278,
+          "fcp": 1951.7278,
+          "tbt": 110,
+          "cls": 0,
+          "bytes": 768109,
+          "ttfb": 0.778,
+          "reflow": 67.742,
+          "parse": 4.332,
+          "evaluate": 1822.74799999995,
+          "interactive": 4126
+        },
+        {
+          "performance": 86,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 3388.7764000000006,
+          "fcp": 1951.7764000000002,
+          "tbt": 234.5,
+          "cls": 0,
+          "bytes": 768109,
+          "ttfb": 0.6859999999999999,
+          "reflow": 78.146,
+          "parse": 4.711999999999999,
+          "evaluate": 1567.3560000000014,
+          "interactive": 4557
+        },
+        {
+          "performance": 86,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 3388.1026,
+          "fcp": 1952.1025999999997,
+          "tbt": 246,
+          "cls": 0,
+          "bytes": 768109,
+          "ttfb": 0.7490000000000001,
+          "reflow": 72.096,
+          "parse": 5.291999999999998,
+          "evaluate": 1867.7639999999888,
+          "interactive": 4606
+        },
+        {
+          "performance": 85,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 3396.3654,
+          "fcp": 1802.3654,
+          "tbt": 278,
+          "cls": 0,
+          "bytes": 768109,
+          "ttfb": 0.43899999999999995,
+          "reflow": 79.575,
+          "parse": 5.096,
+          "evaluate": 1886.1799999999942,
+          "interactive": 4614
+        }
+      ],
+      "candidate": [
+        {
+          "performance": 93,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 2922.9631999999997,
+          "fcp": 1951.9631999999997,
+          "tbt": 110.5,
+          "cls": 0,
+          "bytes": 785422,
+          "ttfb": 0.855,
+          "reflow": 58.071,
+          "parse": 5.5760000000000005,
+          "evaluate": 1246.9600000000057,
+          "interactive": 4494
+        },
+        {
+          "performance": 92,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 2994.2566,
+          "fcp": 1951.7566000000002,
+          "tbt": 104.5,
+          "cls": 0,
+          "bytes": 785422,
+          "ttfb": 0.7929999999999999,
+          "reflow": 51.911,
+          "parse": 4.723999999999999,
+          "evaluate": 1298.2440000000008,
+          "interactive": 4487
+        },
+        {
+          "performance": 92,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 2942.6201,
+          "fcp": 1951.6201,
+          "tbt": 138,
+          "cls": 0,
+          "bytes": 785422,
+          "ttfb": 0.43200000000000005,
+          "reflow": 61.226,
+          "parse": 4.944,
+          "evaluate": 1593.6879999999906,
+          "interactive": 4500
+        },
+        {
+          "performance": 94,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 2632.3268000000003,
+          "fcp": 1801.8268,
+          "tbt": 170,
+          "cls": 0,
+          "bytes": 785422,
+          "ttfb": 1.142,
+          "reflow": 63.362,
+          "parse": 4.931999999999999,
+          "evaluate": 2468.6519999999505,
+          "interactive": 4539
+        },
+        {
+          "performance": 92,
+          "accessibility": 100,
+          "seo": 100,
+          "lcp": 2933.3157,
+          "fcp": 1952.3157,
+          "tbt": 158,
+          "cls": 0,
+          "bytes": 785422,
+          "ttfb": 1.1680000000000001,
+          "reflow": 63.995,
+          "parse": 4.9719999999999995,
+          "evaluate": 1588.8679999999965,
+          "interactive": 4540
+        }
+      ]
+    },
+    "summary": {
+      "performance": {
+        "baseline": {
+          "median": 86,
+          "min": 85,
+          "max": 90,
+          "iqr": 4
+        },
+        "candidate": {
+          "median": 92,
+          "min": 92,
+          "max": 94,
+          "iqr": 1
+        },
+        "pairedDelta": {
+          "median": 6,
+          "min": 2,
+          "max": 8,
+          "iqr": 4
+        },
+        "pairedRelative": {
+          "median": 6.976744186046512,
+          "min": 2.2222222222222223,
+          "max": 9.30232558139535,
+          "iqr": 4.901960784313724
+        }
+      },
+      "accessibility": {
+        "baseline": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "iqr": 0
+        },
+        "candidate": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "iqr": 0
+        },
+        "pairedDelta": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "pairedRelative": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        }
+      },
+      "seo": {
+        "baseline": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "iqr": 0
+        },
+        "candidate": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "iqr": 0
+        },
+        "pairedDelta": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "pairedRelative": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        }
+      },
+      "lcp": {
+        "baseline": {
+          "median": 3388.1026,
+          "min": 3357.4748,
+          "max": 3396.3654,
+          "iqr": 22.548600000000533
+        },
+        "candidate": {
+          "median": 2933.3157,
+          "min": 2632.3268000000003,
+          "max": 2994.2566,
+          "iqr": 19.656900000000405
+        },
+        "pairedDelta": {
+          "median": -446.15630000000056,
+          "min": -755.7757999999999,
+          "max": -371.97119999999995,
+          "iqr": 28.53809999999976
+        },
+        "pairedRelative": {
+          "median": -13.165704883922128,
+          "min": -22.306756589956862,
+          "max": -11.050089955290606,
+          "iqr": 0.6920641307390341
+        }
+      },
+      "fcp": {
+        "baseline": {
+          "median": 1951.7278,
+          "min": 1802.3654,
+          "max": 1952.1025999999997,
+          "iqr": 0.301600000000235
+        },
+        "candidate": {
+          "median": 1951.7566000000002,
+          "min": 1801.8268,
+          "max": 1952.3157,
+          "iqr": 0.34309999999959473
+        },
+        "pairedDelta": {
+          "median": 0.02880000000027394,
+          "min": -150.27579999999966,
+          "max": 149.9503000000002,
+          "iqr": 0.6446999999998297
+        },
+        "pairedRelative": {
+          "median": 0.0014756156058377578,
+          "min": -7.698150701710027,
+          "max": 8.319639291788459,
+          "iqr": 0.03303531501416492
+        }
+      },
+      "tbt": {
+        "baseline": {
+          "median": 234.5,
+          "min": 98.5,
+          "max": 278,
+          "iqr": 136
+        },
+        "candidate": {
+          "median": 138,
+          "min": 104.5,
+          "max": 170,
+          "iqr": 47.5
+        },
+        "pairedDelta": {
+          "median": -76,
+          "min": -120,
+          "max": 12,
+          "iqr": 91
+        },
+        "pairedRelative": {
+          "median": -30.89430894308943,
+          "min": -43.16546762589928,
+          "max": 12.18274111675127,
+          "iqr": 36.15138592750533
+        }
+      },
+      "cls": {
+        "baseline": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "candidate": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "pairedDelta": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "pairedRelative": null
+      },
+      "bytes": {
+        "baseline": {
+          "median": 768109,
+          "min": 768109,
+          "max": 768109,
+          "iqr": 0
+        },
+        "candidate": {
+          "median": 785422,
+          "min": 785422,
+          "max": 785422,
+          "iqr": 0
+        },
+        "pairedDelta": {
+          "median": 17313,
+          "min": 17313,
+          "max": 17313,
+          "iqr": 0
+        },
+        "pairedRelative": {
+          "median": 2.2539769746220912,
+          "min": 2.2539769746220912,
+          "max": 2.2539769746220912,
+          "iqr": 0
+        }
+      },
+      "ttfb": {
+        "baseline": {
+          "median": 0.7,
+          "min": 0.43899999999999995,
+          "max": 0.778,
+          "iqr": 0.06300000000000017
+        },
+        "candidate": {
+          "median": 0.855,
+          "min": 0.43200000000000005,
+          "max": 1.1680000000000001,
+          "iqr": 0.349
+        },
+        "pairedDelta": {
+          "median": 0.15500000000000003,
+          "min": -0.2539999999999999,
+          "max": 0.7290000000000002,
+          "iqr": 0.3779999999999999
+        },
+        "pairedRelative": {
+          "median": 22.142857142857146,
+          "min": -37.026239067055386,
+          "max": 166.05922551252854,
+          "iqr": 50.54193938104274
+        }
+      },
+      "reflow": {
+        "baseline": {
+          "median": 72.096,
+          "min": 67.664,
+          "max": 79.575,
+          "iqr": 10.403999999999996
+        },
+        "candidate": {
+          "median": 61.226,
+          "min": 51.911,
+          "max": 63.995,
+          "iqr": 5.291000000000004
+        },
+        "pairedDelta": {
+          "median": -15.580000000000005,
+          "min": -16.92,
+          "max": -8.734000000000002,
+          "iqr": 6.2379999999999995
+        },
+        "pairedRelative": {
+          "median": -19.57901350926799,
+          "min": -23.369549171857933,
+          "max": -12.11440301819796,
+          "iqr": 7.474373995387559
+        }
+      },
+      "parse": {
+        "baseline": {
+          "median": 4.711999999999999,
+          "min": 4.332,
+          "max": 5.291999999999998,
+          "iqr": 0.5960000000000019
+        },
+        "candidate": {
+          "median": 4.944,
+          "min": 4.723999999999999,
+          "max": 5.5760000000000005,
+          "iqr": 0.040000000000000924
+        },
+        "pairedDelta": {
+          "median": 0.2320000000000011,
+          "min": -0.35999999999999943,
+          "max": 1.0760000000000023,
+          "iqr": 0.516
+        },
+        "pairedRelative": {
+          "median": 4.923599320882877,
+          "min": -6.802721088435367,
+          "max": 23.911111111111172,
+          "iqr": 11.482219139520284
+        }
+      },
+      "evaluate": {
+        "baseline": {
+          "median": 1822.74799999995,
+          "min": 1244.7520000000038,
+          "max": 1886.1799999999942,
+          "iqr": 300.4079999999874
+        },
+        "candidate": {
+          "median": 1588.8679999999965,
+          "min": 1246.9600000000057,
+          "max": 2468.6519999999505,
+          "iqr": 295.4439999999897
+        },
+        "pairedDelta": {
+          "median": 2.2080000000019027,
+          "min": -524.5039999999492,
+          "max": 600.8879999999617,
+          "iqr": 323.6439999999868
+        },
+        "pairedRelative": {
+          "median": 0.17738473205922914,
+          "min": -28.77545332651379,
+          "max": 32.171516315763945,
+          "iqr": 17.44267930269795
+        }
+      },
+      "interactive": {
+        "baseline": {
+          "median": 4557,
+          "min": 4123,
+          "max": 4614,
+          "iqr": 480
+        },
+        "candidate": {
+          "median": 4500,
+          "min": 4487,
+          "max": 4540,
+          "iqr": 45
+        },
+        "pairedDelta": {
+          "median": -57,
+          "min": -74,
+          "max": 371,
+          "iqr": 428
+        },
+        "pairedRelative": {
+          "median": -1.2508229098090848,
+          "min": -1.6038144776766363,
+          "max": 8.998302207130731,
+          "iqr": 10.204018489234786
+        }
+      }
+    }
+  },
+  "cdp": {
+    "measurements": {
+      "baseline": [
+        {
+          "coldFcp": 1068,
+          "coldLcp": 3144,
+          "warmFcp": 388,
+          "warmLcp": 820,
+          "startupTask": 872,
+          "frameP50": 16.200000000000728,
+          "frameP95": 32.20000000000073,
+          "event": 200,
+          "coldLcpCandidates": [
+            [
+              1068,
+              34224,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              3144,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              820,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1064,
+          "coldLcp": 3084,
+          "warmFcp": 368,
+          "warmLcp": 728,
+          "startupTask": 817,
+          "frameP50": 19.700000000000728,
+          "frameP95": 39.5,
+          "event": 288,
+          "coldLcpCandidates": [
+            [
+              1064,
+              34224,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              3084,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              728,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1064,
+          "coldLcp": 3164,
+          "warmFcp": 404,
+          "warmLcp": 908,
+          "startupTask": 908,
+          "frameP50": 18.600000000000364,
+          "frameP95": 35,
+          "event": 240,
+          "coldLcpCandidates": [
+            [
+              1064,
+              34224,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              3164,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              908,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1068,
+          "coldLcp": 3144,
+          "warmFcp": 408,
+          "warmLcp": 888,
+          "startupTask": 874,
+          "frameP50": 18.80000000000109,
+          "frameP95": 37.900000000000546,
+          "event": 272,
+          "coldLcpCandidates": [
+            [
+              1068,
+              34224,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              3144,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              888,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1088,
+          "coldLcp": 3284,
+          "warmFcp": 416,
+          "warmLcp": 972,
+          "startupTask": 991,
+          "frameP50": 20,
+          "frameP95": 39.79999999999927,
+          "event": 248,
+          "coldLcpCandidates": [
+            [
+              1088,
+              34224,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              3284,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              972,
+              34800,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        }
+      ],
+      "candidate": [
+        {
+          "coldFcp": 1052,
+          "coldLcp": 1052,
+          "warmFcp": 432,
+          "warmLcp": 1088,
+          "startupTask": 480,
+          "frameP50": 15.5,
+          "frameP95": 30.300000000000182,
+          "event": 216,
+          "coldLcpCandidates": [
+            [
+              1052,
+              34224,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              432,
+              34800,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              1088,
+              42108,
+              "IMG",
+              "",
+              "http://127.0.0.1:4423/images/about.webp"
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1056,
+          "coldLcp": 1056,
+          "warmFcp": 392,
+          "warmLcp": 972,
+          "startupTask": 479,
+          "frameP50": 16.399999999999636,
+          "frameP95": 32.099999999999454,
+          "event": 200,
+          "coldLcpCandidates": [
+            [
+              1056,
+              34224,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              392,
+              34800,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              972,
+              42108,
+              "IMG",
+              "",
+              "http://127.0.0.1:4423/images/about.webp"
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1072,
+          "coldLcp": 1072,
+          "warmFcp": 392,
+          "warmLcp": 1028,
+          "startupTask": 499,
+          "frameP50": 21.700000000000728,
+          "frameP95": 43.5,
+          "event": 216,
+          "coldLcpCandidates": [
+            [
+              1072,
+              34224,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              392,
+              34800,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              1028,
+              42108,
+              "IMG",
+              "",
+              "http://127.0.0.1:4423/images/about.webp"
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1092,
+          "coldLcp": 1092,
+          "warmFcp": 412,
+          "warmLcp": 1076,
+          "startupTask": 517,
+          "frameP50": 19.5,
+          "frameP95": 39.100000000000364,
+          "event": 240,
+          "coldLcpCandidates": [
+            [
+              1092,
+              34224,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              412,
+              34800,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              1076,
+              42108,
+              "IMG",
+              "",
+              "http://127.0.0.1:4423/images/about.webp"
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        },
+        {
+          "coldFcp": 1068,
+          "coldLcp": 1068,
+          "warmFcp": 404,
+          "warmLcp": 1028,
+          "startupTask": 528,
+          "frameP50": 19.80000000000109,
+          "frameP95": 37.600000000000364,
+          "event": 256,
+          "coldLcpCandidates": [
+            [
+              1068,
+              34224,
+              "H1",
+              "",
+              ""
+            ]
+          ],
+          "warmLcpCandidates": [
+            [
+              404,
+              34800,
+              "H1",
+              "",
+              ""
+            ],
+            [
+              1028,
+              42108,
+              "IMG",
+              "",
+              "http://127.0.0.1:4423/images/about.webp"
+            ]
+          ],
+          "errors": [],
+          "y": 255
+        }
+      ]
+    },
+    "summary": {
+      "coldFcp": {
+        "baseline": {
+          "median": 1068,
+          "min": 1064,
+          "max": 1088,
+          "iqr": 4
+        },
+        "candidate": {
+          "median": 1068,
+          "min": 1052,
+          "max": 1092,
+          "iqr": 16
+        },
+        "pairedDelta": {
+          "median": -8,
+          "min": -20,
+          "max": 24,
+          "iqr": 24
+        },
+        "pairedRelative": {
+          "median": -0.7518796992481203,
+          "min": -1.8382352941176472,
+          "max": 2.247191011235955,
+          "iqr": 2.2500070400720906
+        }
+      },
+      "coldLcp": {
+        "baseline": {
+          "median": 3144,
+          "min": 3084,
+          "max": 3284,
+          "iqr": 20
+        },
+        "candidate": {
+          "median": 1068,
+          "min": 1052,
+          "max": 1092,
+          "iqr": 16
+        },
+        "pairedDelta": {
+          "median": -2092,
+          "min": -2216,
+          "max": -2028,
+          "iqr": 40
+        },
+        "pairedRelative": {
+          "median": -66.1188369152971,
+          "min": -67.47868453105968,
+          "max": -65.2671755725191,
+          "iqr": 0.7806853397491125
+        }
+      },
+      "warmFcp": {
+        "baseline": {
+          "median": 404,
+          "min": 368,
+          "max": 416,
+          "iqr": 20
+        },
+        "candidate": {
+          "median": 404,
+          "min": 392,
+          "max": 432,
+          "iqr": 20
+        },
+        "pairedDelta": {
+          "median": 4,
+          "min": -12,
+          "max": 44,
+          "iqr": 36
+        },
+        "pairedRelative": {
+          "median": 0.9803921568627451,
+          "min": -2.9702970297029703,
+          "max": 11.34020618556701,
+          "iqr": 9.406354515050166
+        }
+      },
+      "warmLcp": {
+        "baseline": {
+          "median": 888,
+          "min": 728,
+          "max": 972,
+          "iqr": 88
+        },
+        "candidate": {
+          "median": 1028,
+          "min": 972,
+          "max": 1088,
+          "iqr": 48
+        },
+        "pairedDelta": {
+          "median": 188,
+          "min": 56,
+          "max": 268,
+          "iqr": 124
+        },
+        "pairedRelative": {
+          "median": 21.17117117117117,
+          "min": 5.761316872427984,
+          "max": 33.51648351648351,
+          "iqr": 19.467067798431295
+        }
+      },
+      "startupTask": {
+        "baseline": {
+          "median": 874,
+          "min": 817,
+          "max": 991,
+          "iqr": 36
+        },
+        "candidate": {
+          "median": 499,
+          "min": 479,
+          "max": 528,
+          "iqr": 37
+        },
+        "pairedDelta": {
+          "median": -392,
+          "min": -463,
+          "max": -338,
+          "iqr": 52
+        },
+        "pairedRelative": {
+          "median": -44.95412844036697,
+          "min": -46.7204843592331,
+          "max": -40.8466819221968,
+          "iqr": 3.673183830388389
+        }
+      },
+      "frameP50": {
+        "baseline": {
+          "median": 18.80000000000109,
+          "min": 16.200000000000728,
+          "max": 20,
+          "iqr": 1.1000000000003638
+        },
+        "candidate": {
+          "median": 19.5,
+          "min": 15.5,
+          "max": 21.700000000000728,
+          "iqr": 3.400000000001455
+        },
+        "pairedDelta": {
+          "median": -0.1999999999989086,
+          "min": -3.3000000000010914,
+          "max": 3.100000000000364,
+          "iqr": 1.3999999999996362
+        },
+        "pairedRelative": {
+          "median": -0.9999999999945431,
+          "min": -16.751269035537916,
+          "max": 16.6666666666683,
+          "iqr": 8.044391909638412
+        }
+      },
+      "frameP95": {
+        "baseline": {
+          "median": 37.900000000000546,
+          "min": 32.20000000000073,
+          "max": 39.79999999999927,
+          "iqr": 4.5
+        },
+        "candidate": {
+          "median": 37.600000000000364,
+          "min": 30.300000000000182,
+          "max": 43.5,
+          "iqr": 7.0000000000009095
+        },
+        "pairedDelta": {
+          "median": -1.9000000000005457,
+          "min": -7.400000000000546,
+          "max": 8.5,
+          "iqr": 3.3999999999987267
+        },
+        "pairedRelative": {
+          "median": -5.527638190952133,
+          "min": -18.734177215191256,
+          "max": 24.285714285714285,
+          "iqr": 9.066848030942218
+        }
+      },
+      "event": {
+        "baseline": {
+          "median": 248,
+          "min": 200,
+          "max": 288,
+          "iqr": 32
+        },
+        "candidate": {
+          "median": 216,
+          "min": 200,
+          "max": 256,
+          "iqr": 24
+        },
+        "pairedDelta": {
+          "median": -24,
+          "min": -88,
+          "max": 16,
+          "iqr": 40
+        },
+        "pairedRelative": {
+          "median": -10,
+          "min": -30.555555555555557,
+          "max": 8,
+          "iqr": 14.990512333965842
+        }
+      },
+      "y": {
+        "baseline": {
+          "median": 255,
+          "min": 255,
+          "max": 255,
+          "iqr": 0
+        },
+        "candidate": {
+          "median": 255,
+          "min": 255,
+          "max": 255,
+          "iqr": 0
+        },
+        "pairedDelta": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        },
+        "pairedRelative": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "iqr": 0
+        }
+      }
+    }
+  },
+  "trials": {
+    "initial": [
+      {
+        "performance": 86,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3385.8305999999993,
+        "fcp": 1956.8305999999998,
+        "tbt": 221,
+        "cls": 0,
+        "bytes": 768109,
+        "ttfb": 7.03,
+        "reflow": 70.727,
+        "parse": 5.356,
+        "evaluate": 1944.9639999999529,
+        "interactive": 4558
+      },
+      {
+        "performance": 85,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3458.0702,
+        "fcp": 2049.0702,
+        "tbt": 255,
+        "cls": 0,
+        "bytes": 768109,
+        "ttfb": 0.5490000000000002,
+        "reflow": 71.682,
+        "parse": 5.207999999999998,
+        "evaluate": 1525.8879999999922,
+        "interactive": 4612
+      },
+      {
+        "performance": 82,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3421.0383,
+        "fcp": 1952.0382999999997,
+        "tbt": 351.5,
+        "cls": 0,
+        "bytes": 768109,
+        "ttfb": 0.41400000000000015,
+        "reflow": 76.348,
+        "parse": 5.74,
+        "evaluate": 2564.0999999999467,
+        "interactive": 4614
+      }
+    ],
+    "a": [
+      {
+        "performance": 91,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2956.4977,
+        "fcp": 1952.9977,
+        "tbt": 173.5,
+        "cls": 0,
+        "bytes": 785380,
+        "ttfb": 0.4159999999999999,
+        "reflow": 66.927,
+        "parse": 5.167999999999999,
+        "evaluate": 1424.0720000000003,
+        "interactive": 4491
+      },
+      {
+        "performance": 92,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3080.897,
+        "fcp": 1951.397,
+        "tbt": 72.49999999999977,
+        "cls": 0,
+        "bytes": 768604,
+        "ttfb": 0.895,
+        "reflow": 59.283,
+        "parse": 5.536,
+        "evaluate": 1985.351999999948,
+        "interactive": 3906
+      }
+    ],
+    "b": [
+      {
+        "performance": 94,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2923.2238,
+        "fcp": 1952.2238000000002,
+        "tbt": 61,
+        "cls": 0,
+        "bytes": 785347,
+        "ttfb": 0.6000000000000001,
+        "reflow": 57.242,
+        "parse": 5.271999999999999,
+        "evaluate": 1339.4920000000043,
+        "interactive": 3990
+      },
+      {
+        "performance": 90,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3100.2979000000005,
+        "fcp": 1951.7979,
+        "tbt": 180,
+        "cls": 0,
+        "bytes": 785347,
+        "ttfb": 1.024,
+        "reflow": 71.907,
+        "parse": 5.9399999999999995,
+        "evaluate": 1426.999999999998,
+        "interactive": 4536
+      }
+    ],
+    "c": [
+      {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2798.9510999999998,
+        "fcp": 1806.9511,
+        "tbt": 164.5,
+        "cls": 0,
+        "bytes": 785433,
+        "ttfb": 1.57,
+        "reflow": 70.228,
+        "parse": 5.2639999999999985,
+        "evaluate": 1427.3920000000012,
+        "interactive": 4498
+      },
+      {
+        "performance": 91,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 3005.0677,
+        "fcp": 2101.5677,
+        "tbt": 152.5,
+        "cls": 0,
+        "bytes": 785433,
+        "ttfb": 0.7160000000000001,
+        "reflow": 60.828,
+        "parse": 5.059999999999999,
+        "evaluate": 1461.9839999999974,
+        "interactive": 4540
+      }
+    ],
+    "d": [
+      {
+        "performance": 95,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2634.0612,
+        "fcp": 1807.0612,
+        "tbt": 69.5,
+        "cls": 0,
+        "bytes": 783794,
+        "ttfb": 1.086,
+        "reflow": 56.769,
+        "parse": 5.22,
+        "evaluate": 2295.1279999999538,
+        "interactive": 3950
+      },
+      {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2932.4806000000003,
+        "fcp": 1952.9806,
+        "tbt": 70,
+        "cls": 0,
+        "bytes": 783794,
+        "ttfb": 0.7659999999999998,
+        "reflow": 58.291,
+        "parse": 4.927999999999999,
+        "evaluate": 1753.031999999996,
+        "interactive": 4073
+      }
+    ],
+    "e": [
+      {
+        "performance": 92,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2785.3949999999995,
+        "fcp": 1806.895,
+        "tbt": 189,
+        "cls": 0,
+        "bytes": 785445,
+        "ttfb": 0.9390000000000001,
+        "reflow": 58.286,
+        "parse": 6.095999999999999,
+        "evaluate": 1508.7919999999922,
+        "interactive": 4578
+      },
+      {
+        "performance": 93,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2930.2776,
+        "fcp": 1952.2776,
+        "tbt": 124,
+        "cls": 0,
+        "bytes": 785445,
+        "ttfb": 0.385,
+        "reflow": 56.973,
+        "parse": 4.859999999999999,
+        "evaluate": 1997.471999999947,
+        "interactive": 4493
+      }
+    ],
+    "font": [
+      {
+        "performance": 89,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2954.4046,
+        "fcp": 2256.4046,
+        "tbt": 196,
+        "cls": 0,
+        "bytes": 785388,
+        "ttfb": 1.069,
+        "reflow": 59.734,
+        "parse": 5.068,
+        "evaluate": 2369.727999999952,
+        "interactive": 4636
+      },
+      {
+        "performance": 92,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2659.1781,
+        "fcp": 2101.1781,
+        "tbt": 195.5,
+        "cls": 0,
+        "bytes": 785388,
+        "ttfb": 0.3540000000000001,
+        "reflow": 63.422,
+        "parse": 5.651999999999999,
+        "evaluate": 2405.8639999999555,
+        "interactive": 4540
+      }
+    ]
+  }
+}

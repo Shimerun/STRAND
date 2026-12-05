@@ -1,0 +1,1212 @@
+{
+  "baseline": {
+    "attributions": [
+      {
+        "sample": 5,
+        "ms": 69.959,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          304997
+        ],
+        "position": {
+          "source": "../../src/components/hero/useHeroMeasure.js",
+          "line": 26,
+          "column": 36,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 69.107,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          304997
+        ],
+        "position": {
+          "source": "../../src/components/hero/useHeroMeasure.js",
+          "line": 26,
+          "column": 36,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 62.398,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          304997
+        ],
+        "position": {
+          "source": "../../src/components/hero/useHeroMeasure.js",
+          "line": 26,
+          "column": 36,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 60.087,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          304997
+        ],
+        "position": {
+          "source": "../../src/components/hero/useHeroMeasure.js",
+          "line": 26,
+          "column": 36,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 58.618,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          304997
+        ],
+        "position": {
+          "source": "../../src/components/hero/useHeroMeasure.js",
+          "line": 26,
+          "column": 36,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 8.529,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          74999
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 8.456,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          255460
+        ],
+        "position": {
+          "source": "../../src/lib/scrollWeight.js",
+          "line": 63,
+          "column": 15,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 8.33,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          74999
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 8.118,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          74999
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 8.001,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          74999
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 6.891,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          74999
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.87,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          322547
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.853,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          322547
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.755,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          229301
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.72,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          229301
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.698,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          322547
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.555,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          322547
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.554,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          155118
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/motion-dom/dist/es/projection/node/create-projection-node.mjs",
+          "line": 332,
+          "column": 40,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.545,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          322547
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.48,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          155118
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/motion-dom/dist/es/projection/node/create-projection-node.mjs",
+          "line": 332,
+          "column": 40,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.46,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          155118
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/motion-dom/dist/es/projection/node/create-projection-node.mjs",
+          "line": 332,
+          "column": 40,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.381,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          229301
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.379,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          229301
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.344,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          229301
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.34,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          353843
+        ],
+        "position": {
+          "source": "../../src/components/works/Corridor.jsx",
+          "line": 74,
+          "column": 21,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.306,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          155118
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/motion-dom/dist/es/projection/node/create-projection-node.mjs",
+          "line": 332,
+          "column": 40,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.304,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          353843
+        ],
+        "position": {
+          "source": "../../src/components/works/Corridor.jsx",
+          "line": 74,
+          "column": 21,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.299,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          353843
+        ],
+        "position": {
+          "source": "../../src/components/works/Corridor.jsx",
+          "line": 74,
+          "column": 21,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.27,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          353843
+        ],
+        "position": {
+          "source": "../../src/components/works/Corridor.jsx",
+          "line": 74,
+          "column": 21,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.263,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          155118
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/motion-dom/dist/es/projection/node/create-projection-node.mjs",
+          "line": 332,
+          "column": 40,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.219,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          353843
+        ],
+        "position": {
+          "source": "../../src/components/works/Corridor.jsx",
+          "line": 74,
+          "column": 21,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.132,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          232821
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.129,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          320428
+        ],
+        "position": {
+          "source": "../../src/components/scissors/useScissorsSignals.js",
+          "line": 46,
+          "column": 22,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.125,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          232821
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.109,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          232821
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.103,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          320428
+        ],
+        "position": {
+          "source": "../../src/components/scissors/useScissorsSignals.js",
+          "line": 46,
+          "column": 22,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.103,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          232821
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.098,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          232821
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.044,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          233873
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.032,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          233873
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.031,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          233873
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.03,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          233873
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.028,
+        "file": "index-3ehYYQQ6.js",
+        "location": [
+          8,
+          233873
+        ],
+        "position": {
+          "source": "D:/Projects/STRAND/node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      }
+    ],
+    "missing": []
+  },
+  "candidate": {
+    "attributions": [
+      {
+        "sample": 5,
+        "ms": 62.676,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          332631
+        ],
+        "position": {
+          "source": "../../src/components/reviews/Reviews.jsx",
+          "line": 26,
+          "column": 32,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 61.698,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          332631
+        ],
+        "position": {
+          "source": "../../src/components/reviews/Reviews.jsx",
+          "line": 26,
+          "column": 32,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 59.628,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          332631
+        ],
+        "position": {
+          "source": "../../src/components/reviews/Reviews.jsx",
+          "line": 26,
+          "column": 32,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 57.174,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          332631
+        ],
+        "position": {
+          "source": "../../src/components/reviews/Reviews.jsx",
+          "line": 26,
+          "column": 32,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 50.854,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          332631
+        ],
+        "position": {
+          "source": "../../src/components/reviews/Reviews.jsx",
+          "line": 26,
+          "column": 32,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 13.309,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          255742
+        ],
+        "position": {
+          "source": "../../src/lib/scrollWeight.js",
+          "line": 63,
+          "column": 15,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 10.321,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          255742
+        ],
+        "position": {
+          "source": "../../src/lib/scrollWeight.js",
+          "line": 63,
+          "column": 15,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 3.167,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          255742
+        ],
+        "position": {
+          "source": "../../src/lib/scrollWeight.js",
+          "line": 63,
+          "column": 15,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 2.621,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          255742
+        ],
+        "position": {
+          "source": "../../src/lib/scrollWeight.js",
+          "line": 63,
+          "column": 15,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 2.252,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          229502
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 2.246,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          255742
+        ],
+        "position": {
+          "source": "../../src/lib/scrollWeight.js",
+          "line": 63,
+          "column": 15,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 2.08,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          229502
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 2.044,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          229502
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 1.511,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          229502
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.889,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          75175
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.833,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          323782
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.774,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          323782
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.63,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          75175
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.579,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          323782
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.554,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          323782
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.511,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          229502
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/info.mjs",
+          "line": 73,
+          "column": 27,
+          "name": "element"
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.505,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          323782
+        ],
+        "position": {
+          "source": "../../src/components/scissors/ScissorsFallback.jsx",
+          "line": 7,
+          "column": 44,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.503,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          75175
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.486,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          75175
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.392,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          75175
+        ],
+        "position": {
+          "source": "../../src/lib/scroll.js",
+          "line": 3,
+          "column": 66,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.196,
+        "file": "react-three-fiber.esm-B5xygFD1.js",
+        "location": [
+          10,
+          36260
+        ],
+        "position": {
+          "source": null,
+          "line": null,
+          "column": null,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.194,
+        "file": "react-three-fiber.esm-B5xygFD1.js",
+        "location": [
+          10,
+          36260
+        ],
+        "position": {
+          "source": null,
+          "line": null,
+          "column": null,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.178,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          233022
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.146,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          233022
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.134,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          233022
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.116,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          233022
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.104,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          233022
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/utils/get-timeline.mjs",
+          "line": 20,
+          "column": 10,
+          "name": null
+        }
+      },
+      {
+        "sample": 3,
+        "ms": 0.048,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          234074
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 5,
+        "ms": 0.036,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          234074
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 4,
+        "ms": 0.035,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          234074
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 1,
+        "ms": 0.032,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          234074
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      },
+      {
+        "sample": 2,
+        "ms": 0.031,
+        "file": "index-CmYN1pU2.js",
+        "location": [
+          8,
+          234074
+        ],
+        "position": {
+          "source": "../../node_modules/framer-motion/dist/es/render/dom/scroll/attach-animation.mjs",
+          "line": 86,
+          "column": 31,
+          "name": "target"
+        }
+      }
+    ],
+    "missing": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "label": "final",
+  "engine": "firefox",
+  "before": {
+    "heading": [
+      20,
+      162,
+      330,
+      113.39999389648438
+    ],
+    "href": "#booking",
+    "focus": true
+  },
+  "after": {
+    "heading": [
+      -530.8333129882812,
+      -8282.3330078125,
+      1430.3333740234375,
+      508.98333740234375
+    ],
+    "sameHeading": true,
+    "sameAction": true,
+    "focus": false,
+    "activeId": "booking",
+    "count": 1,
+    "hash": "#booking"
+  },
+  "errors": [],
+  "consoleErrors": []
+}

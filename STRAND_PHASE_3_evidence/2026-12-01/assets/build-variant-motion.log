@@ -1,0 +1,23 @@
+
+> strand-barbershop@0.0.0 build
+> vite build --outDir C:\Users\illya\AppData\Local\Temp\strand-phase3-2026-12-01\variant-motion --emptyOutDir
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 1147 modules transformed.
+rendering chunks...
+computing gzip size...
+../variant-motion/robots.txt                                  0.06 kB │ gzip:   0.08 kB
+../variant-motion/sitemap.xml                                 0.15 kB │ gzip:   0.14 kB
+../variant-motion/index.html                                  6.93 kB │ gzip:   2.70 kB
+../variant-motion/assets/Cursor-7QUd4R-o.css                  1.58 kB │ gzip:   0.61 kB
+../variant-motion/assets/index-YHoia68m.css                  45.63 kB │ gzip:  10.37 kB
+../variant-motion/assets/rolldown-runtime-XKyaHtl9.js         0.72 kB │ gzip:   0.42 kB
+../variant-motion/assets/Cursor-_T8euyx7.js                   6.37 kB │ gzip:   2.95 kB
+../variant-motion/assets/lenis-D8KRuS-9.js                   18.64 kB │ gzip:   5.38 kB
+../variant-motion/assets/Scissors3D-DoDyMYoI.js              83.40 kB │ gzip:  25.60 kB
+../variant-motion/assets/react-three-fiber.esm-psg9fjtd.js  135.15 kB │ gzip:  44.02 kB
+../variant-motion/assets/index-B3te_mke.js                  453.19 kB │ gzip: 150.24 kB
+../variant-motion/assets/three.module-BVO8XblM.js           753.02 kB │ gzip: 191.05 kB
+
+✓ built in 1.49s

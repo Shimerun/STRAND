@@ -1,0 +1,62 @@
+{
+  "engine": "27.2",
+  "automated": true,
+  "frames": 1673,
+  "events": [
+    [
+      98,
+      "viewport",
+      393,
+      852,
+      852,
+      1
+    ],
+    [
+      98,
+      "renderer",
+      "pending"
+    ],
+    [
+      573,
+      "pin",
+      980
+    ],
+    [
+      638,
+      "touchstart",
+      0
+    ],
+    [
+      639,
+      "touchend",
+      441
+    ],
+    [
+      796,
+      "renderer",
+      "svg"
+    ],
+    [
+      1338,
+      "renderer",
+      "preparing/300/150"
+    ],
+    [
+      1540,
+      "renderer",
+      "preparing/393/852"
+    ],
+    [
+      2175,
+      "renderer",
+      "3d/393/852"
+    ]
+  ],
+  "build": [
+    "/STRAND/assets/index-DqMr1rGM.js",
+    "/STRAND/assets/index-Bh0DooCQ.css"
+  ],
+  "filename": "strand-hero-cut.json",
+  "posts": [],
+  "errors": []
+}

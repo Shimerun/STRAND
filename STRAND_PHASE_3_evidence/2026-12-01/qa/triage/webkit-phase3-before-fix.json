@@ -1,0 +1,2630 @@
+[
+  {
+    "browser": "27.2",
+    "port": "4423",
+    "run": 1,
+    "shots": [
+      {
+        "now": 843,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            116,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            117,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            781,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            782,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            832,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 908,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            116,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            117,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            781,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            782,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            832,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 1210,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            116,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            117,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            781,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            782,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            832,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 2043,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            116,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            117,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            781,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            782,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            832,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1219,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 2308,
+        "y": 973,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -2.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -2.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          176.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          522.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            116,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            117,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            781,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            782,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            832,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1219,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ],
+          [
+            2046,
+            "scrollTo",
+            971,
+            [
+              {
+                "top": 973,
+                "behavior": "instant"
+              }
+            ]
+          ],
+          [
+            2072,
+            "scroll",
+            973,
+            null
+          ],
+          [
+            2306,
+            "save",
+            973,
+            {
+              "id": "about",
+              "offset": 2,
+              "share": 0.0018181818181818182,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      }
+    ],
+    "pre": {
+      "now": 2824,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "about",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          116,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          117,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          781,
+          "focus",
+          0,
+          "about"
+        ],
+        [
+          782,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 971,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          832,
+          "scroll",
+          971,
+          null
+        ],
+        [
+          1219,
+          "save",
+          971,
+          {
+            "id": "about",
+            "offset": 0,
+            "share": 0,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          2046,
+          "scrollTo",
+          971,
+          [
+            {
+              "top": 973,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          2072,
+          "scroll",
+          973,
+          null
+        ],
+        [
+          2306,
+          "save",
+          973,
+          {
+            "id": "about",
+            "offset": 2,
+            "share": 0.0018181818181818182,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          2312,
+          "scrollTo",
+          973,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          2322,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          2559,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "post": {
+      "now": 1698,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          64,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          65,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          568,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          615,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          820,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "errors": []
+  },
+  {
+    "browser": "27.2",
+    "port": "4423",
+    "run": 2,
+    "shots": [
+      {
+        "now": 886,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            120,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            121,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            823,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            824,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            875,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 946,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            120,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            121,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            823,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            824,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            875,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 1170,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            120,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            121,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            823,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            824,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            875,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1086,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 2003,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            120,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            121,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            823,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            824,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            875,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1086,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 2280,
+        "y": 973,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -2.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -2.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          176.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          522.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            120,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            121,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            823,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            824,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            875,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1086,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ],
+          [
+            2006,
+            "scrollTo",
+            971,
+            [
+              {
+                "top": 973,
+                "behavior": "instant"
+              }
+            ]
+          ],
+          [
+            2017,
+            "scroll",
+            973,
+            null
+          ],
+          [
+            2249,
+            "save",
+            973,
+            {
+              "id": "about",
+              "offset": 2,
+              "share": 0.0018181818181818182,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      }
+    ],
+    "pre": {
+      "now": 2799,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "about",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          120,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          121,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          823,
+          "focus",
+          0,
+          "about"
+        ],
+        [
+          824,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 971,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          875,
+          "scroll",
+          971,
+          null
+        ],
+        [
+          1086,
+          "save",
+          971,
+          {
+            "id": "about",
+            "offset": 0,
+            "share": 0,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          2006,
+          "scrollTo",
+          971,
+          [
+            {
+              "top": 973,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          2017,
+          "scroll",
+          973,
+          null
+        ],
+        [
+          2249,
+          "save",
+          973,
+          {
+            "id": "about",
+            "offset": 2,
+            "share": 0.0018181818181818182,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          2283,
+          "scrollTo",
+          973,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          2310,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          2543,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "post": {
+      "now": 1694,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          73,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          74,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          541,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          580,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          796,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "errors": []
+  },
+  {
+    "browser": "27.2",
+    "port": "4423",
+    "run": 3,
+    "shots": [
+      {
+        "now": 800,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            738,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            739,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            790,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 854,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            738,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            739,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            790,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 1087,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            738,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            739,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            790,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            996,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 1945,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            738,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            739,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            790,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            996,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 2205,
+        "y": 973,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -2.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -2.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          176.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          522.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            738,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            739,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            790,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            996,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ],
+          [
+            1948,
+            "scrollTo",
+            971,
+            [
+              {
+                "top": 973,
+                "behavior": "instant"
+              }
+            ]
+          ],
+          [
+            1970,
+            "scroll",
+            973,
+            null
+          ],
+          [
+            2204,
+            "save",
+            973,
+            {
+              "id": "about",
+              "offset": 2,
+              "share": 0.0018181818181818182,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      }
+    ],
+    "pre": {
+      "now": 2761,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "about",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          110,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          111,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          738,
+          "focus",
+          0,
+          "about"
+        ],
+        [
+          739,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 971,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          790,
+          "scroll",
+          971,
+          null
+        ],
+        [
+          996,
+          "save",
+          971,
+          {
+            "id": "about",
+            "offset": 0,
+            "share": 0,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          1948,
+          "scrollTo",
+          971,
+          [
+            {
+              "top": 973,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          1970,
+          "scroll",
+          973,
+          null
+        ],
+        [
+          2204,
+          "save",
+          973,
+          {
+            "id": "about",
+            "offset": 2,
+            "share": 0.0018181818181818182,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          2215,
+          "scrollTo",
+          973,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          2216,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          2452,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "post": {
+      "now": 1698,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          66,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          67,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          568,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          617,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          825,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "errors": []
+  },
+  {
+    "browser": "27.2",
+    "port": "4423",
+    "run": 4,
+    "shots": [
+      {
+        "now": 814,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            751,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            753,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            803,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 864,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "matrix(1, 0, 0, 1, 0, 38.5)",
+          "matrix(1, 0, 0, 1, 0, 38.5)"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            751,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            753,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            803,
+            "scroll",
+            971,
+            null
+          ]
+        ]
+      },
+      {
+        "now": 1095,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            751,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            753,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            803,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1020,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 1921,
+        "y": 971,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -0.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -0.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          178.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          524.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            751,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            753,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            803,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1020,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      },
+      {
+        "now": 2214,
+        "y": 973,
+        "ready": "loaded",
+        "active": "about",
+        "rest": "971",
+        "hero": [
+          "1",
+          "hidden",
+          "none",
+          -2.40625
+        ],
+        "about": [
+          "1",
+          "visible",
+          "none",
+          -2.40625
+        ],
+        "words": [
+          "none",
+          "none"
+        ],
+        "text": [
+          "1",
+          "visible",
+          "none",
+          176.59375
+        ],
+        "photo": [
+          "1",
+          "visible",
+          "none",
+          522.59375
+        ],
+        "cssPin": 971,
+        "history": [
+          [
+            110,
+            "pageshow",
+            0,
+            false
+          ],
+          [
+            111,
+            "first fonts ready",
+            0,
+            null
+          ],
+          [
+            751,
+            "focus",
+            0,
+            "about"
+          ],
+          [
+            753,
+            "scrollTo",
+            0,
+            [
+              {
+                "top": 971,
+                "behavior": "auto"
+              }
+            ]
+          ],
+          [
+            803,
+            "scroll",
+            971,
+            null
+          ],
+          [
+            1020,
+            "save",
+            971,
+            {
+              "id": "about",
+              "offset": 0,
+              "share": 0,
+              "width": 390,
+              "path": "/"
+            }
+          ],
+          [
+            1923,
+            "scrollTo",
+            971,
+            [
+              {
+                "top": 973,
+                "behavior": "instant"
+              }
+            ]
+          ],
+          [
+            1950,
+            "scroll",
+            973,
+            null
+          ],
+          [
+            2168,
+            "save",
+            973,
+            {
+              "id": "about",
+              "offset": 2,
+              "share": 0.0018181818181818182,
+              "width": 390,
+              "path": "/"
+            }
+          ]
+        ]
+      }
+    ],
+    "pre": {
+      "now": 2767,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "about",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          110,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          111,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          751,
+          "focus",
+          0,
+          "about"
+        ],
+        [
+          753,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 971,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          803,
+          "scroll",
+          971,
+          null
+        ],
+        [
+          1020,
+          "save",
+          971,
+          {
+            "id": "about",
+            "offset": 0,
+            "share": 0,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          1923,
+          "scrollTo",
+          971,
+          [
+            {
+              "top": 973,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          1950,
+          "scroll",
+          973,
+          null
+        ],
+        [
+          2168,
+          "save",
+          973,
+          {
+            "id": "about",
+            "offset": 2,
+            "share": 0.0018181818181818182,
+            "width": 390,
+            "path": "/"
+          }
+        ],
+        [
+          2223,
+          "scrollTo",
+          973,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "instant"
+            }
+          ]
+        ],
+        [
+          2229,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          2449,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "post": {
+      "now": 1700,
+      "y": 6771,
+      "ready": "loaded",
+      "active": "",
+      "rest": "971",
+      "hero": [
+        "1",
+        "hidden",
+        "none",
+        -5800.40625
+      ],
+      "about": [
+        "1",
+        "visible",
+        "none",
+        -5800.40625
+      ],
+      "words": [
+        "none",
+        "none"
+      ],
+      "text": [
+        "1",
+        "visible",
+        "none",
+        -5621.40625
+      ],
+      "photo": [
+        "1",
+        "visible",
+        "none",
+        -5275.40625
+      ],
+      "cssPin": 971,
+      "history": [
+        [
+          59,
+          "pageshow",
+          0,
+          false
+        ],
+        [
+          60,
+          "first fonts ready",
+          0,
+          null
+        ],
+        [
+          527,
+          "scrollTo",
+          0,
+          [
+            {
+              "top": 6771.265625,
+              "behavior": "auto"
+            }
+          ]
+        ],
+        [
+          566,
+          "scroll",
+          6771,
+          null
+        ],
+        [
+          773,
+          "save",
+          6771,
+          {
+            "id": "reviews",
+            "offset": 48,
+            "share": 0.0773652755267423,
+            "width": 390,
+            "path": "/"
+          }
+        ]
+      ]
+    },
+    "errors": []
+  }
+]

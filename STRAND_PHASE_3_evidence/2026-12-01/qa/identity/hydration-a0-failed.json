@@ -1,0 +1,33 @@
+{
+  "label": "hydration",
+  "engine": "chrome",
+  "before": {
+    "heading": [
+      20,
+      162,
+      330,
+      113.390625
+    ],
+    "href": "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+    "focus": true
+  },
+  "after": {
+    "heading": [
+      20,
+      162,
+      330,
+      113.390625
+    ],
+    "sameHeading": false,
+    "sameAction": false,
+    "focus": false,
+    "activeId": "",
+    "count": 1,
+    "hash": ""
+  },
+  "errors": [
+    "Minified React error #407; visit https://reactjs.org/docs/error-decoder.html?invariant=407 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+  ],
+  "consoleErrors": []
+}

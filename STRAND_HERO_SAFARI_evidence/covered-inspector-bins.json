@@ -1,0 +1,702 @@
+[
+  {
+    "pass": 1,
+    "bin": 0,
+    "durationMs": 603,
+    "Composite": {
+      "count": 6,
+      "ms": 546.6,
+      "maxMs": 120.2
+    },
+    "Paint": {
+      "count": 5,
+      "ms": 3.8,
+      "maxMs": 1
+    },
+    "RecalculateStyles": {
+      "count": 31,
+      "ms": 11.7,
+      "maxMs": 1.7
+    },
+    "Layout": {
+      "count": 26,
+      "ms": 23.2,
+      "maxMs": 2.4
+    },
+    "FunctionCall": {
+      "count": 67,
+      "ms": 80.9,
+      "maxMs": 11.4
+    },
+    "FireAnimationFrame": {
+      "count": 18,
+      "ms": 15.1,
+      "maxMs": 2.6
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 1,
+    "durationMs": 702,
+    "Composite": {
+      "count": 5,
+      "ms": 623.7,
+      "maxMs": 156.9
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 3.7,
+      "maxMs": 1.4
+    },
+    "RecalculateStyles": {
+      "count": 11,
+      "ms": 9.4,
+      "maxMs": 2.6
+    },
+    "Layout": {
+      "count": 14,
+      "ms": 10.8,
+      "maxMs": 2
+    },
+    "FunctionCall": {
+      "count": 100,
+      "ms": 105.3,
+      "maxMs": 18.6
+    },
+    "FireAnimationFrame": {
+      "count": 22,
+      "ms": 43.7,
+      "maxMs": 18.6
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 2,
+    "durationMs": 785,
+    "Composite": {
+      "count": 5,
+      "ms": 729.8,
+      "maxMs": 148.3
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 447.8,
+      "maxMs": 113.5
+    },
+    "RecalculateStyles": {
+      "count": 10,
+      "ms": 4.3,
+      "maxMs": 0.7
+    },
+    "Layout": {
+      "count": 14,
+      "ms": 5.1,
+      "maxMs": 0.9
+    },
+    "FunctionCall": {
+      "count": 42,
+      "ms": 25.5,
+      "maxMs": 2.5
+    },
+    "FireAnimationFrame": {
+      "count": 20,
+      "ms": 20.3,
+      "maxMs": 2.6
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 3,
+    "durationMs": 677,
+    "Composite": {
+      "count": 5,
+      "ms": 643.5,
+      "maxMs": 162.5
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 466.7,
+      "maxMs": 124.3
+    },
+    "RecalculateStyles": {
+      "count": 10,
+      "ms": 4.4,
+      "maxMs": 0.8
+    },
+    "Layout": {
+      "count": 13,
+      "ms": 5.1,
+      "maxMs": 1.1
+    },
+    "FunctionCall": {
+      "count": 38,
+      "ms": 22.3,
+      "maxMs": 2.6
+    },
+    "FireAnimationFrame": {
+      "count": 20,
+      "ms": 19.8,
+      "maxMs": 2.3
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 4,
+    "durationMs": 688,
+    "Composite": {
+      "count": 5,
+      "ms": 651.4,
+      "maxMs": 157.6
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 473.1,
+      "maxMs": 119.9
+    },
+    "RecalculateStyles": {
+      "count": 8,
+      "ms": 3.8,
+      "maxMs": 0.8
+    },
+    "Layout": {
+      "count": 12,
+      "ms": 5,
+      "maxMs": 0.6
+    },
+    "FunctionCall": {
+      "count": 39,
+      "ms": 18.7,
+      "maxMs": 1.8
+    },
+    "FireAnimationFrame": {
+      "count": 19,
+      "ms": 17.5,
+      "maxMs": 1.8
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 5,
+    "durationMs": 679,
+    "Composite": {
+      "count": 5,
+      "ms": 643.8,
+      "maxMs": 159.9
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 468.6,
+      "maxMs": 124.2
+    },
+    "RecalculateStyles": {
+      "count": 9,
+      "ms": 3.8,
+      "maxMs": 0.6
+    },
+    "Layout": {
+      "count": 11,
+      "ms": 3.8,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 37,
+      "ms": 16,
+      "maxMs": 1.8
+    },
+    "FireAnimationFrame": {
+      "count": 19,
+      "ms": 14.8,
+      "maxMs": 1.8
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 6,
+    "durationMs": 682,
+    "Composite": {
+      "count": 5,
+      "ms": 645.4,
+      "maxMs": 162.1
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 456.1,
+      "maxMs": 121.7
+    },
+    "RecalculateStyles": {
+      "count": 8,
+      "ms": 4.5,
+      "maxMs": 0.9
+    },
+    "Layout": {
+      "count": 12,
+      "ms": 4.3,
+      "maxMs": 0.6
+    },
+    "FunctionCall": {
+      "count": 35,
+      "ms": 16.9,
+      "maxMs": 1.8
+    },
+    "FireAnimationFrame": {
+      "count": 19,
+      "ms": 15.9,
+      "maxMs": 1.8
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 7,
+    "durationMs": 574,
+    "Composite": {
+      "count": 5,
+      "ms": 548.5,
+      "maxMs": 140.5
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 375.8,
+      "maxMs": 104.7
+    },
+    "RecalculateStyles": {
+      "count": 8,
+      "ms": 4.1,
+      "maxMs": 0.8
+    },
+    "Layout": {
+      "count": 10,
+      "ms": 4.1,
+      "maxMs": 0.6
+    },
+    "FunctionCall": {
+      "count": 36,
+      "ms": 16.6,
+      "maxMs": 2.3
+    },
+    "FireAnimationFrame": {
+      "count": 19,
+      "ms": 16.7,
+      "maxMs": 2.4
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 8,
+    "durationMs": 543,
+    "Composite": {
+      "count": 7,
+      "ms": 508.2,
+      "maxMs": 82.2
+    },
+    "Paint": {
+      "count": 6,
+      "ms": 4.9,
+      "maxMs": 1.3
+    },
+    "RecalculateStyles": {
+      "count": 13,
+      "ms": 5.8,
+      "maxMs": 1.1
+    },
+    "Layout": {
+      "count": 17,
+      "ms": 5.5,
+      "maxMs": 0.6
+    },
+    "FunctionCall": {
+      "count": 44,
+      "ms": 25,
+      "maxMs": 2.6
+    },
+    "FireAnimationFrame": {
+      "count": 28,
+      "ms": 25.7,
+      "maxMs": 2.6
+    }
+  },
+  {
+    "pass": 1,
+    "bin": 9,
+    "durationMs": 577,
+    "Composite": {
+      "count": 7,
+      "ms": 545.2,
+      "maxMs": 85.3
+    },
+    "Paint": {
+      "count": 6,
+      "ms": 4.9,
+      "maxMs": 1
+    },
+    "RecalculateStyles": {
+      "count": 14,
+      "ms": 5.4,
+      "maxMs": 0.6
+    },
+    "Layout": {
+      "count": 18,
+      "ms": 5.4,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 45,
+      "ms": 22.4,
+      "maxMs": 1.8
+    },
+    "FireAnimationFrame": {
+      "count": 28,
+      "ms": 22.6,
+      "maxMs": 1.8
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 0,
+    "durationMs": 605,
+    "Composite": {
+      "count": 7,
+      "ms": 574.7,
+      "maxMs": 110
+    },
+    "Paint": {
+      "count": 6,
+      "ms": 204.3,
+      "maxMs": 67.9
+    },
+    "RecalculateStyles": {
+      "count": 12,
+      "ms": 5.1,
+      "maxMs": 0.8
+    },
+    "Layout": {
+      "count": 17,
+      "ms": 5.4,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 71,
+      "ms": 19.2,
+      "maxMs": 1.9
+    },
+    "FireAnimationFrame": {
+      "count": 28,
+      "ms": 19.4,
+      "maxMs": 1.9
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 1,
+    "durationMs": 637,
+    "Composite": {
+      "count": 6,
+      "ms": 593.6,
+      "maxMs": 139.8
+    },
+    "Paint": {
+      "count": 5,
+      "ms": 374.9,
+      "maxMs": 104.6
+    },
+    "RecalculateStyles": {
+      "count": 13,
+      "ms": 7.1,
+      "maxMs": 1.4
+    },
+    "Layout": {
+      "count": 15,
+      "ms": 4.4,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 69,
+      "ms": 21,
+      "maxMs": 2.2
+    },
+    "FireAnimationFrame": {
+      "count": 24,
+      "ms": 19.4,
+      "maxMs": 2.2
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 2,
+    "durationMs": 665,
+    "Composite": {
+      "count": 5,
+      "ms": 626,
+      "maxMs": 149.2
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 450.9,
+      "maxMs": 114.5
+    },
+    "RecalculateStyles": {
+      "count": 12,
+      "ms": 4.5,
+      "maxMs": 0.7
+    },
+    "Layout": {
+      "count": 15,
+      "ms": 4.7,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 45,
+      "ms": 21.3,
+      "maxMs": 4.8
+    },
+    "FireAnimationFrame": {
+      "count": 20,
+      "ms": 14.9,
+      "maxMs": 1.7
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 3,
+    "durationMs": 668,
+    "Composite": {
+      "count": 5,
+      "ms": 637.3,
+      "maxMs": 155.4
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 459.8,
+      "maxMs": 119
+    },
+    "RecalculateStyles": {
+      "count": 10,
+      "ms": 3.8,
+      "maxMs": 0.7
+    },
+    "Layout": {
+      "count": 13,
+      "ms": 3.8,
+      "maxMs": 0.4
+    },
+    "FunctionCall": {
+      "count": 38,
+      "ms": 15.1,
+      "maxMs": 1.3
+    },
+    "FireAnimationFrame": {
+      "count": 19,
+      "ms": 13.4,
+      "maxMs": 1.4
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 4,
+    "durationMs": 686,
+    "Composite": {
+      "count": 5,
+      "ms": 648.1,
+      "maxMs": 156.7
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 469.9,
+      "maxMs": 117.7
+    },
+    "RecalculateStyles": {
+      "count": 8,
+      "ms": 3.6,
+      "maxMs": 0.7
+    },
+    "Layout": {
+      "count": 13,
+      "ms": 4.6,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 36,
+      "ms": 16,
+      "maxMs": 1.7
+    },
+    "FireAnimationFrame": {
+      "count": 20,
+      "ms": 15.3,
+      "maxMs": 1.7
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 5,
+    "durationMs": 669,
+    "Composite": {
+      "count": 5,
+      "ms": 633.8,
+      "maxMs": 154.4
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 459.1,
+      "maxMs": 119.7
+    },
+    "RecalculateStyles": {
+      "count": 9,
+      "ms": 3.2,
+      "maxMs": 0.5
+    },
+    "Layout": {
+      "count": 12,
+      "ms": 4.1,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 38,
+      "ms": 18.9,
+      "maxMs": 4.1
+    },
+    "FireAnimationFrame": {
+      "count": 20,
+      "ms": 17.4,
+      "maxMs": 4.1
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 6,
+    "durationMs": 693,
+    "Composite": {
+      "count": 5,
+      "ms": 661.4,
+      "maxMs": 165.8
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 473.8,
+      "maxMs": 125.2
+    },
+    "RecalculateStyles": {
+      "count": 8,
+      "ms": 3.9,
+      "maxMs": 0.7
+    },
+    "Layout": {
+      "count": 13,
+      "ms": 4.5,
+      "maxMs": 0.6
+    },
+    "FunctionCall": {
+      "count": 40,
+      "ms": 15.6,
+      "maxMs": 1.9
+    },
+    "FireAnimationFrame": {
+      "count": 20,
+      "ms": 14.7,
+      "maxMs": 2
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 7,
+    "durationMs": 567,
+    "Composite": {
+      "count": 5,
+      "ms": 547.1,
+      "maxMs": 137.7
+    },
+    "Paint": {
+      "count": 4,
+      "ms": 373.9,
+      "maxMs": 101.8
+    },
+    "RecalculateStyles": {
+      "count": 7,
+      "ms": 3.3,
+      "maxMs": 0.6
+    },
+    "Layout": {
+      "count": 10,
+      "ms": 3.7,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 32,
+      "ms": 12.9,
+      "maxMs": 1.5
+    },
+    "FireAnimationFrame": {
+      "count": 19,
+      "ms": 13,
+      "maxMs": 1.5
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 8,
+    "durationMs": 541,
+    "Composite": {
+      "count": 7,
+      "ms": 499.7,
+      "maxMs": 81.5
+    },
+    "Paint": {
+      "count": 6,
+      "ms": 4.5,
+      "maxMs": 1
+    },
+    "RecalculateStyles": {
+      "count": 13,
+      "ms": 5.9,
+      "maxMs": 1
+    },
+    "Layout": {
+      "count": 16,
+      "ms": 5,
+      "maxMs": 0.5
+    },
+    "FunctionCall": {
+      "count": 44,
+      "ms": 22.9,
+      "maxMs": 2.1
+    },
+    "FireAnimationFrame": {
+      "count": 28,
+      "ms": 23.6,
+      "maxMs": 2.2
+    }
+  },
+  {
+    "pass": 2,
+    "bin": 9,
+    "durationMs": 661,
+    "Composite": {
+      "count": 8,
+      "ms": 624.8,
+      "maxMs": 84.7
+    },
+    "Paint": {
+      "count": 7,
+      "ms": 5.6,
+      "maxMs": 1.1
+    },
+    "RecalculateStyles": {
+      "count": 16,
+      "ms": 5.9,
+      "maxMs": 0.6
+    },
+    "Layout": {
+      "count": 21,
+      "ms": 5.7,
+      "maxMs": 0.7
+    },
+    "FunctionCall": {
+      "count": 50,
+      "ms": 25.6,
+      "maxMs": 2.2
+    },
+    "FireAnimationFrame": {
+      "count": 32,
+      "ms": 26.3,
+      "maxMs": 2.2
+    }
+  }
+]

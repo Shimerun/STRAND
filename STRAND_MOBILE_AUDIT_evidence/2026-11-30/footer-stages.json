@@ -1,0 +1,48 @@
+{
+  "baseline": [
+    {
+      "phase": 0,
+      "height": 1780,
+      "viewport": 844,
+      "max": 9832,
+      "y": 8052
+    },
+    {
+      "phase": 0.5,
+      "height": 1780,
+      "viewport": 844,
+      "max": 9832,
+      "y": 8942
+    },
+    {
+      "phase": 1,
+      "height": 1780,
+      "viewport": 844,
+      "max": 9832,
+      "y": 9832
+    }
+  ],
+  "trial": [
+    {
+      "phase": 0,
+      "height": 1772,
+      "viewport": 844,
+      "max": 9824,
+      "y": 8052
+    },
+    {
+      "phase": 0.5,
+      "height": 1772,
+      "viewport": 844,
+      "max": 9824,
+      "y": 8938
+    },
+    {
+      "phase": 1,
+      "height": 1772,
+      "viewport": 844,
+      "max": 9824,
+      "y": 9824
+    }
+  ]
+}

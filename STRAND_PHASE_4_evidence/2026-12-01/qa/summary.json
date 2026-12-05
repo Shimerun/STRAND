@@ -1,0 +1,23 @@
+{
+  "browser": {
+    "chrome": "158.0.8127.88",
+    "webkit": "27.2",
+    "firefox": "159.0"
+  },
+  "responsive": 270,
+  "anchors": 24,
+  "startup": 18,
+  "journeys": 24,
+  "flowCases": 18,
+  "axe": 18,
+  "axeIncomplete": 24,
+  "stress": 7,
+  "contrast": 33,
+  "modified": [
+    "src/components/hero/Hero.jsx",
+    "src/components/hero/HeroContent.jsx",
+    "src/components/hero/HeroLayout.js",
+    "vite/initialHero.js",
+    "vite/siteMeta.js"
+  ]
+}

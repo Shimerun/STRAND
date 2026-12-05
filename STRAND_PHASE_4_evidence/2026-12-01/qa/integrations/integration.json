@@ -1,0 +1,48 @@
+{
+  "success": {
+    "cache": "Записатись онлайн: Олег Док781 ₴",
+    "fresh": "Записатись онлайн: Олег Док782 ₴",
+    "reviews": [
+      "Лабораторний відгук"
+    ],
+    "contacts": [
+      "tel:+380673112099",
+      "https://www.google.com/maps/dir/?api=1&destination=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008",
+      "https://www.google.com/maps/search/?api=1&query=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008"
+    ],
+    "calls": [
+      "busy",
+      "prices",
+      "reviews"
+    ],
+    "errors": []
+  },
+  "failure": {
+    "cache": "Записатись онлайн: Олег Док781 ₴",
+    "fresh": "Записатись онлайн: Олег Док781 ₴",
+    "reviews": [
+      "Анонімно",
+      "Сергій"
+    ],
+    "contacts": [
+      "tel:+380673112099",
+      "https://www.google.com/maps/dir/?api=1&destination=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008",
+      "https://www.google.com/maps/search/?api=1&query=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008"
+    ],
+    "calls": [
+      "busy",
+      "prices",
+      "reviews"
+    ],
+    "errors": []
+  },
+  "published": {
+    "status": 200,
+    "bookingForm": 0,
+    "actionDestinations": [
+      "tel:"
+    ],
+    "errors": [],
+    "blockedHosts": []
+  }
+}

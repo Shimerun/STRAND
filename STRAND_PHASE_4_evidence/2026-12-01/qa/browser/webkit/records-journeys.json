@@ -1,0 +1,17 @@
+{
+  "errors": [],
+  "console": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "http": [
+    [
+      "Blocked by Web Inspector",
+      "/images/hero.webp"
+    ],
+    [
+      "Blocked by Web Inspector",
+      "/images/hero.webp"
+    ]
+  ]
+}

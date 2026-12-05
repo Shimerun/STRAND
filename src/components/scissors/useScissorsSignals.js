@@ -2,11 +2,31 @@ import { useCallback, useEffect, useRef } from 'react';
 import { useMotionValue, useMotionValueEvent, useScroll, useSpring } from 'framer-motion';
 import { clamp01 } from '../../lib/heroCut.js';
 import { TOP_ID } from '../../lib/scroll.js';
-import { dockRange } from './pose.js';
-import { END_SELECTOR, bindRig } from './rig.js';
+import { CUT_LINE, dockRange } from './pose.js';
+import { END_SELECTOR, bindRig, getScene } from './rig.js';
 
 const DOCK_SPRING = { stiffness: 120, damping: 24 };
 const FRAME_SELECTOR = '[data-hero-frame]';
+
+// Layout offset of an element inside the frame, walking offset parents: transforms on the pieces of the cut never
+// skew it.
+function offsetTopIn(el, frame) {
+  let top = 0;
+  for (let node = el; node && node !== frame; node = node.offsetParent) top += node.offsetTop;
+  return top;
+}
+
+/**
+ * The free band between the hero's headline and its address, in frame px ({ top, bottom }), where a phone too short
+ * for the usual resting pose lays the shears (pose.js fitHeroPose); null without a hero. The first match is the
+ * uncut piece (the strip's copy follows it).
+ */
+export function measureHeroBand(frame = document.querySelector(FRAME_SELECTOR)) {
+  const top = frame?.querySelector('[data-hero-band="top"]');
+  const bottom = frame?.querySelector('[data-hero-band="bottom"]');
+  if (!top || !bottom) return null;
+  return { top: offsetTopIn(top, frame) + top.offsetHeight, bottom: offsetTopIn(bottom, frame) };
+}
 
 const dockFor = (scrollY, { heroHeight, cutPin }) => {
   const { from, to } = dockRange(heroHeight, cutPin);
@@ -19,11 +39,12 @@ const dockFor = (scrollY, { heroHeight, cutPin }) => {
  * measured here, when the layout changes, so the per-frame motion (rigMotion.js) never reads the DOM. Each
  * change calls requestFrame (renderers draw on demand); nothing is requested while the tab is hidden.
  */
-export function useScissorsSignals(requestFrame) {
-  const signals = useRef({
+export function useScissorsSignals(requestFrame, poseRef) {
+  const signals = useRef(null);
+  signals.current ??= {
     gutter: 0,
-    pageWidth: document.documentElement.clientWidth,
-    pageHeight: document.documentElement.scrollHeight,
+    pageWidth: window.innerWidth,
+    pageHeight: window.innerHeight,
     // The window, measured on resize: reading innerWidth / innerHeight in per-frame code made the browser
     // recompute the layout first, every frame.
     viewWidth: window.innerWidth,
@@ -31,17 +52,22 @@ export function useScissorsSignals(requestFrame) {
     endTop: null, // page-space top of the [data-scissors-end] element, px; null without one
     heroHeight: window.innerHeight, // the hero's visible frame (pinned while it is cut)
     cutPin: 0, // px of scroll the hero stays pinned for the cut; 0 = no cut
+    heroBand: null, // free band under the headline, see measureHeroBand
     heroVisible: true,
     pageHidden: document.hidden,
     pointer: { x: 0, y: 0 },
-  });
+  };
   const { scrollY } = useScroll();
   const dockTarget = useMotionValue(dockFor(window.scrollY, signals.current));
   const dock = useSpring(dockTarget, DOCK_SPRING);
 
   const wake = useCallback(() => {
-    if (!signals.current.pageHidden) requestFrame();
-  }, [requestFrame]);
+    const { pageHidden, endTop, viewHeight } = signals.current;
+    if (pageHidden) return;
+    // After the booking fade, the footer wakes the rig when it borrows the shears.
+    if (poseRef.current?.opacity === 0 && endTop !== null && endTop - scrollY.get() < viewHeight * CUT_LINE && !getScene()?.weight) return;
+    requestFrame();
+  }, [requestFrame, poseRef, scrollY]);
 
   useMotionValueEvent(scrollY, 'change', (value) => {
     dockTarget.set(dockFor(value, signals.current));
@@ -53,9 +79,9 @@ export function useScissorsSignals(requestFrame) {
 
   useEffect(() => {
     const hero = document.getElementById(TOP_ID);
-    const frame = hero?.querySelector(FRAME_SELECTOR) ?? hero;
     const end = document.querySelector(END_SELECTOR);
     const measure = () => {
+      const frame = hero?.querySelector(FRAME_SELECTOR) ?? hero;
       signals.current.gutter = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gutter')) || 0;
       signals.current.pageWidth = document.documentElement.clientWidth;
       signals.current.pageHeight = document.documentElement.scrollHeight;
@@ -64,6 +90,7 @@ export function useScissorsSignals(requestFrame) {
       signals.current.endTop = end ? end.getBoundingClientRect().top + window.scrollY : null;
       signals.current.heroHeight = frame?.offsetHeight || window.innerHeight;
       signals.current.cutPin = hero && frame ? Math.max(hero.offsetHeight - frame.offsetHeight, 0) : 0;
+      signals.current.heroBand = frame ? measureHeroBand(frame) : null;
       dockTarget.set(dockFor(scrollY.get(), signals.current));
       wake();
     };
@@ -109,5 +136,5 @@ export function useScissorsSignals(requestFrame) {
     return () => window.removeEventListener('pointermove', onMove);
   }, [wake]);
 
-  return { signals, scrollY, dock };
+  return { signals, scrollY, dock, wake };
 }

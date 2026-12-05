@@ -1,0 +1,117 @@
+{
+  "browser": "158.0.8127.88",
+  "results": {
+    "failed-form": {
+      "before": {
+        "single": 1,
+        "focus": true,
+        "href": "#booking",
+        "status": "Зачинено · з 00:00",
+        "fonts": "loaded",
+        "photo": true
+      },
+      "hash": "#booking",
+      "y": 112,
+      "target": true,
+      "visible": true,
+      "phone": "tel:+380673112099",
+      "single": 1,
+      "errors": []
+    },
+    "disabled-form": {
+      "before": {
+        "single": 1,
+        "focus": true,
+        "href": "#booking",
+        "status": "Зачинено · з 00:00",
+        "fonts": "loaded",
+        "photo": true
+      },
+      "hash": "#booking",
+      "y": 112,
+      "target": true,
+      "visible": true,
+      "phone": "tel:+380673112099",
+      "single": 1,
+      "errors": []
+    },
+    "failed-external": {
+      "before": {
+        "single": 1,
+        "focus": true,
+        "href": "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+        "status": "Зачинено · з 00:00",
+        "fonts": "loaded",
+        "photo": true
+      },
+      "host": "booking.easyweek.com.ua",
+      "external": [
+        "booking.easyweek.com.ua"
+      ],
+      "errors": []
+    },
+    "delayed-form": {
+      "before": {
+        "single": 1,
+        "focus": true,
+        "href": "#booking",
+        "status": "Зачинено · з 00:00",
+        "fonts": "loaded",
+        "photo": true
+      },
+      "after": {
+        "sameH1": true,
+        "sameCTA": true,
+        "single": 1,
+        "activeId": "booking",
+        "ctaFocus": false,
+        "hash": "#booking",
+        "status": "Відчинено до 21:00",
+        "bookingTargets": 1
+      },
+      "errors": []
+    },
+    "delayed-services": {
+      "before": {
+        "single": 1,
+        "focus": true,
+        "href": "#booking",
+        "status": "Зачинено · з 00:00",
+        "fonts": "loaded",
+        "photo": true
+      },
+      "after": {
+        "sameH1": true,
+        "sameCTA": true,
+        "single": 1,
+        "activeId": "services",
+        "ctaFocus": false,
+        "hash": "#services",
+        "status": "Відчинено до 21:00",
+        "bookingTargets": 1
+      },
+      "errors": []
+    },
+    "delayed-media": {
+      "before": {
+        "single": 1,
+        "focus": true,
+        "href": "#booking",
+        "status": "Зачинено · з 00:00",
+        "fonts": "loading",
+        "photo": false
+      },
+      "after": {
+        "sameH1": true,
+        "sameCTA": true,
+        "single": 1,
+        "activeId": "",
+        "ctaFocus": true,
+        "hash": "",
+        "status": "Відчинено до 21:00",
+        "bookingTargets": 1
+      },
+      "errors": []
+    }
+  }
+}

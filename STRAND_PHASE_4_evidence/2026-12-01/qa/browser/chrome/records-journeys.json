@@ -1,0 +1,26 @@
+{
+  "errors": [],
+  "console": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "http": [
+    [
+      "net::ERR_FAILED",
+      "/images/hero.webp"
+    ],
+    [
+      "net::ERR_FAILED",
+      "/images/hero.webp"
+    ],
+    [
+      "net::ERR_FAILED",
+      "/images/hero.webp"
+    ]
+  ]
+}

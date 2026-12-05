@@ -1,0 +1,74 @@
+{
+  "wifi": {
+    "url": "http://192.168.0.101:4173/STRAND/",
+    "assets": {
+      "/STRAND/assets/index-DqMr1rGM.js": {
+        "sha256": "809687322795172ac676f33fe30b08ca883342d0fd82292deff8bc74412cea95",
+        "bytes": 453397
+      },
+      "/STRAND/assets/rolldown-runtime-XKyaHtl9.js": {
+        "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+        "bytes": 726
+      },
+      "/STRAND/assets/index-Bh0DooCQ.css": {
+        "sha256": "52c42d545fd5496c87a7dd13fccaa290753e427786e97b4b72a0fb66ea0d372b",
+        "bytes": 46119
+      }
+    },
+    "html": "3a4523704ccaad92576e97cf04aea6ac115425e416baa67bac3f68fde3aec790"
+  },
+  "baseline": {
+    "url": "http://127.0.0.1:4480/STRAND/",
+    "assets": {
+      "/STRAND/assets/index-DqMr1rGM.js": {
+        "sha256": "809687322795172ac676f33fe30b08ca883342d0fd82292deff8bc74412cea95",
+        "bytes": 453397
+      },
+      "/STRAND/assets/rolldown-runtime-XKyaHtl9.js": {
+        "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+        "bytes": 726
+      },
+      "/STRAND/assets/index-Bh0DooCQ.css": {
+        "sha256": "52c42d545fd5496c87a7dd13fccaa290753e427786e97b4b72a0fb66ea0d372b",
+        "bytes": 46119
+      }
+    },
+    "html": "3a4523704ccaad92576e97cf04aea6ac115425e416baa67bac3f68fde3aec790"
+  },
+  "candidate": {
+    "url": "http://127.0.0.1:4481/STRAND/",
+    "assets": {
+      "/STRAND/assets/index-BXJy9k_v.js": {
+        "sha256": "246e64f024b7c129c096bead618224205f47ac9dca38d4b3e0fdd476e4602be8",
+        "bytes": 453405
+      },
+      "/STRAND/assets/rolldown-runtime-XKyaHtl9.js": {
+        "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+        "bytes": 726
+      },
+      "/STRAND/assets/index-Bh0DooCQ.css": {
+        "sha256": "52c42d545fd5496c87a7dd13fccaa290753e427786e97b4b72a0fb66ea0d372b",
+        "bytes": 46119
+      }
+    },
+    "html": "fdfddd37125e02729e8be26b594d02efb7c665f1e2dba5c8f067d08cead3cb8f"
+  },
+  "public": {
+    "url": "https://shimerun.github.io/STRAND/",
+    "assets": {
+      "/STRAND/assets/index-C9FMZGXO.js": {
+        "sha256": "d66809dccbbfa3c27f26703e0f3ec3bc9eb7f1c085e953da5bf78f5a13f58960",
+        "bytes": 438433
+      },
+      "/STRAND/assets/jsx-runtime-BsPR_7g3.js": {
+        "sha256": "d3d6d6951173f1c5c304f57d532816acefb1c8595e7eb8ea7a18a25da7424651",
+        "bytes": 7783
+      },
+      "/STRAND/assets/index-fv59D1Hr.css": {
+        "sha256": "bfa45ddac7eb70f69b341578bc56b65d70324d52d5f8ffb10754217579c32d22",
+        "bytes": 41395
+      }
+    },
+    "html": "0d90b8d7de222033c1957bdd44bbe28c55b52f93763e7f59f830c33049d2eff2"
+  }
+}

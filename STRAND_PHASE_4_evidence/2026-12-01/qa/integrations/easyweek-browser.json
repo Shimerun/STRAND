@@ -1,0 +1,41 @@
+[
+  {
+    "kind": "general",
+    "status": 200,
+    "title": "Онлайн-бронювання в Strand",
+    "documentHost": "booking.easyweek.com.ua",
+    "shopName": true,
+    "expectedBarber": true,
+    "controls": 13,
+    "bodyLength": 275,
+    "blockedMethods": [
+      "POST"
+    ]
+  },
+  {
+    "kind": "oleh-dok",
+    "status": 200,
+    "title": "Онлайн-бронювання в Strand",
+    "documentHost": "booking.easyweek.com.ua",
+    "shopName": true,
+    "expectedBarber": false,
+    "controls": 9,
+    "bodyLength": 117,
+    "blockedMethods": [
+      "POST"
+    ]
+  },
+  {
+    "kind": "preselected-service",
+    "status": 200,
+    "title": "Онлайн-бронювання в Strand",
+    "documentHost": "booking.easyweek.com.ua",
+    "shopName": true,
+    "expectedBarber": false,
+    "controls": 23,
+    "bodyLength": 1135,
+    "blockedMethods": [
+      "POST"
+    ]
+  }
+]

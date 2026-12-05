@@ -1,0 +1,98 @@
+{
+  "chromium": {
+    "landmarks": [
+      [
+        "HEADER",
+        "",
+        null
+      ],
+      [
+        "NAV",
+        "",
+        "Меню"
+      ],
+      [
+        "MAIN",
+        "main",
+        null
+      ],
+      [
+        "FOOTER",
+        "",
+        null
+      ]
+    ],
+    "menuFocus": true,
+    "gridCount": 9,
+    "gridFocus": true,
+    "hours": [
+      "Зачинено · з 10:00",
+      "Відчинено до 21:00"
+    ],
+    "errors": []
+  },
+  "webkit": {
+    "landmarks": [
+      [
+        "HEADER",
+        "",
+        null
+      ],
+      [
+        "NAV",
+        "",
+        "Меню"
+      ],
+      [
+        "MAIN",
+        "main",
+        null
+      ],
+      [
+        "FOOTER",
+        "",
+        null
+      ]
+    ],
+    "menuFocus": true,
+    "gridCount": 9,
+    "gridFocus": true,
+    "hours": [
+      "Зачинено · з 10:00",
+      "Відчинено до 21:00"
+    ],
+    "errors": []
+  },
+  "firefox": {
+    "landmarks": [
+      [
+        "HEADER",
+        "",
+        null
+      ],
+      [
+        "NAV",
+        "",
+        "Меню"
+      ],
+      [
+        "MAIN",
+        "main",
+        null
+      ],
+      [
+        "FOOTER",
+        "",
+        null
+      ]
+    ],
+    "menuFocus": true,
+    "gridCount": 9,
+    "gridFocus": true,
+    "hours": [
+      "Зачинено · з 10:00",
+      "Відчинено до 21:00"
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "pages": [
+    {
+      "kind": "general",
+      "url": "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+      "choice": "all",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "oleh-dok",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/319634?lang=uk-UA&theme=custom",
+      "choice": "service",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/319634?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "liubov-zainchkovska",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/319649?lang=uk-UA&theme=custom",
+      "choice": "service",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/319649?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "liliia-pavlenko",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/329977?lang=uk-UA&theme=custom",
+      "choice": "service",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/329977?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "daryna-badio",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/330004?lang=uk-UA&theme=custom",
+      "choice": "service",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/330004?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "roman-mykhailovskyi",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/346199?lang=uk-UA&theme=custom",
+      "choice": "service",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/346199?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "dmytro-puhach",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/349136?lang=uk-UA&theme=custom",
+      "choice": "service",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/349136?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    },
+    {
+      "kind": "preselected-service",
+      "barber": "oleh-dok",
+      "service": "haircut",
+      "url": "https://booking.easyweek.com.ua/strand/team/303068/319634/961628?lang=uk-UA&theme=custom",
+      "choice": "time",
+      "reply": {
+        "status": 200,
+        "url": "https://booking.easyweek.com.ua/strand/team/303068/319634/961628?lang=uk-UA&theme=custom",
+        "contentType": "text/html",
+        "headerTitle": "Online booking | EasyWeek",
+        "cache": "max-age=3600, public",
+        "encoding": "br"
+      },
+      "hasAppRoot": true
+    }
+  ],
+  "maps": [
+    {
+      "kind": "directions",
+      "status": 200,
+      "url": "https://www.google.com/maps/dir/?api=1&destination=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008",
+      "contentType": "text/html; charset=UTF-8",
+      "headerTitle": "Карти Google",
+      "cache": "private, max-age=0",
+      "encoding": "gzip"
+    },
+    {
+      "kind": "place search",
+      "status": 200,
+      "url": "https://www.google.com/maps/search/?api=1&query=Strand%20Barbershop%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D0%B5%D1%80%D0%B4%D0%B8%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%2049%D0%B0%2C%20%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%2C%2010008",
+      "contentType": "text/html; charset=UTF-8",
+      "headerTitle": "Карти Google",
+      "cache": "private, max-age=0",
+      "encoding": "gzip"
+    },
+    {
+      "kind": "embed",
+      "status": 200,
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1zU3RyYW5kIEJhcmJlcnNob3AsINCS0LXQu9C40LrQsCDQkdC10YDQtNC40YfRltCy0YHRjNC60LAsIDQ50LAsINCW0LjRgtC-0LzQuNGALCAxMDAwOA",
+      "contentType": "text/html; charset=UTF-8",
+      "headerTitle": null,
+      "cache": "no-cache, must-revalidate",
+      "encoding": "gzip"
+    }
+  ],
+  "published": {
+    "status": 200,
+    "entry": "/STRAND/assets/index-C9FMZGXO.js",
+    "hasBuildTimeH1": false,
+    "possibleAppsScriptConfig": false,
+    "bodyMentionsOlderEasyWeek": false,
+    "cache": "max-age=600",
+    "encoding": "gzip"
+  }
+}

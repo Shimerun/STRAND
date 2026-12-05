@@ -1,5 +1,4 @@
 import { site } from '../data/site.js';
-import Closing from './Closing.jsx';
 import InstagramIcon from './InstagramIcon.jsx';
 import Logo from './Logo.jsx';
 import PhoneLink from './PhoneLink.jsx';
@@ -11,10 +10,8 @@ export default function Footer() {
   return (
     // Extra bottom room on mobile so the sticky bar never covers the footer.
     <footer className="border-t border-line pb-28 pt-12 lg:pb-12">
-      <Stencil>
-        <Closing />
-      </Stencil>
-      <div className="mx-auto flex max-w-6xl flex-col gap-8 pl-5 pr-[var(--gutter)] md:flex-row md:items-end md:justify-between">
+      <Stencil />
+      <div className="mx-auto flex max-w-6xl flex-col gap-8 pl-[var(--content-left)] pr-[var(--content-gutter)] md:flex-row md:items-end md:justify-between">
         <div>
           <Logo />
           <address className="mt-5 space-y-1 text-sm not-italic text-concrete">

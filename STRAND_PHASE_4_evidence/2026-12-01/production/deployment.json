@@ -1,0 +1,270 @@
+{
+  "built": {
+    "html": {
+      "lang": "uk",
+      "title": "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
+      "description": "Чоловічі стрижки, борода та догляд у Житомирі. Велика Бердичівська, 49а. Працюємо щодня з 10:00 до 21:00. Запишіться онлайн.",
+      "canonical": "https://shimerun.github.io/STRAND/",
+      "openGraph": {
+        "type": "website",
+        "locale": "uk_UA",
+        "title": "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
+        "description": "Чоловічі стрижки, борода та догляд у Житомирі. Велика Бердичівська, 49а. Працюємо щодня з 10:00 до 21:00. Запишіться онлайн.",
+        "url": "https://shimerun.github.io/STRAND/",
+        "image": "https://shimerun.github.io/STRAND/images/og.jpg",
+        "image:width": "1200",
+        "image:height": "630"
+      },
+      "card": "summary_large_image",
+      "headings": [
+        "Кожне пасмо має значення"
+      ],
+      "inlineAnchors": [
+        "book",
+        "services",
+        "call"
+      ],
+      "langAddressType": "PostalAddress",
+      "structured": {
+        "type": "HairSalon",
+        "name": "Strand",
+        "url": "https://shimerun.github.io/STRAND/",
+        "image": "https://shimerun.github.io/STRAND/images/og.jpg",
+        "place": "Житомир",
+        "hasHours": true
+      },
+      "refs": [
+        "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+        "/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+        "/STRAND/assets/index-DqMr1rGM.js",
+        "/STRAND/assets/rolldown-runtime-XKyaHtl9.js",
+        "/STRAND/assets/index-Bh0DooCQ.css",
+        "/STRAND/images/favicon.webp",
+        "/STRAND/images/hero.webp"
+      ]
+    },
+    "robots": "User-agent: *\nAllow: /\n\nSitemap: https://shimerun.github.io/STRAND/sitemap.xml\n",
+    "sitemap": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://shimerun.github.io/STRAND/</loc></url>\n</urlset>\n",
+    "present": [
+      [
+        "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+        true
+      ],
+      [
+        "/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+        true
+      ],
+      [
+        "/STRAND/assets/index-DqMr1rGM.js",
+        true
+      ],
+      [
+        "/STRAND/assets/rolldown-runtime-XKyaHtl9.js",
+        true
+      ],
+      [
+        "/STRAND/assets/index-Bh0DooCQ.css",
+        true
+      ],
+      [
+        "/STRAND/images/favicon.webp",
+        true
+      ],
+      [
+        "/STRAND/images/hero.webp",
+        true
+      ]
+    ]
+  },
+  "published": {
+    "page": {
+      "status": 200,
+      "url": "https://shimerun.github.io/STRAND/",
+      "headers": {
+        "cache-control": "max-age=600",
+        "content-encoding": "gzip",
+        "content-type": "text/html; charset=utf-8",
+        "etag": "W/\"6afe215b-b99\"",
+        "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+        "age": "0"
+      }
+    },
+    "html": {
+      "lang": "uk",
+      "title": "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
+      "description": "Чоловічі стрижки, борода та догляд у Житомирі. Велика Бердичівська, 49а. Працюємо щодня з 10:00 до 21:00. Запишіться онлайн.",
+      "canonical": "https://shimerun.github.io/STRAND/",
+      "openGraph": {
+        "type": "website",
+        "locale": "uk_UA",
+        "title": "Strand Barbershop — барбершоп у Житомирі · Запис онлайн",
+        "description": "Чоловічі стрижки, борода та догляд у Житомирі. Велика Бердичівська, 49а. Працюємо щодня з 10:00 до 21:00. Запишіться онлайн.",
+        "url": "https://shimerun.github.io/STRAND/",
+        "image": "https://shimerun.github.io/STRAND/images/og.jpg",
+        "image:width": "1200",
+        "image:height": "630"
+      },
+      "card": "summary_large_image",
+      "headings": [],
+      "inlineAnchors": [],
+      "langAddressType": "PostalAddress",
+      "structured": {
+        "type": "BarberShop",
+        "name": "Strand",
+        "url": "https://shimerun.github.io/STRAND/",
+        "image": "https://shimerun.github.io/STRAND/images/og.jpg",
+        "place": "Житомир",
+        "hasHours": true
+      },
+      "refs": [
+        "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+        "/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+        "/STRAND/assets/index-C9FMZGXO.js",
+        "/STRAND/assets/jsx-runtime-BsPR_7g3.js",
+        "/STRAND/assets/index-fv59D1Hr.css",
+        "/STRAND/images/favicon.webp",
+        "/STRAND/images/hero.webp"
+      ]
+    },
+    "robots.txt": {
+      "status": 200,
+      "url": "https://shimerun.github.io/STRAND/robots.txt",
+      "headers": {
+        "cache-control": "max-age=600",
+        "content-encoding": null,
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"6afe215b-4f\"",
+        "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+        "age": "0"
+      },
+      "text": "User-agent: *\nAllow: /\n\nSitemap: https://shimerun.github.io/STRAND/sitemap.xml\n"
+    },
+    "sitemap.xml": {
+      "status": 200,
+      "url": "https://shimerun.github.io/STRAND/sitemap.xml",
+      "headers": {
+        "cache-control": "max-age=600",
+        "content-encoding": null,
+        "content-type": "application/xml",
+        "etag": "\"6afe215b-a9\"",
+        "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+        "age": "0"
+      },
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://shimerun.github.io/STRAND/</loc></url>\n</urlset>\n"
+    },
+    "assets": {
+      "/STRAND/assets/jsx-runtime-BsPR_7g3.js": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/assets/jsx-runtime-BsPR_7g3.js",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": "gzip",
+          "content-type": "application/javascript; charset=utf-8",
+          "etag": "W/\"6afe215b-1e67\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "/STRAND/images/favicon.webp": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/images/favicon.webp",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": null,
+          "content-type": "image/webp",
+          "etag": "\"6afe215b-1076\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": null,
+          "content-type": "font/woff2",
+          "etag": "\"6afe215b-5d14\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "/STRAND/assets/index-fv59D1Hr.css": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/assets/index-fv59D1Hr.css",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": "gzip",
+          "content-type": "text/css; charset=utf-8",
+          "etag": "W/\"6afe215b-a1b3\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "/STRAND/images/hero.webp": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/images/hero.webp",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": null,
+          "content-type": "image/webp",
+          "etag": "\"6afe215b-d8c6\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "images/hero.webp": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/images/hero.webp",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": null,
+          "content-type": "image/webp",
+          "etag": "\"6afe215b-d8c6\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "https://shimerun.github.io/STRAND/images/og.jpg": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/images/og.jpg",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": null,
+          "content-type": "image/jpeg",
+          "etag": "\"6afe215b-15609\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "/STRAND/assets/index-C9FMZGXO.js": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/assets/index-C9FMZGXO.js",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": "gzip",
+          "content-type": "application/javascript; charset=utf-8",
+          "etag": "W/\"6afe215b-6b0a1\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      },
+      "/STRAND/fonts/montserrat-latin-wght-normal.woff2": {
+        "status": 200,
+        "url": "https://shimerun.github.io/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+        "headers": {
+          "cache-control": "max-age=600",
+          "content-encoding": null,
+          "content-type": "font/woff2",
+          "etag": "\"6afe215b-9444\"",
+          "last-modified": "Wed, 18 Nov 2026 22:06:19 GMT",
+          "age": "0"
+        }
+      }
+    },
+    "externalHosts": [
+      "www.google.com",
+      "www.instagram.com"
+    ]
+  }
+}

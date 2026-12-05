@@ -1,0 +1,2508 @@
+{
+  "browser": "158.0.8127.88",
+  "settleMs": 4200,
+  "orders": [
+    [
+      "phase2",
+      "phase3",
+      "phase4"
+    ],
+    [
+      "phase4",
+      "phase3",
+      "phase2"
+    ],
+    [
+      "phase3",
+      "phase4",
+      "phase2"
+    ],
+    [
+      "phase2",
+      "phase4",
+      "phase3"
+    ]
+  ],
+  "runs": [
+    {
+      "phase": "phase2",
+      "pair": 1,
+      "cold": {
+        "lcp": [
+          {
+            "time": 980,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 2800,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1766.5,
+            82
+          ],
+          [
+            1853.6000000000931,
+            635
+          ]
+        ],
+        "cls": [],
+        "fcp": 980,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 201,
+            "end": 902,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 202,
+            "end": 1119.3999999999069,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 202.60000000009313,
+            "end": 1755,
+            "transfer": 148490,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 203.60000000009313,
+            "end": 653.2999999998137,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 204.70000000018626,
+            "end": 1304.7999999998137,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2245.7000000001863,
+            "end": 2873.2999999998137,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2524.5,
+            "end": 2980.2999999998137,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 640,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            357.89999999990687,
+            233
+          ],
+          [
+            2097.2999999998137,
+            54
+          ],
+          [
+            2161.5,
+            59
+          ],
+          [
+            2233.7000000001863,
+            68
+          ],
+          [
+            2439.2000000001863,
+            58
+          ]
+        ],
+        "cls": [],
+        "fcp": 356,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 307,
+            "end": 307,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 307.39999999990687,
+            "end": 307.39999999990687,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 307.79999999981374,
+            "end": 307.79999999981374,
+            "transfer": 0,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 308.5,
+            "end": 308.5,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 308.79999999981374,
+            "end": 308.79999999981374,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 322.20000000018626,
+            "end": 322.20000000018626,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 399,
+            "end": 399,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase3",
+      "pair": 1,
+      "cold": {
+        "lcp": [
+          {
+            "time": 884,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1769.6000000000931,
+            75
+          ],
+          [
+            1849,
+            60
+          ],
+          [
+            2188.399999999907,
+            346
+          ],
+          [
+            2946.7999999998137,
+            65
+          ]
+        ],
+        "cls": [],
+        "fcp": 884,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 193.10000000009313,
+            "end": 900,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 194.1999999997206,
+            "end": 1102.7999999998137,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 194.6999999997206,
+            "end": 1757.7999999998137,
+            "transfer": 148975,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 195.5,
+            "end": 647.8999999999069,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 196,
+            "end": 1290.6999999997206,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2320.2999999998137,
+            "end": 2937.7999999998137,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2569.7999999998137,
+            "end": 3030.600000000093,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 360,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 780,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            596.3999999999069,
+            110
+          ],
+          [
+            2115.1999999997206,
+            53
+          ],
+          [
+            2299.7999999998137,
+            51
+          ]
+        ],
+        "cls": [],
+        "fcp": 360,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 296.79999999981374,
+            "end": 296.79999999981374,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 297.1999999997206,
+            "end": 297.1999999997206,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 297.29999999981374,
+            "end": 297.29999999981374,
+            "transfer": 0,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 298,
+            "end": 298,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 298.39999999990687,
+            "end": 298.39999999990687,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 326.1999999997206,
+            "end": 326.1999999997206,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 501.39999999990687,
+            "end": 501.39999999990687,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase4",
+      "pair": 1,
+      "cold": {
+        "lcp": [
+          {
+            "time": 876,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1765,
+            65
+          ],
+          [
+            1833.8999999999069,
+            69
+          ],
+          [
+            2172.899999999907,
+            422
+          ],
+          [
+            2989.100000000093,
+            60
+          ]
+        ],
+        "cls": [],
+        "fcp": 876,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 198.10000000009313,
+            "end": 898.3999999999069,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 199.29999999981374,
+            "end": 1101.3999999999069,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 199.89999999990687,
+            "end": 1757.5,
+            "transfer": 149103,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 201.10000000009313,
+            "end": 649.6000000000931,
+            "transfer": 10657,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 201.29999999981374,
+            "end": 1304,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2369.2000000001863,
+            "end": 2979.600000000093,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2634.100000000093,
+            "end": 3072.2999999998137,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 332,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 708,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            567.8000000002794,
+            101
+          ],
+          [
+            2074.899999999907,
+            53
+          ],
+          [
+            2136.7000000001863,
+            57
+          ],
+          [
+            2204.399999999907,
+            54
+          ],
+          [
+            2276.600000000093,
+            56
+          ]
+        ],
+        "cls": [],
+        "fcp": 332,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 284.8000000002794,
+            "end": 284.8000000002794,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 285.39999999990687,
+            "end": 285.39999999990687,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 285.8000000002794,
+            "end": 285.8000000002794,
+            "transfer": 0,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 286.20000000018626,
+            "end": 286.20000000018626,
+            "transfer": 0,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 286.39999999990687,
+            "end": 286.39999999990687,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 300.3000000002794,
+            "end": 300.3000000002794,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 474,
+            "end": 474,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase4",
+      "pair": 2,
+      "cold": {
+        "lcp": [
+          {
+            "time": 904,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1778.2000000001863,
+            81
+          ],
+          [
+            1863.1000000000931,
+            63
+          ],
+          [
+            2144.3000000002794,
+            312
+          ],
+          [
+            2862.3000000002794,
+            64
+          ]
+        ],
+        "cls": [],
+        "fcp": 904,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 207.89999999990687,
+            "end": 911.3000000002794,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 209.20000000018626,
+            "end": 1112.3000000002794,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 209.60000000009313,
+            "end": 1766.1000000000931,
+            "transfer": 149103,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 210.5,
+            "end": 665.8999999999069,
+            "transfer": 10657,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 210.8000000002794,
+            "end": 1300.3999999999069,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2271.8000000002794,
+            "end": 2853.399999999907,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2485.7000000001863,
+            "end": 2977.2000000001863,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 352,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 724,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            578,
+            103
+          ],
+          [
+            1683.5999999996275,
+            53
+          ],
+          [
+            1746.1999999997206,
+            58
+          ],
+          [
+            1880.5999999996275,
+            59
+          ]
+        ],
+        "cls": [],
+        "fcp": 352,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 286.1999999997206,
+            "end": 286.1999999997206,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 286.5,
+            "end": 286.5,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 287,
+            "end": 287,
+            "transfer": 0,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 287.59999999962747,
+            "end": 287.59999999962747,
+            "transfer": 0,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 288,
+            "end": 288,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 318.59999999962747,
+            "end": 318.59999999962747,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 493.89999999990687,
+            "end": 493.89999999990687,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase3",
+      "pair": 2,
+      "cold": {
+        "lcp": [
+          {
+            "time": 876,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1766.9000000003725,
+            75
+          ],
+          [
+            1846.3000000002794,
+            58
+          ],
+          [
+            2153,
+            332
+          ],
+          [
+            2910.9000000003725,
+            59
+          ]
+        ],
+        "cls": [],
+        "fcp": 876,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 201.20000000018626,
+            "end": 894.8000000002794,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 202.3000000002794,
+            "end": 1106.1000000000931,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 202.8000000002794,
+            "end": 1755.8000000002794,
+            "transfer": 148975,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 203.60000000009313,
+            "end": 650.3000000002794,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 203.8000000002794,
+            "end": 1292.1000000000931,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2295.4000000003725,
+            "end": 2901.8000000002794,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2522.600000000093,
+            "end": 2970.5,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 320,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 720,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            549.6000000000931,
+            124
+          ],
+          [
+            1656.3999999999069,
+            54
+          ],
+          [
+            1717.6000000000931,
+            52
+          ]
+        ],
+        "cls": [],
+        "fcp": 320,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 279.60000000009313,
+            "end": 279.60000000009313,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 280,
+            "end": 280,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 280.39999999990687,
+            "end": 280.39999999990687,
+            "transfer": 0,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 281,
+            "end": 281,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 281.20000000018626,
+            "end": 281.20000000018626,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 293.60000000009313,
+            "end": 293.60000000009313,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 462.29999999981374,
+            "end": 462.29999999981374,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase2",
+      "pair": 2,
+      "cold": {
+        "lcp": [
+          {
+            "time": 888,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 2480,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1758.6999999997206,
+            76
+          ],
+          [
+            1838.1000000000931,
+            591
+          ],
+          [
+            2833.600000000093,
+            66
+          ]
+        ],
+        "cls": [],
+        "fcp": 888,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 206.6999999997206,
+            "end": 909,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 208,
+            "end": 1111.1999999997206,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 208.5,
+            "end": 1748.1000000000931,
+            "transfer": 148490,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 209.39999999990687,
+            "end": 660.5,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 209.79999999981374,
+            "end": 1297.7999999998137,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2209.5,
+            "end": 2820.1999999997206,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2470.1999999997206,
+            "end": 2916.6999999997206,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 652,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            351.29999999981374,
+            252
+          ],
+          [
+            2332.2000000001863,
+            63
+          ],
+          [
+            2452.2000000001863,
+            53
+          ],
+          [
+            2523,
+            56
+          ]
+        ],
+        "cls": [],
+        "fcp": 368,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 299.79999999981374,
+            "end": 299.79999999981374,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 300.29999999981374,
+            "end": 300.29999999981374,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 300.70000000018626,
+            "end": 300.70000000018626,
+            "transfer": 0,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 301.39999999990687,
+            "end": 301.39999999990687,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 302,
+            "end": 302,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 335.39999999990687,
+            "end": 335.39999999990687,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 398.70000000018626,
+            "end": 398.70000000018626,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase3",
+      "pair": 3,
+      "cold": {
+        "lcp": [
+          {
+            "time": 884,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1781,
+            81
+          ],
+          [
+            1864.7999999998137,
+            58
+          ],
+          [
+            2193.5999999996275,
+            327
+          ],
+          [
+            2924.399999999907,
+            61
+          ]
+        ],
+        "cls": [],
+        "fcp": 884,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 199.09999999962747,
+            "end": 916,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 200.1999999997206,
+            "end": 1116.7999999998137,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 200.59999999962747,
+            "end": 1769.5999999996275,
+            "transfer": 148975,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 201.39999999990687,
+            "end": 657.6999999997206,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 202,
+            "end": 1300.0999999996275,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2342.0999999996275,
+            "end": 2918.5999999996275,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2557.399999999907,
+            "end": 3011.899999999907,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 348,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 712,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            563.1999999997206,
+            108
+          ],
+          [
+            1682.1999999997206,
+            58
+          ],
+          [
+            1749,
+            60
+          ],
+          [
+            1820.7999999998137,
+            68
+          ],
+          [
+            1913.8999999999069,
+            65
+          ]
+        ],
+        "cls": [],
+        "fcp": 348,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 276.1999999997206,
+            "end": 276.1999999997206,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 276.39999999990687,
+            "end": 276.39999999990687,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 276.89999999990687,
+            "end": 276.89999999990687,
+            "transfer": 0,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 278,
+            "end": 278,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 278.59999999962747,
+            "end": 278.59999999962747,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 310.6999999997206,
+            "end": 310.6999999997206,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 476.79999999981374,
+            "end": 476.79999999981374,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase4",
+      "pair": 3,
+      "cold": {
+        "lcp": [
+          {
+            "time": 896,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1773.5,
+            86
+          ],
+          [
+            1862.7000000001863,
+            58
+          ],
+          [
+            2152.8000000002794,
+            310
+          ],
+          [
+            2840.2000000001863,
+            59
+          ]
+        ],
+        "cls": [],
+        "fcp": 896,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 202.8000000002794,
+            "end": 907.5,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 203.8000000002794,
+            "end": 1109.3999999999069,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 204.3000000002794,
+            "end": 1760.8000000002794,
+            "transfer": 149103,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 205.3000000002794,
+            "end": 658,
+            "transfer": 10657,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 205.60000000009313,
+            "end": 1311.3000000002794,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2272.5,
+            "end": 2833.8000000002794,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2497.8000000002794,
+            "end": 2940.7000000001863,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 336,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 724,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            557.8999999999069,
+            119
+          ],
+          [
+            1680.6000000000931,
+            63
+          ],
+          [
+            1753.6999999997206,
+            56
+          ],
+          [
+            1821.6000000000931,
+            65
+          ],
+          [
+            1916.7999999998137,
+            71
+          ],
+          [
+            2518.5,
+            55
+          ]
+        ],
+        "cls": [],
+        "fcp": 336,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 273.5,
+            "end": 273.5,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 273.89999999990687,
+            "end": 273.89999999990687,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 274.10000000009313,
+            "end": 274.10000000009313,
+            "transfer": 0,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 274.5,
+            "end": 274.5,
+            "transfer": 0,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 274.89999999990687,
+            "end": 274.89999999990687,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 303,
+            "end": 303,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 470.1999999997206,
+            "end": 470.1999999997206,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase2",
+      "pair": 3,
+      "cold": {
+        "lcp": [
+          {
+            "time": 920,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 2792,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1765.3999999999069,
+            90
+          ],
+          [
+            1860.1999999997206,
+            843
+          ],
+          [
+            2704.899999999907,
+            72
+          ],
+          [
+            3099.2999999998137,
+            131
+          ]
+        ],
+        "cls": [],
+        "fcp": 920,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 205.6999999997206,
+            "end": 898.5,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 206.89999999990687,
+            "end": 1118.1000000000931,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 207.1999999997206,
+            "end": 1753.2999999998137,
+            "transfer": 148490,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 208.5,
+            "end": 663.3999999999069,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 209,
+            "end": 1303.5,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2375.5,
+            "end": 3084.399999999907,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2777.2999999998137,
+            "end": 3209.6999999997206,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 760,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            350,
+            350
+          ],
+          [
+            749.6000000000931,
+            52
+          ],
+          [
+            3569.5,
+            66
+          ],
+          [
+            3700.2000000001863,
+            59
+          ],
+          [
+            3780.8000000002794,
+            56
+          ]
+        ],
+        "cls": [],
+        "fcp": 368,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 295,
+            "end": 295,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 295.5,
+            "end": 295.5,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 295.90000000037253,
+            "end": 295.90000000037253,
+            "transfer": 0,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 296.40000000037253,
+            "end": 296.40000000037253,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 296.8000000002794,
+            "end": 296.8000000002794,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 330.40000000037253,
+            "end": 330.40000000037253,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 409.10000000009313,
+            "end": 409.10000000009313,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase2",
+      "pair": 4,
+      "cold": {
+        "lcp": [
+          {
+            "time": 912,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 2500,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1765.6000000000931,
+            86
+          ],
+          [
+            1855.5,
+            597
+          ],
+          [
+            2881.399999999907,
+            67
+          ]
+        ],
+        "cls": [],
+        "fcp": 912,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 202.89999999990687,
+            "end": 900,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 204.10000000009313,
+            "end": 1121,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 204.60000000009313,
+            "end": 1753.7999999998137,
+            "transfer": 148490,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 205.60000000009313,
+            "end": 671.7999999998137,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 206.10000000009313,
+            "end": 1305.6000000000931,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2252,
+            "end": 2873.600000000093,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2488.5,
+            "end": 2965.5,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 784,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            321.39999999990687,
+            398
+          ],
+          [
+            2159.899999999907,
+            64
+          ],
+          [
+            2233.899999999907,
+            66
+          ],
+          [
+            2310.7999999998137,
+            65
+          ],
+          [
+            2400.100000000093,
+            58
+          ],
+          [
+            2865.2999999998137,
+            54
+          ]
+        ],
+        "cls": [],
+        "fcp": 336,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 274.70000000018626,
+            "end": 274.70000000018626,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 274.89999999990687,
+            "end": 274.89999999990687,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ehYYQQ6.js",
+            "start": 275.39999999990687,
+            "end": 275.39999999990687,
+            "transfer": 0,
+            "body": 148190
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 275.89999999990687,
+            "end": 275.89999999990687,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 276.29999999981374,
+            "end": 276.29999999981374,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 304.60000000009313,
+            "end": 304.60000000009313,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 365.89999999990687,
+            "end": 365.89999999990687,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase4",
+      "pair": 4,
+      "cold": {
+        "lcp": [
+          {
+            "time": 884,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1758.9000000003725,
+            78
+          ],
+          [
+            1840.7000000001863,
+            58
+          ],
+          [
+            2124.600000000093,
+            311
+          ],
+          [
+            2838,
+            62
+          ]
+        ],
+        "cls": [],
+        "fcp": 884,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 195.60000000009313,
+            "end": 895.5,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 196.60000000009313,
+            "end": 1113.3000000002794,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 197.20000000018626,
+            "end": 1747.1000000000931,
+            "transfer": 149103,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 198,
+            "end": 646.5,
+            "transfer": 10657,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 198.5,
+            "end": 1298.1000000000931,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2254.5,
+            "end": 2829.3000000002794,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2468.8000000002794,
+            "end": 2968.7000000001863,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 328,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 756,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            605.1000000000931,
+            110
+          ],
+          [
+            1705.3999999999069,
+            54
+          ],
+          [
+            1769.6000000000931,
+            52
+          ],
+          [
+            1831.7000000001863,
+            52
+          ],
+          [
+            1903.3999999999069,
+            67
+          ],
+          [
+            2689.399999999907,
+            53
+          ]
+        ],
+        "cls": [],
+        "fcp": 328,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 268.10000000009313,
+            "end": 268.10000000009313,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 268.70000000018626,
+            "end": 268.70000000018626,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-3ygQkXOy.js",
+            "start": 269,
+            "end": 269,
+            "transfer": 0,
+            "body": 148803
+          },
+          {
+            "url": "/assets/index-B8yBhLUt.css",
+            "start": 269.70000000018626,
+            "end": 269.70000000018626,
+            "transfer": 0,
+            "body": 10357
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 270.39999999990687,
+            "end": 270.39999999990687,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 298.20000000018626,
+            "end": 298.20000000018626,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 499.20000000018626,
+            "end": 499.20000000018626,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "phase": "phase3",
+      "pair": 4,
+      "cold": {
+        "lcp": [
+          {
+            "time": 896,
+            "size": 34224,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            1768.7999999998137,
+            84
+          ],
+          [
+            1856.6999999997206,
+            58
+          ],
+          [
+            2138.1999999997206,
+            308
+          ],
+          [
+            2864.5,
+            58
+          ]
+        ],
+        "cls": [],
+        "fcp": 896,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 201.39999999990687,
+            "end": 902.1999999997206,
+            "transfer": 24128,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 202.5,
+            "end": 1105.7999999998137,
+            "transfer": 38256,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 203.10000000009313,
+            "end": 1757.8999999999069,
+            "transfer": 148975,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 204.10000000009313,
+            "end": 658.1000000000931,
+            "transfer": 10584,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 204.39999999990687,
+            "end": 1305.8999999999069,
+            "transfer": 55794,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 2268.7999999998137,
+            "end": 2854.100000000093,
+            "transfer": 26668,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 2476.100000000093,
+            "end": 2946.899999999907,
+            "transfer": 36982,
+            "body": 36682
+          }
+        ]
+      },
+      "warm": {
+        "lcp": [
+          {
+            "time": 320,
+            "size": 34800,
+            "tag": "H1",
+            "file": "",
+            "intersection": [
+              330,
+              113.390625
+            ],
+            "section": "top",
+            "hitSection": "top"
+          },
+          {
+            "time": 728,
+            "size": 42108,
+            "tag": "IMG",
+            "file": "about.webp",
+            "intersection": [
+              209.15182495117188,
+              279.9645690917969
+            ],
+            "section": "about",
+            "hitSection": "top"
+          }
+        ],
+        "tasks": [
+          [
+            527.6999999997206,
+            145
+          ],
+          [
+            1752.1999999997206,
+            63
+          ],
+          [
+            1893.1999999997206,
+            66
+          ],
+          [
+            1979,
+            60
+          ],
+          [
+            2611.1999999997206,
+            50
+          ]
+        ],
+        "cls": [],
+        "fcp": 320,
+        "y": 0,
+        "top": [
+          20,
+          162,
+          330,
+          113.390625
+        ],
+        "resources": [
+          {
+            "url": "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            "start": 264.5,
+            "end": 264.5,
+            "transfer": 0,
+            "body": 23828
+          },
+          {
+            "url": "/fonts/montserrat-latin-wght-normal.woff2",
+            "start": 264.89999999990687,
+            "end": 264.89999999990687,
+            "transfer": 0,
+            "body": 37956
+          },
+          {
+            "url": "/assets/index-CmYN1pU2.js",
+            "start": 265.29999999981374,
+            "end": 265.29999999981374,
+            "transfer": 0,
+            "body": 148675
+          },
+          {
+            "url": "/assets/index-YHoia68m.css",
+            "start": 265.89999999990687,
+            "end": 265.89999999990687,
+            "transfer": 0,
+            "body": 10284
+          },
+          {
+            "url": "/images/hero.webp",
+            "start": 266.1999999997206,
+            "end": 266.1999999997206,
+            "transfer": 0,
+            "body": 55494
+          },
+          {
+            "url": "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            "start": 292.89999999990687,
+            "end": 292.89999999990687,
+            "transfer": 0,
+            "body": 26368
+          },
+          {
+            "url": "/images/about.webp",
+            "start": 445.5,
+            "end": 445.5,
+            "transfer": 0,
+            "body": 36682
+          }
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

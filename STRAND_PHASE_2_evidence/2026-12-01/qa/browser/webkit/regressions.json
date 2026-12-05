@@ -1,0 +1,183 @@
+{
+  "invalidHash": {
+    "main": 1
+  },
+  "encodedHash": [
+    "#about",
+    "about"
+  ],
+  "nameClipping": [],
+  "amenities": {
+    "tab": 0,
+    "scroll": 1307
+  },
+  "cut": [
+    {
+      "fraction": 0.32,
+      "y": 311,
+      "booking": [
+        [
+          "fixed",
+          true
+        ]
+      ],
+      "heroOriginal": {
+        "hit": false,
+        "tab": false
+      }
+    },
+    {
+      "fraction": 0.46,
+      "y": 447,
+      "booking": [
+        [
+          "top",
+          false
+        ],
+        [
+          "fixed",
+          true
+        ]
+      ],
+      "heroOriginal": {
+        "hit": false,
+        "tab": false
+      }
+    },
+    {
+      "fraction": 0.57,
+      "y": 553,
+      "booking": [
+        [
+          "top",
+          false
+        ],
+        [
+          "fixed",
+          true
+        ]
+      ],
+      "heroOriginal": {
+        "hit": false,
+        "tab": false
+      }
+    },
+    {
+      "fraction": 0.68,
+      "y": 660,
+      "booking": [
+        [
+          "fixed",
+          true
+        ]
+      ],
+      "heroOriginal": {
+        "hit": false,
+        "tab": false
+      }
+    },
+    {
+      "fraction": 0.79,
+      "y": 767,
+      "booking": [
+        [
+          "fixed",
+          true
+        ]
+      ],
+      "heroOriginal": {
+        "hit": false,
+        "tab": false
+      }
+    },
+    {
+      "fraction": 0.9,
+      "y": 874,
+      "booking": [
+        [
+          "fixed",
+          true
+        ]
+      ],
+      "heroOriginal": {
+        "hit": false,
+        "tab": false
+      }
+    }
+  ],
+  "largeText": {
+    "viewport": [
+      390,
+      844
+    ],
+    "width": [
+      390,
+      390,
+      390
+    ],
+    "y": 0,
+    "pin": 1559,
+    "cta": [
+      40,
+      1156.7,
+      310,
+      168
+    ],
+    "heroHit": false,
+    "globalHit": true,
+    "clip": [],
+    "panel": [
+      [
+        "top",
+        1559,
+        0
+      ],
+      [
+        "about",
+        2714,
+        0
+      ],
+      [
+        "services",
+        4302,
+        0
+      ],
+      [
+        "team",
+        1494,
+        0
+      ],
+      [
+        "works",
+        2706,
+        0
+      ],
+      [
+        "reviews",
+        1805,
+        0
+      ],
+      [
+        "booking",
+        1655,
+        0
+      ],
+      [
+        "contacts",
+        1903,
+        0
+      ],
+      [
+        "footer",
+        2440,
+        0
+      ]
+    ],
+    "title": [
+      40,
+      242,
+      310,
+      453.6
+    ]
+  }
+}

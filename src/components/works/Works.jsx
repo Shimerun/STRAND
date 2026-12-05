@@ -1,51 +1,97 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 import { site } from '../../data/site.js';
 import { assetUrl } from '../../lib/assetUrl.js';
+import { useBooking } from '../../lib/bookingContext.jsx';
 import { hoverLift } from '../../lib/motion.js';
+import { headerHeight, scrollToY } from '../../lib/scroll.js';
 import ArrowIcon from '../ArrowIcon.jsx';
 import Button from '../Button.jsx';
-import ErrorBoundary from '../ErrorBoundary.jsx';
 import PhotoReveal from '../PhotoReveal.jsx';
 import Reveal from '../Reveal.jsx';
 import Section from '../Section.jsx';
 import SectionTitle from '../SectionTitle.jsx';
+import Corridor from './Corridor.jsx';
 import Lightbox from './Lightbox.jsx';
 import { useColumnSides } from './useColumnSides.js';
-import { useWorksGL } from './useWorksGL.js';
-
-// three.js and R3F: loaded only where WebGL is on and only once the grid comes near the screen.
-const WorksGL = lazy(() => import('./gl/WorksGL.jsx'));
+import { usePrefersReducedMotion } from '../../lib/useMediaQuery.js';
 
 const PHOTO_SIZE = { width: 1200, height: 1500 };
-// An even grid of 4:5 frames (photos are cropped to fit): six works, three rows of two on phones and two rows
-// of three from md, then a button for the rest. The lightbox still pages through all of them.
+// The first LIMIT works walk past in the mirror corridor; the rest come as a grid under it when asked for. Without
+// the corridor (reduced motion, no photos yet) it is an even grid of 4:5 frames: LIMIT at first (three rows of two on
+// phones, two rows of three from md), then a button for the rest. The lightbox pages through all of them.
 const LIMIT = 6;
 const FRAME = 'aspect-[4/5] rounded';
+const GRID_GAP = 16; // px between the header and the grid after the jump from the corridor
 
 export default function Works() {
   const [openIndex, setOpenIndex] = useState(null);
+  // The work that opened the lightbox: focus goes back to it, or on to the profile opened from it.
+  const opener = useRef(null);
+  const open = useCallback((index, el) => {
+    opener.current = el ?? null;
+    setOpenIndex(index);
+  }, []);
   const close = useCallback(() => setOpenIndex(null), []);
-  const reduce = useReducedMotion();
+  const { openProfile } = useBooking();
+  // A work's "barber's profile" opens it only once the lightbox has gone: its exit hands focus back to the work,
+  // and the profile then returns focus there when it closes.
+  const profileNext = useRef(null);
+  const toProfile = useCallback(
+    (slug) => {
+      profileNext.current = slug;
+      close();
+    },
+    [close],
+  );
+  const afterLightbox = () => {
+    if (profileNext.current) openProfile(profileNext.current, opener.current);
+    profileNext.current = null;
+  };
+  const reduce = usePrefersReducedMotion();
   const listRef = useRef(null);
   const sideOf = useColumnSides(listRef);
   const { works, social, ui } = site;
-  const gl = useWorksGL(listRef, works.length > 0);
+  const corridor = !reduce && works.length > 0;
   const [expanded, setExpanded] = useState(false);
-  const collapsed = !expanded && works.length > LIMIT;
-  const shown = collapsed ? works.slice(0, LIMIT) : works;
+  // The grid's first work is works[start].
+  const start = corridor ? LIMIT : 0;
+  const grid = works.slice(start, expanded ? undefined : LIMIT);
 
-  // The button goes away once pressed, so focus moves on to the first work it brought in.
+  // Move focus to the first added work so keyboard users can explore the expanded grid.
   useEffect(() => {
-    if (expanded) listRef.current?.children[LIMIT]?.querySelector('button')?.focus({ preventScroll: true });
-  }, [expanded]);
+    if (expanded) listRef.current?.children[LIMIT - start]?.querySelector('button')?.focus({ preventScroll: true });
+  }, [expanded, start]);
 
-  return (
-    <Section id="works">
-      <SectionTitle>{ui.sections.works}</SectionTitle>
+  // From the corridor's start: the grid opens as "show all" opens it, and the page jumps past the walk to it, keyboard
+  // focus on its first work. A jump, not a smooth scroll, which would rush the camera through the corridor.
+  const [jumps, setJumps] = useState(0);
+  const toGrid = () => {
+    setExpanded(true);
+    setJumps((n) => n + 1);
+  };
+  useEffect(() => {
+    const list = listRef.current;
+    if (!jumps || !list) return;
+    list.children[LIMIT - start]?.querySelector('button')?.focus({ preventScroll: true });
+    scrollToY(list.getBoundingClientRect().top + window.scrollY - headerHeight() - GRID_GAP, { immediate: true });
+  }, [jumps, start]);
 
-      <ul ref={listRef} className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
+  const toggleWorks = (event) => {
+    setExpanded(!expanded);
+    if (expanded) {
+      const button = event.currentTarget;
+      button.focus({ preventScroll: true });
+      // The button moves when the extra rows disappear.
+      requestAnimationFrame(() => button.scrollIntoView({ block: 'nearest' }));
+    }
+  };
+
+  const title = <SectionTitle>{ui.sections.works}</SectionTitle>;
+  const rest = (
+    <>
+      <ul id="works-grid" ref={listRef} className={`grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 ${grid.length || !works.length ? 'mt-10' : ''}`}>
         {works.length === 0
           ? // TODO: fill site.works with real photos; placeholders until then.
             Array.from({ length: LIMIT }, (_, index) => {
@@ -56,45 +102,47 @@ export default function Works() {
                 </li>
               );
             })
-          : shown.map((work, index) => {
+          : grid.map((work, index) => {
               const from = sideOf(index);
               return (
                 <li key={work.src}>
                   <motion.button
                     type="button"
                     aria-haspopup="dialog"
-                    onClick={() => setOpenIndex(index)}
+                    onClick={(event) => open(start + index, event.currentTarget)}
                     whileHover={reduce ? undefined : hoverLift}
                     className="block w-full rounded"
                   >
-                    {/* The frame the WebGL plane follows; it hides this DOM photo while it draws it (gl/WorkPlane.jsx). */}
-                    <div ref={gl.register(index)} data-from={from}>
-                      {/* Keyed by side: the column is known only after layout, and the clip is set up once per mount. */}
-                      <PhotoReveal
-                        key={from}
-                        from={from}
-                        openBy="inView"
-                        src={assetUrl(work.src)}
-                        // Phones (two columns) take the 600px copy; from md the full photo, which the WebGL
-                        // layer loads anyway, so a desktop never downloads both.
-                        srcSet={work.thumb ? `${assetUrl(work.thumb)} 600w, ${assetUrl(work.src)} ${work.width}w` : undefined}
-                        sizes={work.thumb ? `(min-width: 768px) ${work.width}px, 50vw` : undefined}
-                        alt={work.alt}
-                        width={work.width ?? PHOTO_SIZE.width}
-                        height={work.height ?? PHOTO_SIZE.height}
-                        className={FRAME}
-                      />
-                    </div>
+                    {/* Keyed by side: the column is known only after layout, and the clip is set up once per mount. */}
+                    <PhotoReveal
+                      key={from}
+                      from={from}
+                      openBy="inView"
+                      src={assetUrl(work.src)}
+                      // Phones (two columns) take the 600px copy, md and up the full photo.
+                      srcSet={work.thumb ? `${assetUrl(work.thumb)} 600w, ${assetUrl(work.src)} ${work.width}w` : undefined}
+                      sizes={work.thumb ? `(min-width: 768px) ${work.width}px, 50vw` : undefined}
+                      alt={work.alt}
+                      width={work.width ?? PHOTO_SIZE.width}
+                      height={work.height ?? PHOTO_SIZE.height}
+                      className={FRAME}
+                    />
                   </motion.button>
                 </li>
               );
             })}
       </ul>
 
-      {collapsed && (
-        <Button variant="ghost" onClick={() => setExpanded(true)} className="mt-6 w-full">
-          {ui.works.showAll}
-          <span className="tabular-nums text-concrete">{works.length}</span>
+      {works.length > LIMIT && (
+        <Button
+          variant="ghost"
+          aria-expanded={expanded}
+          aria-controls="works-grid"
+          onClick={toggleWorks}
+          className="mt-6 w-full"
+        >
+          {expanded ? ui.works.collapse : ui.works.showAll}
+          {!expanded && <span className="tabular-nums text-concrete">{works.length}</span>}
         </Button>
       )}
 
@@ -107,24 +155,33 @@ export default function Works() {
         </Reveal>
       )}
 
-      {gl.active && (
-        <ErrorBoundary>
-          <Suspense fallback={null}>
-            {/* Only the works shown: a plane mounted before its frame exists never hides that photo later. */}
-            <WorksGL works={shown} frames={gl.frames} running={gl.near} onLost={gl.disable} />
-          </Suspense>
-        </ErrorBoundary>
-      )}
-
       {/* Portaled so transformed ancestors never become the lightbox's containing block. */}
       {createPortal(
-        <AnimatePresence>
+        <AnimatePresence onExitComplete={afterLightbox}>
           {openIndex !== null && (
-            <Lightbox works={works} index={openIndex} onIndexChange={setOpenIndex} onClose={close} />
+            <Lightbox works={works} index={openIndex} onIndexChange={setOpenIndex} onClose={close} onProfile={toProfile} opener={opener.current} />
           )}
         </AnimatePresence>,
         document.body,
       )}
-    </Section>
+    </>
+  );
+
+  if (!corridor) {
+    return (
+      <Section id="works">
+        {title}
+        {rest}
+      </Section>
+    );
+  }
+
+  // Section's band, without its padded box: the corridor spans the whole screen.
+  return (
+    <section id="works" className="band relative scroll-mt-header pb-20 md:pb-28">
+      <div aria-hidden="true" className="band-bg" />
+      <Corridor works={works.slice(0, LIMIT)} title={title} onOpen={open} onGrid={works.length > LIMIT ? toGrid : null} />
+      <div className="mx-auto max-w-6xl pl-[var(--content-left)] pr-[var(--content-gutter)]">{rest}</div>
+    </section>
   );
 }

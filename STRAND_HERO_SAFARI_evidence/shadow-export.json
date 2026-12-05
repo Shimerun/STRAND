@@ -1,0 +1,86 @@
+{
+  "automated": true,
+  "engine": "27.2",
+  "assets": [
+    "/STRAND/hero-stages-shadow/assets/index-iJSXUxNu.js",
+    "/STRAND/hero-stages-shadow/assets/index-sOpjjQQX.css"
+  ],
+  "stages": [
+    [
+      "model-animation",
+      1666,
+      0
+    ],
+    [
+      "model-bounds",
+      1666,
+      1
+    ],
+    [
+      "studio-precompile",
+      1691,
+      20
+    ],
+    [
+      "studio-bake",
+      1876,
+      22
+    ],
+    [
+      "shadow-compile-submit",
+      1910,
+      2
+    ],
+    [
+      "model-compile-submit",
+      1940,
+      8
+    ],
+    [
+      "model-uniforms",
+      2034,
+      0
+    ],
+    [
+      "model-uniforms",
+      2049,
+      0
+    ],
+    [
+      "model-uniforms",
+      2064,
+      1
+    ],
+    [
+      "model-uniforms",
+      2080,
+      0
+    ],
+    [
+      "model-uniforms",
+      2098,
+      1
+    ],
+    [
+      "model-uniforms",
+      2111,
+      1
+    ],
+    [
+      "model-draw-1",
+      2210,
+      16
+    ],
+    [
+      "model-draw-2",
+      2440,
+      1
+    ]
+  ],
+  "frames": 92,
+  "filename": "strand-hero-stages.json",
+  "normalAsset": "/STRAND/hero-shadow/assets/index-DI22LW7O.js",
+  "normalReady": true,
+  "normalDiagnostics": false,
+  "errors": []
+}

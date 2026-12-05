@@ -20,13 +20,38 @@ export const site = {
   booking: {
     daysAhead: 30, slotMinutes: 60, minLeadMinutes: 60, // must match DAYS_AHEAD, SLOT_MIN, MIN_LEAD_MIN in Code.gs
     maxBlocks: 4, // longest visit in slots; must match MAX_BLOCKS in integrations/google-sheets/Code.gs
+    // The shop's EasyWeek booking (straight to it, not the shop's page there): every "book" button opens it while
+    // the site's form is off (no web app). null: those buttons call instead.
+    externalUrl: "https://booking.easyweek.com.ua/strand?lang=uk-UA&theme=custom",
+    // The same with the barber already chosen: {id} takes team[].easyweekId (their id in EasyWeek's team list).
+    externalBarberUrl: "https://booking.easyweek.com.ua/strand/team/303068/{id}?lang=uk-UA&theme=custom",
+    // Barber and service chosen, only the time is left: {service} takes externalServices[barber][serviceId].
+    externalServiceUrl: "https://booking.easyweek.com.ua/strand/team/303068/{id}/{service}?lang=uk-UA&theme=custom",
+    // A service the same for every barber who does it (one id shared by all of them): EasyWeek asks for the barber.
+    externalAnyBarberUrl: "https://booking.easyweek.com.ua/strand/303068/{service}?lang=uk-UA&theme=custom",
+    // EasyWeek's id of each barber's own variant of a service, read from the public booking widget on 2026-11-26
+    // (names, prices and lengths checked there). A pair not listed opens the barber's page, where the visitor picks
+    // the service: Люба's "Коротка стрижка під насадку" is "Стрижка машинкою" there, at another price.
+    externalServices: {
+      "oleh-dok": { haircut: 961628, scissors: 967112, clipper: 961634, beard: 961631, kids: 961643, "gray-head": 961640, "gray-beard": 961700, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
+      "liubov-zainchkovska": { haircut: 961325, scissors: 961484, beard: 961490, kids: 961502, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
+      "liliia-pavlenko": { haircut: 994714, clipper: 994717, beard: 994720, kids: 994723, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
+      "daryna-badio": { haircut: 995008, clipper: 995014, beard: 995017, kids: 995020, "gray-head": 961640, "gray-beard": 961700, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
+      "roman-mykhailovskyi": { haircut: 1058261, clipper: 1058267, beard: 1058264, kids: 1058270 },
+      "dmytro-puhach": { haircut: 1058261, clipper: 1058267, beard: 1058264, kids: 1058270, "scalp-care": 1012288, "scalp-peeling": 961505 }
+    },
     // Services offered as extras to the main one in the booking form (ids from `services`, in display order).
     addons: ["scalp-peeling", "face-care", "gray-beard", "gray-head", "kids", "beard"]
   },
   social: { instagram: "https://www.instagram.com/strand_barbershop/" },
   images: {
-    hero: "/images/hero.webp", // TODO: 680px wide now; a 1600px-wide photo (<= ~200 KB) looks sharp on desktop
-    about: "/images/about.webp",
+    hero: "/images/strand/hero-desktop.webp",
+    heroEnd: "/images/strand/hero-end.webp",
+    heroMobile: "/images/strand/hero-mobile.webp",
+    heroVideo: "/images/strand/hero.mp4",
+    about: "/images/strand/interior.webp",
+    aboutTools: "/images/strand/tools.webp",
+    facade: "/images/strand/facade.webp",
     logo: null, // the Montserrat text wordmark (Logo.jsx); an image path here would replace it
     og: "/images/og.jpg", // 1200x630 link-preview card: logo, tagline, address over the hero photo
     // Booking form thumbnails by service id: per barber slug and/or `all`.
@@ -61,6 +86,7 @@ export const site = {
     },
     // Barber portraits by slug, 4:5. Only the ones that exist: a barber without one shows initials, no request.
     team: { "oleh-dok": "/images/team/oleh-dok.jpg" },
+    teamThumbs: { "oleh-dok": { src: "/images/team/oleh-dok-768.webp", width: 768, fullWidth: 1440 } },
     favicon: "/images/favicon.webp" // LOGO.webp at 192px
   },
   seo: {
@@ -100,12 +126,12 @@ export const site = {
       prices: { "oleh-dok": 150, "liubov-zainchkovska": 150, "liliia-pavlenko": 150, "daryna-badio": 150 } }
   ],
   team: [
-    { slug: "oleh-dok", name: "Олег Док", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/olegdok_/" },
-    { slug: "liubov-zainchkovska", name: "Люба Зайнчковська", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/luybka_barber/" },
-    { slug: "liliia-pavlenko", name: "Лілія Павленко", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/pavlenko_lilya_/" },
-    { slug: "daryna-badio", name: "Дарина Бадьо", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/darina.bado/" },
-    { slug: "roman-mykhailovskyi", name: "Роман Михайловський", role: "Молодший барбер", rating: null, instagram: "https://www.instagram.com/rmn_mkhlvski/" },
-    { slug: "dmytro-puhach", name: "Дмитро Пугач", role: "Молодший барбер", rating: null, instagram: "https://www.instagram.com/puhach.dm/" }
+    { slug: "oleh-dok", name: "Олег Док", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/olegdok_/", easyweekId: 319634 },
+    { slug: "liubov-zainchkovska", name: "Люба Зайнчковська", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/luybka_barber/", easyweekId: 319649 },
+    { slug: "liliia-pavlenko", name: "Лілія Павленко", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/pavlenko_lilya_/", easyweekId: 329977 },
+    { slug: "daryna-badio", name: "Дарина Бадьо", role: "Барбер", rating: 5.0, instagram: "https://www.instagram.com/darina.bado/", easyweekId: 330004 },
+    { slug: "roman-mykhailovskyi", name: "Роман Михайловський", role: "Молодший барбер", rating: null, instagram: "https://www.instagram.com/rmn_mkhlvski/", easyweekId: 346199 },
+    { slug: "dmytro-puhach", name: "Дмитро Пугач", role: "Молодший барбер", rating: null, instagram: "https://www.instagram.com/puhach.dm/", easyweekId: 349136 }
   ],
   // width / height: the photo's own size, so the masonry keeps its place before the photo loads.
   // New photos: WebP, at most 1200 px wide (a phone at 3x fills the lightbox with that), about 100-250 KB.
@@ -142,29 +168,49 @@ export const site = {
   ui: {
     nav: [
       { id: "about", label: "Про нас" },
-      { id: "team", label: "Команда" },
       { id: "services", label: "Послуги" },
+      { id: "team", label: "Команда" },
       { id: "works", label: "Роботи" },
       { id: "reviews", label: "Відгуки" },
       { id: "contacts", label: "Контакти" }
     ],
     cta: {
-      book: "Записатись",
+      book: "Записатись онлайн",
+      bookByPhone: "Запис за телефоном", // the main action while the online form is off (no booking endpoint)
+      bookAgain: "Оформити ще один запис",
+      services: "Послуги та ціни",
       call: "Подзвонити",
       route: "Маршрут",
+      openMap: "Відкрити на карті",
+      skip: "Перейти до вмісту",
+      skipIntro: "Пропустити анімацію", // jumps past the hero's cut and flight to the section under it
       bookWithBarber: "Записатись до майстра",
+      newTab: "відкриється EasyWeek у новій вкладці", // screen readers only, after a book button's label
+      // What is still to choose once EasyWeek opens (booking.js externalChoiceFor), shown beside price-row links.
+      handoff: {
+        time: "У EasyWeek майстер і послуга вже обрані — залишиться вибрати час.",
+        barber: "У EasyWeek послуга вже обрана — залишиться вибрати майстра й час.",
+        service: "У EasyWeek майстер уже обраний — залишиться вибрати послугу й час.",
+        all: "У EasyWeek оберете майстра, послугу й час."
+      },
       moreWorks: "Більше робіт в Instagram",
       menu: "Меню",
       close: "Закрити"
     },
-    status: { open: "Зараз відчинено", closed: "Зараз зачинено" },
-    hero: { subline: "Барбершоп у Житомирі" }, // component appends " · " + site.addressShort
-    alt: { hero: "Барбершоп Strand у Житомирі", about: "Майстер Strand за роботою" }, // barber photos use the barber's name
+    status: { open: "Відчинено до {time}", reopens: "Зачинено · з {time}", closed: "Зараз зачинено" }, // {time}: HH:MM from `hours`
+    hero: { subline: "Барбершоп у Житомирі", playVideo: "Відтворити відео", pauseVideo: "Призупинити відео" },
+    alt: {
+      hero: "Барбершоп Strand у Житомирі",
+      about: "Зал Strand із барберськими кріслами",
+      aboutTools: "Машинки та інструменти на робочому місці барбера",
+      facade: "Фасад барбершопу з вивіскою STRAND",
+    },
     sections: { about: "Про нас", services: "Послуги", team: "Команда", works: "Роботи", reviews: "Відгуки", contacts: "Контакти" },
-    services: { more: "Догляд і колір", priceNote: "Ціна залежить від майстра", from: "від", duration: "Тривалість", price: "Ціна" },
+    amenities: "Зручності барбершопу",
+    services: { main: "Стрижки та борода", more: "Догляд і колір", priceNote: "Ціна залежить від майстра", from: "від" },
     units: { min: "хв", hour: "год", currency: "₴" },
-    team: { prices: "Ціни майстра", rating: "Рейтинг", profile: "Профіль майстра", works: "Роботи майстра" },
-    works: { prev: "Попереднє фото", next: "Наступне фото", showAll: "Показати всі роботи" },
+    team: { instagram: "Instagram", instagramProfile: "Переглянути Instagram", serviceExamples: "Приклади послуг", prices: "Ціни майстра", rating: "Рейтинг", profile: "Профіль майстра", works: "Роботи майстра" },
+    works: { author: "Майстер", openPhoto: "Відкрити фото", prev: "Попереднє фото", next: "Наступне фото", showAll: "Показати всі роботи", collapse: "Згорнути роботи", toGrid: "До сітки" },
     brand: { sub: "Barbershop" },
     reviews: {
       count: ["відгук", "відгуки", "відгуків"],
@@ -202,6 +248,8 @@ export const site = {
       sending: "Надсилаємо…",
       consent: "Натискаючи «Записатись», ви погоджуєтесь на обробку персональних даних для запису.",
       serviceReset: "Цей майстер не виконує обрану послугу — оберіть іншу.",
+      change: "Змінити", // shows every barber again when one came chosen (a price row, a profile)
+      notOffered: "Не виконує цю послугу",
       errors: {
         nameRequired: "Вкажіть ім'я",
         nameShort: "Ім'я має містити щонайменше 2 літери",
@@ -217,11 +265,14 @@ export const site = {
         pickService: "Оберіть майстра та послугу, щоб побачити вільний час",
         none: "На цей день вільного часу немає — оберіть іншу дату або майстра.",
         taken: "Цей час уже недоступний. Список оновлено — оберіть інший.",
-        loadFailed: "Не вдалося перевірити вільний час. Ви можете надіслати заявку — ми підтвердимо її по телефону."
+        loadFailed: "Не вдалося завантажити вільний час, тож обрати його поки не можна. Спробуйте ще раз або зателефонуйте — запишемо вас по телефону:",
+        stale: "Не вдалося оновити список. Показуємо вільний час з останньої перевірки — перед записом перевіримо його ще раз.",
+        retry: "Перевірити ще раз"
       },
-      success: "Дякуємо! Час за вами — ми зателефонуємо, щоб підтвердити запис",
+      success: "Заявку отримано. Зателефонуємо для підтвердження",
       errorText: "Не вдалося надіслати заявку. Зателефонуйте нам:",
-      unavailable: "Онлайн-запис тимчасово не працює. Зателефонуйте — запишемо вас на зручний час."
+      unavailable: "Онлайн-запис тимчасово не працює. Зателефонуйте — запишемо вас на зручний час.",
+      external: "Онлайн-запис працює через нашу сторінку в EasyWeek: там видно вільний час кожного майстра."
     }
   }
 };

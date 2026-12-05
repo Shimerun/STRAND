@@ -1,0 +1,55 @@
+{
+  "heading": 1,
+  "about": "Про насПро нас",
+  "local": [
+    [
+      "/STRAND/",
+      200
+    ],
+    [
+      "/STRAND/fonts/montserrat-cyrillic-wght-normal.woff2",
+      200
+    ],
+    [
+      "/STRAND/images/hero.webp",
+      200
+    ],
+    [
+      "/STRAND/assets/rolldown-runtime-XKyaHtl9.js",
+      200
+    ],
+    [
+      "/STRAND/assets/index-B6D2R232.css",
+      200
+    ],
+    [
+      "/STRAND/fonts/montserrat-latin-wght-normal.woff2",
+      200
+    ],
+    [
+      "/STRAND/assets/index-CYiDXoLH.js",
+      200
+    ],
+    [
+      "/STRAND/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+      200
+    ],
+    [
+      "/STRAND/images/about.webp",
+      200
+    ],
+    [
+      "/STRAND/images/favicon.webp",
+      200
+    ],
+    [
+      "/STRAND/robots.txt",
+      200
+    ],
+    [
+      "/STRAND/sitemap.xml",
+      200
+    ]
+  ],
+  "errors": []
+}

@@ -1,0 +1,42 @@
+
+> strand-barbershop@0.0.0 test
+> node --test
+
+✔ next opening: today before it opens, else the next day with hours (1.1866ms)
+✔ every barber opens their own EasyWeek booking page (0.4362ms)
+✔ phone numbers in the usual Ukrainian spellings normalise to +380XXXXXXXXX (0.5725ms)
+✔ phone rule: empty, short and valid numbers (0.3688ms)
+✔ free times: lead time, closing time and the barber's own visits (1.5968ms)
+✔ booking dates start tomorrow once today has no slot left (2.0999ms)
+✔ the request carries ids only; the ticket keeps its own copy (0.4596ms)
+✔ a barber price row opens EasyWeek with that barber and that service (1.6605ms)
+✔ a pair without a checked EasyWeek id falls back to the barber page (0.2794ms)
+✔ a service with one id for every barber opens EasyWeek on it, the barber still to choose (0.2281ms)
+✔ a service whose id differs per barber, or nothing chosen, opens the general page (0.9521ms)
+✔ every EasyWeek service id belongs to a service the barber offers on the site (0.4312ms)
+✔ a valid booking is written with names and length worked out on the server (29.8156ms)
+✔ text that would run as a formula is stored as plain text (1.9688ms)
+✔ services, add-ons and barbers the site does not offer are rejected (10.7494ms)
+✔ names, phones, dates and times are checked (6.8876ms)
+✔ an overlapping booking is refused, the same booking sent twice is written once (3.0433ms)
+✔ a cancelled booking frees its time (1.6411ms)
+✔ bookings typed in by hand ("18.11.2026", "9:00") still take their time (2.0356ms)
+✔ reading busy slots does not create the bookings sheet (1.6696ms)
+✔ the price sheet decides who does what, like applyPrices on the site (7.1405ms)
+✔ the honeypot answers ok and writes nothing (1.053ms)
+✔ slot length, booking window, lead time and visit length match site.booking (1.5886ms)
+✔ opening hours match site.hours on every day (0.8671ms)
+✔ barbers, services, durations and starting prices match site.team and site.services (0.6446ms)
+✔ the hero cut moves on without jumps: pivot, cut end and blade pressure (41.142ms)
+✔ the flight through the cut lands the next section at rest, rising at the pace of the scroll (0.5687ms)
+✔ the corridor walks on at every scroll step, slower at each work, and puts each in focus (6.4233ms)
+✔ an untouched hero eases to rest and stops drawing, then wakes without a jump (8.5324ms)
+✔ on its way from the cut to the track the pair is hidden while it crosses the page (2.4341ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 702.598

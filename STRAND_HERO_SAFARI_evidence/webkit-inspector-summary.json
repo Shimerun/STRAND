@@ -1,0 +1,376 @@
+{
+  "version": "27.2",
+  "renderer": [
+    "Apple Inc.",
+    "Apple GPU"
+  ],
+  "errors": [
+    "DOM.enable: Protocol error (DOM.enable): 'DOM.enable' was not found"
+  ],
+  "steps": [
+    {
+      "pass": 0,
+      "bin": 0,
+      "stamp": [
+        991,
+        1631
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 1,
+      "stamp": [
+        1638,
+        2443
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 2,
+      "stamp": [
+        2579,
+        3244
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 3,
+      "stamp": [
+        3367,
+        4079
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 4,
+      "stamp": [
+        4207,
+        4805
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 5,
+      "stamp": [
+        4979,
+        5542
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 6,
+      "stamp": [
+        5659,
+        6344
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 7,
+      "stamp": [
+        6464,
+        7083
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 8,
+      "stamp": [
+        7161,
+        7725
+      ]
+    },
+    {
+      "pass": 0,
+      "bin": 9,
+      "stamp": [
+        7729,
+        8393
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 0,
+      "stamp": [
+        8714,
+        9386
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 1,
+      "stamp": [
+        9494,
+        10120
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 2,
+      "stamp": [
+        10237,
+        10919
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 3,
+      "stamp": [
+        11042,
+        11765
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 4,
+      "stamp": [
+        11889,
+        12427
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 5,
+      "stamp": [
+        12558,
+        13243
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 6,
+      "stamp": [
+        13366,
+        14046
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 7,
+      "stamp": [
+        14157,
+        14749
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 8,
+      "stamp": [
+        14829,
+        15446
+      ]
+    },
+    {
+      "pass": 1,
+      "bin": 9,
+      "stamp": [
+        15450,
+        16079
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "pass": 0,
+      "bin": 0,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 1,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 2,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 3,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 4,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 5,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 6,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 7,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 8,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 0,
+      "bin": 9,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 0,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 1,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 2,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 3,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 4,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 5,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 6,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 7,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 8,
+      "count": 0,
+      "totalBytes": 0
+    },
+    {
+      "pass": 1,
+      "bin": 9,
+      "count": 0,
+      "totalBytes": 0
+    }
+  ],
+  "names": {
+    "ScheduleStyleRecalculation": {
+      "n": 261,
+      "ms": 0
+    },
+    "RecalculateStyles": {
+      "n": 270,
+      "ms": 161.07702255249023
+    },
+    "EvaluateScript": {
+      "n": 6,
+      "ms": 23.072004318237305
+    },
+    "InvalidateLayout": {
+      "n": 4191,
+      "ms": 0
+    },
+    "RequestAnimationFrame": {
+      "n": 479,
+      "ms": 0
+    },
+    "ScheduleLayout": {
+      "n": 341,
+      "ms": 0
+    },
+    "Layout": {
+      "n": 326,
+      "ms": 192.8102970123291
+    },
+    "FireAnimationFrame": {
+      "n": 473,
+      "ms": 384.6292495727539
+    },
+    "FunctionCall": {
+      "n": 1126,
+      "ms": 713.8803005218506
+    },
+    "FirstContentfulPaint": {
+      "n": 1,
+      "ms": 0
+    },
+    "Paint": {
+      "n": 117,
+      "ms": 7682.055234909058
+    },
+    "EventDispatch": {
+      "n": 671,
+      "ms": 284.44886207580566
+    },
+    "Composite": {
+      "n": 132,
+      "ms": 15159.242391586304
+    },
+    "LargestContentfulPaint": {
+      "n": 3,
+      "ms": 0
+    },
+    "ObserverCallback": {
+      "n": 26,
+      "ms": 7.048606872558594
+    },
+    "TimerInstall": {
+      "n": 137,
+      "ms": 0
+    },
+    "TimerFire": {
+      "n": 62,
+      "ms": 84.26403999328613
+    },
+    "TimeStamp": {
+      "n": 20,
+      "ms": 0
+    },
+    "TimerRemove": {
+      "n": 90,
+      "ms": 0
+    },
+    "CancelAnimationFrame": {
+      "n": 3,
+      "ms": 0
+    }
+  }
+}

@@ -1,7 +1,7 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
 
 // Missing or broken files render `fallback`, or a dark placeholder of the same size, never a broken icon.
-export default function Img({ src, alt = '', width, height, priority = false, fallback = null, className = '', ...rest }) {
+export default function Img({ src, alt = '', width, height, priority = false, checkEarlyFailure = false, fallback = null, className = '', ...rest }) {
   const [failedSrc, setFailedSrc] = useState(null);
 
   if (!src || failedSrc === src) {
@@ -26,6 +26,9 @@ export default function Img({ src, alt = '', width, height, priority = false, fa
       loading={priority ? 'eager' : 'lazy'}
       fetchpriority={priority ? 'high' : undefined}
       decoding="async"
+      ref={checkEarlyFailure ? (image) => {
+        if (image?.complete && !image.naturalWidth) setFailedSrc(src);
+      } : undefined}
       onError={() => setFailedSrc(src)}
       className={className}
       {...rest}

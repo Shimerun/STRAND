@@ -1,17 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
-import { motion, useReducedMotion, useSpring } from 'framer-motion';
+import React, { useEffect, useRef, useState } from 'react';
+import { motion, useSpring } from 'framer-motion';
 import { hoverLift, tapPress } from '../lib/motion.js';
 import { hasMouse } from '../lib/scroll.js';
 import { track } from '../lib/track.js';
-
-const BASE =
-  'inline-flex min-h-12 items-center justify-center gap-2 rounded px-6 py-3 text-sm font-bold uppercase tracking-heading transition-colors duration-300';
-
-const VARIANTS = {
-  primary: 'bg-text text-bg hover:bg-accent',
-  ghost: 'border border-line text-text hover:border-accent',
-  link: 'group !px-0 text-text hover:text-accent',
-};
+import { usePrefersReducedMotion } from '../lib/useMediaQuery.js';
+import { buttonStyle } from './buttonStyle.js';
 
 // Primary buttons lean towards a mouse that comes within `reach` px of their edge.
 const MAGNET = { reach: 70, pull: 0.25, max: 10, spring: { stiffness: 220, damping: 18, mass: 0.4 } };
@@ -48,13 +41,14 @@ export default function Button({
   type = 'button',
   track: trackEvent,
   onClick,
+  magnetic: magnetOn = true, // false in forms: a button that moves under the pointer is harder to hit
   className = '',
   children,
   ...rest
 }) {
-  const reduce = useReducedMotion();
+  const reduce = usePrefersReducedMotion();
   const [mouse] = useState(hasMouse);
-  const magnetic = variant === 'primary' && mouse && !reduce;
+  const magnetic = magnetOn && variant === 'primary' && mouse && !reduce;
   const magnet = useMagnet(magnetic);
   const Comp = href ? motion.a : motion.button;
 
@@ -76,7 +70,7 @@ export default function Button({
       whileHover={reduce || magnetic ? undefined : hoverLift}
       whileTap={reduce ? undefined : tapPress}
       onClick={handleClick}
-      className={`${BASE} ${VARIANTS[variant]} ${className}`}
+      className={buttonStyle(variant, className)}
       {...rest}
     >
       {children}

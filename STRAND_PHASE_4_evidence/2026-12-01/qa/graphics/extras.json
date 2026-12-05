@@ -1,0 +1,99 @@
+{
+  "portrait and tablet baseline": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mouse": false,
+      "portrait": "oleh-dok-768.webp",
+      "model": [
+        [
+          "scissors-mobile.glb",
+          127576
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1180,
+        820
+      ],
+      "mouse": false,
+      "portrait": "oleh-dok.jpg",
+      "model": [
+        [
+          "scissors-mobile.glb",
+          127576
+        ]
+      ]
+    }
+  ],
+  "desktop interaction baseline": {
+    "hash": "#services",
+    "active": "services",
+    "top": 72,
+    "lenis": true,
+    "cursor": true,
+    "overflow": "hidden",
+    "restored": true
+  },
+  "portrait and tablet verified": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mouse": false,
+      "portrait": "oleh-dok-768.webp",
+      "model": [
+        [
+          "scissors-mobile.glb",
+          127576
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1180,
+        820
+      ],
+      "mouse": false,
+      "portrait": "oleh-dok.jpg",
+      "model": [
+        [
+          "scissors-mobile.glb",
+          127576
+        ]
+      ]
+    }
+  ],
+  "desktop interaction verified": {
+    "hash": "#services",
+    "active": "services",
+    "top": 72,
+    "lenis": true,
+    "cursor": true,
+    "overflow": "hidden",
+    "restored": true
+  },
+  "touch horizontal and hold": {
+    "teamScroll": [
+      0,
+      254
+    ],
+    "lightboxSlide": [
+      "7 / 15",
+      "8 / 15"
+    ],
+    "menuDuringHold": 0,
+    "menuAfterRelease": 1
+  },
+  "no WebGL2": {
+    "canvas": 0,
+    "svg": 1,
+    "imports": 0,
+    "heading": "Кожне пасмо має значення",
+    "errors": []
+  }
+}

@@ -1,0 +1,3361 @@
+{
+  "wifi-baseline": {
+    "cold": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              900,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              69.29999999701977,
+              157
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              900
+            ],
+            [
+              "first-contentful-paint",
+              900
+            ]
+          ]
+        },
+        "nav": 2.3999999910593033,
+        "htmlTransfer": 1487,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128,
+            23828,
+            14,
+            8,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256,
+            37956,
+            15,
+            10,
+            "link"
+          ],
+          [
+            "/assets/index-SDW-cLEh.js",
+            154855,
+            154555,
+            15,
+            12,
+            "script"
+          ],
+          [
+            "/assets/index-BHcT_fQ6.css",
+            9934,
+            9634,
+            15,
+            10,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            55794,
+            55494,
+            15,
+            13,
+            "link"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            729,
+            429,
+            15,
+            10,
+            "other"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668,
+            26368,
+            179,
+            50,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            36982,
+            36682,
+            262,
+            2,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            4514,
+            4214,
+            271,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            189826,
+            189526,
+            929,
+            3,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-CPPkSJtT.js",
+            43847,
+            43547,
+            960,
+            2,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BVWqQ0YF.js",
+            25632,
+            25332,
+            970,
+            2,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876,
+            127576,
+            979,
+            2,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          900,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 2.3999999910593033,
+        "fcp": 900,
+        "transferred": 740528,
+        "js": 414889,
+        "longTasks": 1,
+        "maxTask": 157,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88005.130056,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 7,
+        "Frames": 6,
+        "JSEventListeners": 761,
+        "LayoutObjects": 1011,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1642,
+        "Resources": 31,
+        "ContextLifecycleStateObservers": 44,
+        "V8PerContextDatas": 5,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 7,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 2,
+        "ArrayBufferContents": 103,
+        "LayoutCount": 27,
+        "RecalcStyleCount": 508,
+        "LayoutDuration": 0.127699,
+        "RecalcStyleDuration": 0.089069,
+        "DevToolsCommandDuration": 0.015731,
+        "ScriptDuration": 0.492672,
+        "V8CompileDuration": 0.000182,
+        "TaskDuration": 1.143783,
+        "TaskOtherDuration": 0.41843,
+        "ThreadTime": 1.085588,
+        "ProcessTime": 1.746849,
+        "JSHeapUsedSize": 18129944,
+        "JSHeapTotalSize": 23662592,
+        "FirstMeaningfulPaint": 88000.026376,
+        "DomContentLoaded": 87999.194365,
+        "NavigationStart": 87999.128405
+      }
+    },
+    "warm": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              128,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              56
+            ],
+            [
+              "first-contentful-paint",
+              128
+            ]
+          ]
+        },
+        "nav": 1.7999999970197678,
+        "htmlTransfer": 1487,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0,
+            23828,
+            29,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0,
+            37956,
+            29,
+            0,
+            "link"
+          ],
+          [
+            "/assets/index-SDW-cLEh.js",
+            0,
+            154555,
+            29,
+            0,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            0,
+            429,
+            29,
+            0,
+            "other"
+          ],
+          [
+            "/assets/index-BHcT_fQ6.css",
+            0,
+            9634,
+            29,
+            0,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            0,
+            55494,
+            29,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0,
+            26368,
+            35,
+            0,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            0,
+            36682,
+            49,
+            0,
+            "img"
+          ],
+          [
+            "/images/team/oleh-dok.jpg",
+            109446,
+            109146,
+            55,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/work-03.webp",
+            16866,
+            16566,
+            55,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/work-07.webp",
+            12532,
+            12232,
+            55,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/work-09.webp",
+            8944,
+            8644,
+            56,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/work-11.webp",
+            12454,
+            12154,
+            56,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/work-13.webp",
+            11426,
+            11126,
+            56,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-01.webp",
+            30006,
+            29706,
+            57,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-02.webp",
+            46430,
+            46130,
+            57,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-04.webp",
+            32514,
+            32214,
+            57,
+            4,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            0,
+            4214,
+            111,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            0,
+            189526,
+            144,
+            0,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-CPPkSJtT.js",
+            0,
+            43547,
+            168,
+            0,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BVWqQ0YF.js",
+            0,
+            25332,
+            172,
+            0,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0,
+            127576,
+            174,
+            1,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          128,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 1.7999999970197678,
+        "fcp": 128,
+        "transferred": 282105,
+        "js": 0,
+        "longTasks": 0,
+        "maxTask": 0,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0
+          ],
+          [
+            "/images/team/oleh-dok.jpg",
+            109446
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88011.148724,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 4,
+        "Frames": 4,
+        "JSEventListeners": 751,
+        "LayoutObjects": 1004,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 3214,
+        "Resources": 35,
+        "ContextLifecycleStateObservers": 74,
+        "V8PerContextDatas": 3,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 4,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 3,
+        "ArrayBufferContents": 185,
+        "LayoutCount": 25,
+        "RecalcStyleCount": 586,
+        "LayoutDuration": 0.011622,
+        "RecalcStyleDuration": 0.098926,
+        "DevToolsCommandDuration": 0.013432,
+        "ScriptDuration": 0.370388,
+        "V8CompileDuration": 0.000025,
+        "TaskDuration": 0.989689,
+        "TaskOtherDuration": 0.495296,
+        "ThreadTime": 0.930508,
+        "ProcessTime": 3.384512,
+        "JSHeapUsedSize": 12013828,
+        "JSHeapTotalSize": 34217984,
+        "FirstMeaningfulPaint": 88005.260164,
+        "DomContentLoaded": 88005.170674,
+        "NavigationStart": 88005.136046
+      }
+    },
+    "gestures": {
+      "p95": 18.699999999999818,
+      "frames": 285,
+      "maxEvent": 48,
+      "events": [
+        [
+          "pointerdown",
+          48,
+          1123
+        ],
+        [
+          "pointerup",
+          48,
+          1123
+        ],
+        [
+          "click",
+          48,
+          1123
+        ],
+        [
+          "keydown",
+          40,
+          1130
+        ],
+        [
+          "keyup",
+          32,
+          1130
+        ]
+      ],
+      "y": 481
+    },
+    "scroll": {
+      "LayoutCount": 58,
+      "RecalcStyleCount": 504,
+      "LayoutDuration": 0.015759,
+      "ScriptDuration": 0.27987999999999996,
+      "TaskDuration": 0.834084,
+      "JSHeapUsedSize": 1205000,
+      "Nodes": 5
+    }
+  },
+  "wifi-final": {
+    "cold": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              232,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              60.8999999910593,
+              132
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              72
+            ],
+            [
+              "first-contentful-paint",
+              232
+            ]
+          ]
+        },
+        "nav": 2.199999988079071,
+        "htmlTransfer": 1488,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128,
+            23828,
+            12,
+            7,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256,
+            37956,
+            12,
+            11,
+            "link"
+          ],
+          [
+            "/assets/index-CJz4DNzq.js",
+            147819,
+            147519,
+            12,
+            12,
+            "script"
+          ],
+          [
+            "/assets/index-Cz6L6h8q.css",
+            10373,
+            10073,
+            12,
+            10,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            55794,
+            55494,
+            12,
+            12,
+            "link"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            729,
+            429,
+            12,
+            10,
+            "other"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668,
+            26368,
+            148,
+            47,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            36982,
+            36682,
+            204,
+            1,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            4514,
+            4214,
+            232,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            189826,
+            189526,
+            281,
+            4,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-Cw05z9a7.js",
+            43848,
+            43548,
+            307,
+            2,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BKWByxkT.js",
+            25631,
+            25331,
+            316,
+            1,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876,
+            127576,
+            326,
+            2,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          232,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 2.199999988079071,
+        "fcp": 232,
+        "transferred": 733932,
+        "js": 407853,
+        "longTasks": 1,
+        "maxTask": 132,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88021.327407,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 7,
+        "Frames": 6,
+        "JSEventListeners": 765,
+        "LayoutObjects": 1032,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1710,
+        "Resources": 31,
+        "ContextLifecycleStateObservers": 44,
+        "V8PerContextDatas": 5,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 7,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 2,
+        "ArrayBufferContents": 103,
+        "LayoutCount": 40,
+        "RecalcStyleCount": 602,
+        "LayoutDuration": 0.096626,
+        "RecalcStyleDuration": 0.109313,
+        "DevToolsCommandDuration": 0.01548,
+        "ScriptDuration": 0.492687,
+        "V8CompileDuration": 0.000095,
+        "TaskDuration": 1.183354,
+        "TaskOtherDuration": 0.469153,
+        "ThreadTime": 1.15507,
+        "ProcessTime": 1.951734,
+        "JSHeapUsedSize": 19104384,
+        "JSHeapTotalSize": 24711168,
+        "FirstMeaningfulPaint": 88015.556871,
+        "DomContentLoaded": 88015.384492,
+        "NavigationStart": 88015.325404
+      }
+    },
+    "warm": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              140,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              38.6000000089407,
+              52
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              56
+            ],
+            [
+              "first-contentful-paint",
+              140
+            ]
+          ]
+        },
+        "nav": 1.2999999970197678,
+        "htmlTransfer": 1488,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0,
+            23828,
+            30,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0,
+            37956,
+            30,
+            0,
+            "link"
+          ],
+          [
+            "/assets/index-CJz4DNzq.js",
+            0,
+            147519,
+            30,
+            0,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            0,
+            429,
+            30,
+            0,
+            "other"
+          ],
+          [
+            "/assets/index-Cz6L6h8q.css",
+            0,
+            10073,
+            30,
+            0,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            0,
+            55494,
+            30,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0,
+            26368,
+            36,
+            0,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            0,
+            36682,
+            49,
+            0,
+            "img"
+          ],
+          [
+            "/images/works/work-03.webp",
+            16866,
+            16566,
+            56,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/work-07.webp",
+            12532,
+            12232,
+            56,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/work-09.webp",
+            8944,
+            8644,
+            57,
+            3,
+            "img"
+          ],
+          [
+            "/images/works/work-11.webp",
+            12454,
+            12154,
+            57,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/work-13.webp",
+            11426,
+            11126,
+            57,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-01.webp",
+            30006,
+            29706,
+            58,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-02.webp",
+            46430,
+            46130,
+            58,
+            4,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-04.webp",
+            32514,
+            32214,
+            59,
+            4,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            0,
+            4214,
+            121,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            0,
+            189526,
+            151,
+            0,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-Cw05z9a7.js",
+            0,
+            43548,
+            184,
+            0,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BKWByxkT.js",
+            0,
+            25331,
+            189,
+            0,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0,
+            127576,
+            194,
+            1,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          140,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 1.2999999970197678,
+        "fcp": 140,
+        "transferred": 172660,
+        "js": 0,
+        "longTasks": 1,
+        "maxTask": 52,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88027.343907,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 4,
+        "Frames": 4,
+        "JSEventListeners": 758,
+        "LayoutObjects": 1025,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 3317,
+        "Resources": 42,
+        "ContextLifecycleStateObservers": 74,
+        "V8PerContextDatas": 3,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 4,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 3,
+        "ArrayBufferContents": 203,
+        "LayoutCount": 41,
+        "RecalcStyleCount": 669,
+        "LayoutDuration": 0.016221,
+        "RecalcStyleDuration": 0.112646,
+        "DevToolsCommandDuration": 0.012431,
+        "ScriptDuration": 0.390153,
+        "V8CompileDuration": 0.000039,
+        "TaskDuration": 1.076651,
+        "TaskOtherDuration": 0.545161,
+        "ThreadTime": 1.020005,
+        "ProcessTime": 3.728428,
+        "JSHeapUsedSize": 23609336,
+        "JSHeapTotalSize": 35004416,
+        "FirstMeaningfulPaint": 88021.471503,
+        "DomContentLoaded": 88021.367744,
+        "NavigationStart": 88021.332297
+      }
+    },
+    "gestures": {
+      "p95": 16.899999999999636,
+      "frames": 296,
+      "maxEvent": 64,
+      "events": [
+        [
+          "pointerdown",
+          64,
+          2456
+        ],
+        [
+          "pointerup",
+          64,
+          2456
+        ],
+        [
+          "click",
+          64,
+          2456
+        ],
+        [
+          "keydown",
+          24,
+          2463
+        ],
+        [
+          "keyup",
+          24,
+          2463
+        ]
+      ],
+      "y": 11
+    },
+    "scroll": {
+      "LayoutCount": 84,
+      "RecalcStyleCount": 607,
+      "LayoutDuration": 0.019382999999999997,
+      "ScriptDuration": 0.341478,
+      "TaskDuration": 0.9698700000000002,
+      "JSHeapUsedSize": -4936288,
+      "Nodes": -1529
+    }
+  },
+  "4g-baseline": {
+    "cold": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              936,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              531.7999999970198,
+              359
+            ],
+            [
+              1057.199999988079,
+              59
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              328
+            ],
+            [
+              "first-contentful-paint",
+              936
+            ]
+          ]
+        },
+        "nav": 46.69999998807907,
+        "htmlTransfer": 1487,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128,
+            23828,
+            84,
+            197,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256,
+            37956,
+            84,
+            233,
+            "link"
+          ],
+          [
+            "/assets/index-SDW-cLEh.js",
+            154855,
+            154555,
+            85,
+            395,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            729,
+            429,
+            85,
+            71,
+            "other"
+          ],
+          [
+            "/assets/index-BHcT_fQ6.css",
+            9934,
+            9634,
+            85,
+            118,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            55794,
+            55494,
+            85,
+            287,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668,
+            26368,
+            771,
+            217,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            36982,
+            36682,
+            918,
+            109,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            4514,
+            4214,
+            971,
+            57,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            189826,
+            189526,
+            1096,
+            281,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-CPPkSJtT.js",
+            43847,
+            43547,
+            1397,
+            120,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BVWqQ0YF.js",
+            25632,
+            25332,
+            1522,
+            103,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876,
+            127576,
+            1641,
+            214,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          936,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 46.69999998807907,
+        "fcp": 936,
+        "transferred": 740528,
+        "js": 414889,
+        "longTasks": 2,
+        "maxTask": 359,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88037.716071,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 7,
+        "Frames": 6,
+        "JSEventListeners": 761,
+        "LayoutObjects": 1011,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1642,
+        "Resources": 31,
+        "ContextLifecycleStateObservers": 44,
+        "V8PerContextDatas": 5,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 7,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 2,
+        "ArrayBufferContents": 107,
+        "LayoutCount": 28,
+        "RecalcStyleCount": 495,
+        "LayoutDuration": 0.265009,
+        "RecalcStyleDuration": 0.198323,
+        "DevToolsCommandDuration": 0.030155,
+        "ScriptDuration": 0.954333,
+        "V8CompileDuration": 0.000206,
+        "TaskDuration": 2.307965,
+        "TaskOtherDuration": 0.859939,
+        "ThreadTime": 1.109707,
+        "ProcessTime": 7.570199,
+        "JSHeapUsedSize": 14295460,
+        "JSHeapTotalSize": 24973312,
+        "FirstMeaningfulPaint": 88032.639208,
+        "DomContentLoaded": 88032.236908,
+        "NavigationStart": 88031.706876
+      }
+    },
+    "warm": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              328,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              139.29999999701977,
+              141
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              144
+            ],
+            [
+              "first-contentful-paint",
+              328
+            ]
+          ]
+        },
+        "nav": 46.69999998807907,
+        "htmlTransfer": 1487,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0,
+            23828,
+            121,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0,
+            37956,
+            121,
+            0,
+            "link"
+          ],
+          [
+            "/assets/index-SDW-cLEh.js",
+            0,
+            154555,
+            121,
+            0,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            0,
+            429,
+            122,
+            0,
+            "other"
+          ],
+          [
+            "/assets/index-BHcT_fQ6.css",
+            0,
+            9634,
+            122,
+            0,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            0,
+            55494,
+            122,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0,
+            26368,
+            137,
+            0,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            0,
+            36682,
+            166,
+            0,
+            "img"
+          ],
+          [
+            "/images/team/oleh-dok.jpg",
+            109446,
+            109146,
+            183,
+            375,
+            "img"
+          ],
+          [
+            "/images/works/work-03.webp",
+            16866,
+            16566,
+            185,
+            142,
+            "img"
+          ],
+          [
+            "/images/works/work-07.webp",
+            12532,
+            12232,
+            185,
+            140,
+            "img"
+          ],
+          [
+            "/images/works/work-09.webp",
+            8944,
+            8644,
+            187,
+            118,
+            "img"
+          ],
+          [
+            "/images/works/work-11.webp",
+            12454,
+            12154,
+            188,
+            142,
+            "img"
+          ],
+          [
+            "/images/works/work-13.webp",
+            11426,
+            11126,
+            188,
+            138,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-01.webp",
+            30006,
+            29706,
+            191,
+            275,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-02.webp",
+            46430,
+            46130,
+            192,
+            346,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-04.webp",
+            32514,
+            32214,
+            192,
+            318,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            0,
+            4214,
+            365,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            0,
+            189526,
+            466,
+            0,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-CPPkSJtT.js",
+            0,
+            43547,
+            516,
+            0,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BVWqQ0YF.js",
+            0,
+            25332,
+            531,
+            0,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0,
+            127576,
+            537,
+            1,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          328,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 46.69999998807907,
+        "fcp": 328,
+        "transferred": 282105,
+        "js": 0,
+        "longTasks": 1,
+        "maxTask": 141,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0
+          ],
+          [
+            "/images/team/oleh-dok.jpg",
+            109446
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88043.72892,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 4,
+        "Frames": 4,
+        "JSEventListeners": 757,
+        "LayoutObjects": 1004,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 3216,
+        "Resources": 41,
+        "ContextLifecycleStateObservers": 74,
+        "V8PerContextDatas": 3,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 4,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 3,
+        "ArrayBufferContents": 198,
+        "LayoutCount": 26,
+        "RecalcStyleCount": 572,
+        "LayoutDuration": 0.036214,
+        "RecalcStyleDuration": 0.17808,
+        "DevToolsCommandDuration": 0.0278,
+        "ScriptDuration": 0.783335,
+        "V8CompileDuration": 0.000135,
+        "TaskDuration": 2.000534,
+        "TaskOtherDuration": 0.97497,
+        "ThreadTime": 0.965539,
+        "ProcessTime": 14.993745,
+        "JSHeapUsedSize": 23035436,
+        "JSHeapTotalSize": 35266560,
+        "FirstMeaningfulPaint": 88038.047718,
+        "DomContentLoaded": 88037.857983,
+        "NavigationStart": 88037.721844
+      }
+    },
+    "gestures": {
+      "p95": 19.100000000000364,
+      "frames": 258,
+      "maxEvent": 104,
+      "events": [
+        [
+          "pointerdown",
+          64,
+          8630
+        ],
+        [
+          "pointerup",
+          64,
+          8630
+        ],
+        [
+          "click",
+          104,
+          8630
+        ],
+        [
+          "keydown",
+          40,
+          8637
+        ],
+        [
+          "keyup",
+          48,
+          8637
+        ]
+      ],
+      "y": 335
+    },
+    "scroll": {
+      "LayoutCount": 83,
+      "RecalcStyleCount": 476,
+      "LayoutDuration": 0.050901999999999996,
+      "ScriptDuration": 0.573424,
+      "TaskDuration": 1.7025479999999997,
+      "JSHeapUsedSize": -5809772,
+      "Nodes": -1592
+    }
+  },
+  "4g-final": {
+    "cold": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              968,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              524.5999999940395,
+              372
+            ],
+            [
+              1088,
+              77
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              356
+            ],
+            [
+              "first-contentful-paint",
+              968
+            ]
+          ]
+        },
+        "nav": 46.19999998807907,
+        "htmlTransfer": 1488,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128,
+            23828,
+            95,
+            181,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256,
+            37956,
+            96,
+            228,
+            "link"
+          ],
+          [
+            "/assets/index-CJz4DNzq.js",
+            147819,
+            147519,
+            96,
+            380,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            729,
+            429,
+            96,
+            72,
+            "other"
+          ],
+          [
+            "/assets/index-Cz6L6h8q.css",
+            10373,
+            10073,
+            96,
+            118,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            55794,
+            55494,
+            97,
+            274,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668,
+            26368,
+            768,
+            219,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            36982,
+            36682,
+            938,
+            96,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            4514,
+            4214,
+            1037,
+            74,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            189826,
+            189526,
+            1135,
+            281,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-Cw05z9a7.js",
+            43848,
+            43548,
+            1456,
+            112,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BKWByxkT.js",
+            25631,
+            25331,
+            1578,
+            99,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876,
+            127576,
+            1689,
+            203,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          968,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 46.19999998807907,
+        "fcp": 968,
+        "transferred": 733932,
+        "js": 407853,
+        "longTasks": 2,
+        "maxTask": 372,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88054.037189,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 7,
+        "Frames": 6,
+        "JSEventListeners": 765,
+        "LayoutObjects": 1032,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1710,
+        "Resources": 31,
+        "ContextLifecycleStateObservers": 44,
+        "V8PerContextDatas": 5,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 7,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 2,
+        "ArrayBufferContents": 112,
+        "LayoutCount": 77,
+        "RecalcStyleCount": 467,
+        "LayoutDuration": 0.279298,
+        "RecalcStyleDuration": 0.202417,
+        "DevToolsCommandDuration": 0.038915,
+        "ScriptDuration": 0.936132,
+        "V8CompileDuration": 0.000211,
+        "TaskDuration": 2.320147,
+        "TaskOtherDuration": 0.863174,
+        "ThreadTime": 1.106601,
+        "ProcessTime": 7.51713,
+        "JSHeapUsedSize": 15446120,
+        "JSHeapTotalSize": 24711168,
+        "FirstMeaningfulPaint": 88049.002757,
+        "DomContentLoaded": 88048.558338,
+        "NavigationStart": 88048.035407
+      }
+    },
+    "warm": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              348,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              151.59999999403954,
+              135
+            ],
+            [
+              429.29999999701977,
+              52
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              156
+            ],
+            [
+              "first-contentful-paint",
+              348
+            ]
+          ]
+        },
+        "nav": 46.400000005960464,
+        "htmlTransfer": 1488,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0,
+            23828,
+            129,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0,
+            37956,
+            129,
+            0,
+            "link"
+          ],
+          [
+            "/assets/index-CJz4DNzq.js",
+            0,
+            147519,
+            129,
+            0,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            0,
+            429,
+            130,
+            0,
+            "other"
+          ],
+          [
+            "/assets/index-Cz6L6h8q.css",
+            0,
+            10073,
+            130,
+            0,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            0,
+            55494,
+            130,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0,
+            26368,
+            148,
+            0,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            0,
+            36682,
+            176,
+            0,
+            "img"
+          ],
+          [
+            "/images/works/work-03.webp",
+            16866,
+            16566,
+            194,
+            157,
+            "img"
+          ],
+          [
+            "/images/works/work-07.webp",
+            12532,
+            12232,
+            195,
+            153,
+            "img"
+          ],
+          [
+            "/images/works/work-09.webp",
+            8944,
+            8644,
+            196,
+            121,
+            "img"
+          ],
+          [
+            "/images/works/work-11.webp",
+            12454,
+            12154,
+            196,
+            152,
+            "img"
+          ],
+          [
+            "/images/works/work-13.webp",
+            11426,
+            11126,
+            197,
+            135,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-01.webp",
+            30006,
+            29706,
+            200,
+            170,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-02.webp",
+            46430,
+            46130,
+            201,
+            263,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-04.webp",
+            32514,
+            32214,
+            201,
+            255,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            0,
+            4214,
+            369,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            0,
+            189526,
+            463,
+            0,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-Cw05z9a7.js",
+            0,
+            43548,
+            519,
+            0,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BKWByxkT.js",
+            0,
+            25331,
+            535,
+            0,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0,
+            127576,
+            540,
+            1,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          348,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 46.400000005960464,
+        "fcp": 348,
+        "transferred": 172660,
+        "js": 0,
+        "longTasks": 2,
+        "maxTask": 135,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88060.050364,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 3,
+        "Frames": 3,
+        "JSEventListeners": 754,
+        "LayoutObjects": 1025,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1687,
+        "Resources": 24,
+        "ContextLifecycleStateObservers": 38,
+        "V8PerContextDatas": 3,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 3,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 0,
+        "ArrayBufferContents": 95,
+        "LayoutCount": 46,
+        "RecalcStyleCount": 559,
+        "LayoutDuration": 0.037349,
+        "RecalcStyleDuration": 0.180929,
+        "DevToolsCommandDuration": 0.02795,
+        "ScriptDuration": 0.803497,
+        "V8CompileDuration": 0.000023,
+        "TaskDuration": 2.022704,
+        "TaskOtherDuration": 0.972956,
+        "ThreadTime": 0.965647,
+        "ProcessTime": 15.005601,
+        "JSHeapUsedSize": 23478820,
+        "JSHeapTotalSize": 38150144,
+        "FirstMeaningfulPaint": 88054.386814,
+        "DomContentLoaded": 88054.189004,
+        "NavigationStart": 88054.042502
+      }
+    },
+    "gestures": {
+      "p95": 19.900000000000546,
+      "frames": 253,
+      "maxEvent": 120,
+      "events": [
+        [
+          "pointerdown",
+          120,
+          1693
+        ],
+        [
+          "pointerup",
+          120,
+          1693
+        ],
+        [
+          "click",
+          120,
+          1693
+        ],
+        [
+          "keydown",
+          40,
+          1700
+        ],
+        [
+          "keyup",
+          32,
+          1700
+        ]
+      ],
+      "y": 263
+    },
+    "scroll": {
+      "LayoutCount": 66,
+      "RecalcStyleCount": 446,
+      "LayoutDuration": 0.036627,
+      "ScriptDuration": 0.5891069999999999,
+      "TaskDuration": 1.6692420000000001,
+      "JSHeapUsedSize": -10342428,
+      "Nodes": -31
+    }
+  },
+  "slow-baseline": {
+    "cold": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              2956,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              1812,
+              99
+            ],
+            [
+              1915.2999999970198,
+              960
+            ],
+            [
+              2876.6000000089407,
+              56
+            ],
+            [
+              3197.9000000059605,
+              138
+            ],
+            [
+              3341.5,
+              86
+            ],
+            [
+              5255.20000000298,
+              72
+            ],
+            [
+              5334.4000000059605,
+              58
+            ],
+            [
+              5398.79999999702,
+              79
+            ],
+            [
+              5488.70000000298,
+              78
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              768
+            ],
+            [
+              "first-contentful-paint",
+              2956
+            ]
+          ]
+        },
+        "nav": 152.5,
+        "htmlTransfer": 1487,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128,
+            23828,
+            216,
+            701,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256,
+            37956,
+            218,
+            903,
+            "link"
+          ],
+          [
+            "/assets/index-SDW-cLEh.js",
+            154855,
+            154555,
+            218,
+            1581,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            729,
+            429,
+            219,
+            207,
+            "other"
+          ],
+          [
+            "/assets/index-BHcT_fQ6.css",
+            9934,
+            9634,
+            219,
+            418,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            55794,
+            55494,
+            220,
+            1100,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668,
+            26368,
+            2556,
+            662,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            36982,
+            36682,
+            2933,
+            437,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            4514,
+            4214,
+            3055,
+            209,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            189826,
+            189526,
+            3292,
+            1109,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-CPPkSJtT.js",
+            43847,
+            43547,
+            4439,
+            389,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BVWqQ0YF.js",
+            25632,
+            25332,
+            4839,
+            297,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876,
+            127576,
+            5161,
+            806,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "0"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          2956,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 152.5,
+        "fcp": 2956,
+        "transferred": 740528,
+        "js": 414889,
+        "longTasks": 9,
+        "maxTask": 960,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88070.455652,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 7,
+        "Frames": 6,
+        "JSEventListeners": 758,
+        "LayoutObjects": 1011,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1642,
+        "Resources": 31,
+        "ContextLifecycleStateObservers": 44,
+        "V8PerContextDatas": 5,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 7,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 2,
+        "ArrayBufferContents": 136,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 102,
+        "LayoutDuration": 0.690079,
+        "RecalcStyleDuration": 0.178803,
+        "DevToolsCommandDuration": 0.071933,
+        "ScriptDuration": 1.156589,
+        "V8CompileDuration": 0.000601,
+        "TaskDuration": 2.765967,
+        "TaskOtherDuration": 0.667962,
+        "ThreadTime": 0.674296,
+        "ProcessTime": 6.925426,
+        "JSHeapUsedSize": 12414936,
+        "JSHeapTotalSize": 21565440,
+        "FirstMeaningfulPaint": 88067.357035,
+        "DomContentLoaded": 88066.312125,
+        "NavigationStart": 88064.403801
+      }
+    },
+    "warm": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              900,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              430.69999998807907,
+              394
+            ],
+            [
+              1113.199999988079,
+              112
+            ],
+            [
+              1596.3999999910593,
+              56
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              432
+            ],
+            [
+              "first-contentful-paint",
+              900
+            ]
+          ]
+        },
+        "nav": 152,
+        "htmlTransfer": 1487,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0,
+            23828,
+            387,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0,
+            37956,
+            388,
+            0,
+            "link"
+          ],
+          [
+            "/assets/index-SDW-cLEh.js",
+            0,
+            154555,
+            388,
+            0,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            0,
+            429,
+            388,
+            0,
+            "other"
+          ],
+          [
+            "/assets/index-BHcT_fQ6.css",
+            0,
+            9634,
+            388,
+            0,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            0,
+            55494,
+            389,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0,
+            26368,
+            402,
+            0,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            0,
+            36682,
+            498,
+            0,
+            "img"
+          ],
+          [
+            "/images/team/oleh-dok.jpg",
+            109446,
+            109146,
+            558,
+            1568,
+            "img"
+          ],
+          [
+            "/images/works/work-03.webp",
+            16866,
+            16566,
+            563,
+            568,
+            "img"
+          ],
+          [
+            "/images/works/work-07.webp",
+            12532,
+            12232,
+            564,
+            520,
+            "img"
+          ],
+          [
+            "/images/works/work-09.webp",
+            8944,
+            8644,
+            566,
+            402,
+            "img"
+          ],
+          [
+            "/images/works/work-11.webp",
+            12454,
+            12154,
+            568,
+            517,
+            "img"
+          ],
+          [
+            "/images/works/work-13.webp",
+            11426,
+            11126,
+            570,
+            491,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-01.webp",
+            30006,
+            29706,
+            577,
+            1043,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-02.webp",
+            46430,
+            46130,
+            578,
+            1353,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-04.webp",
+            32514,
+            32214,
+            579,
+            1239,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            0,
+            4214,
+            1009,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            0,
+            189526,
+            1192,
+            0,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-CPPkSJtT.js",
+            0,
+            43547,
+            1327,
+            0,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BVWqQ0YF.js",
+            0,
+            25332,
+            1372,
+            0,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0,
+            127576,
+            1397,
+            1,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          900,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 152,
+        "fcp": 900,
+        "transferred": 282105,
+        "js": 0,
+        "longTasks": 3,
+        "maxTask": 394,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0
+          ],
+          [
+            "/images/team/oleh-dok.jpg",
+            109446
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            0
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88076.480873,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 4,
+        "Frames": 5,
+        "JSEventListeners": 751,
+        "LayoutObjects": 1007,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 3214,
+        "Resources": 39,
+        "ContextLifecycleStateObservers": 74,
+        "V8PerContextDatas": 3,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 4,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 3,
+        "ArrayBufferContents": 190,
+        "LayoutCount": 27,
+        "RecalcStyleCount": 408,
+        "LayoutDuration": 0.101155,
+        "RecalcStyleDuration": 0.2925,
+        "DevToolsCommandDuration": 0.06554,
+        "ScriptDuration": 1.468409,
+        "V8CompileDuration": 0.000017,
+        "TaskDuration": 3.654892,
+        "TaskOtherDuration": 1.727271,
+        "ThreadTime": 0.8939,
+        "ProcessTime": 14.218574,
+        "JSHeapUsedSize": 20373384,
+        "JSHeapTotalSize": 36052992,
+        "FirstMeaningfulPaint": 88071.359477,
+        "DomContentLoaded": 88070.889642,
+        "NavigationStart": 88070.461486
+      }
+    },
+    "gestures": {
+      "p95": 31,
+      "frames": 234,
+      "maxEvent": 200,
+      "events": [
+        [
+          "pointerdown",
+          200,
+          3013
+        ],
+        [
+          "pointerup",
+          200,
+          3013
+        ],
+        [
+          "click",
+          200,
+          3013
+        ],
+        [
+          "keydown",
+          48,
+          3020
+        ],
+        [
+          "keyup",
+          40,
+          3020
+        ]
+      ],
+      "y": 255
+    },
+    "scroll": {
+      "LayoutCount": 90,
+      "RecalcStyleCount": 416,
+      "LayoutDuration": 0.100689,
+      "ScriptDuration": 1.1591439999999997,
+      "TaskDuration": 3.497846,
+      "JSHeapUsedSize": -2648380,
+      "Nodes": -1588
+    }
+  },
+  "slow-final": {
+    "cold": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              2944,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              1771.5999999940395,
+              99
+            ],
+            [
+              1875,
+              980
+            ],
+            [
+              2856.7999999970198,
+              64
+            ],
+            [
+              3218.5,
+              63
+            ],
+            [
+              3421.2999999970198,
+              184
+            ],
+            [
+              5534.4000000059605,
+              88
+            ],
+            [
+              5638.79999999702,
+              71
+            ],
+            [
+              5717.9000000059605,
+              72
+            ],
+            [
+              5803.5,
+              77
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              764
+            ],
+            [
+              "first-contentful-paint",
+              2944
+            ]
+          ]
+        },
+        "nav": 151.5,
+        "htmlTransfer": 1488,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128,
+            23828,
+            211,
+            676,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256,
+            37956,
+            212,
+            889,
+            "link"
+          ],
+          [
+            "/assets/index-CJz4DNzq.js",
+            147819,
+            147519,
+            213,
+            1546,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            729,
+            429,
+            213,
+            197,
+            "other"
+          ],
+          [
+            "/assets/index-Cz6L6h8q.css",
+            10373,
+            10073,
+            213,
+            410,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            55794,
+            55494,
+            214,
+            1085,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668,
+            26368,
+            2513,
+            695,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            36982,
+            36682,
+            2921,
+            425,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            4514,
+            4214,
+            3048,
+            208,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            189826,
+            189526,
+            3534,
+            1092,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-Cw05z9a7.js",
+            43848,
+            43548,
+            4676,
+            397,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BKWByxkT.js",
+            25631,
+            25331,
+            5099,
+            298,
+            "script"
+          ]
+        ],
+        "model": [
+          [
+            false,
+            "1"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          2944,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 151.5,
+        "fcp": 2944,
+        "transferred": 606056,
+        "js": 407853,
+        "longTasks": 9,
+        "maxTask": 980,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            24128
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            38256
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            26668
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88087.943784,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 7,
+        "Frames": 6,
+        "JSEventListeners": 758,
+        "LayoutObjects": 1032,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1709,
+        "Resources": 25,
+        "ContextLifecycleStateObservers": 44,
+        "V8PerContextDatas": 5,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 7,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 2,
+        "ArrayBufferContents": 79,
+        "LayoutCount": 82,
+        "RecalcStyleCount": 248,
+        "LayoutDuration": 0.707818,
+        "RecalcStyleDuration": 0.347345,
+        "DevToolsCommandDuration": 0.080317,
+        "ScriptDuration": 1.303179,
+        "V8CompileDuration": 0.000833,
+        "TaskDuration": 3.812638,
+        "TaskOtherDuration": 1.373146,
+        "ThreadTime": 0.92381,
+        "ProcessTime": 7.287803,
+        "JSHeapUsedSize": 13067948,
+        "JSHeapTotalSize": 20516864,
+        "FirstMeaningfulPaint": 88084.858805,
+        "DomContentLoaded": 88083.784885,
+        "NavigationStart": 88081.915555
+      }
+    },
+    "warm": {
+      "raw": {
+        "obs": {
+          "largest-contentful-paint": [
+            [
+              828,
+              "H1",
+              ""
+            ]
+          ],
+          "layout-shift": [],
+          "longtask": [
+            [
+              365.90000000596046,
+              387
+            ],
+            [
+              1258.9000000059605,
+              110
+            ],
+            [
+              2482.9000000059605,
+              65
+            ],
+            [
+              2602.7000000029802,
+              68
+            ]
+          ],
+          "event": [],
+          "paint": [
+            [
+              "first-paint",
+              356
+            ],
+            [
+              "first-contentful-paint",
+              828
+            ]
+          ]
+        },
+        "nav": 151.70000000298023,
+        "htmlTransfer": 1488,
+        "resources": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0,
+            23828,
+            317,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0,
+            37956,
+            318,
+            0,
+            "link"
+          ],
+          [
+            "/assets/index-CJz4DNzq.js",
+            0,
+            147519,
+            318,
+            0,
+            "script"
+          ],
+          [
+            "/assets/rolldown-runtime-XKyaHtl9.js",
+            0,
+            429,
+            318,
+            0,
+            "other"
+          ],
+          [
+            "/assets/index-Cz6L6h8q.css",
+            0,
+            10073,
+            319,
+            0,
+            "link"
+          ],
+          [
+            "/images/hero.webp",
+            0,
+            55494,
+            319,
+            0,
+            "link"
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0,
+            26368,
+            337,
+            0,
+            "css"
+          ],
+          [
+            "/images/about.webp",
+            0,
+            36682,
+            430,
+            0,
+            "img"
+          ],
+          [
+            "/images/works/work-03.webp",
+            16866,
+            16566,
+            488,
+            555,
+            "img"
+          ],
+          [
+            "/images/works/work-07.webp",
+            12532,
+            12232,
+            492,
+            514,
+            "img"
+          ],
+          [
+            "/images/works/work-09.webp",
+            8944,
+            8644,
+            494,
+            405,
+            "img"
+          ],
+          [
+            "/images/works/work-11.webp",
+            12454,
+            12154,
+            496,
+            510,
+            "img"
+          ],
+          [
+            "/images/works/work-13.webp",
+            11426,
+            11126,
+            498,
+            492,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-01.webp",
+            30006,
+            29706,
+            507,
+            698,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-02.webp",
+            46430,
+            46130,
+            509,
+            1002,
+            "img"
+          ],
+          [
+            "/images/works/thumbs/work-04.webp",
+            32514,
+            32214,
+            511,
+            985,
+            "img"
+          ],
+          [
+            "/images/favicon.webp",
+            0,
+            4214,
+            942,
+            1,
+            "other"
+          ],
+          [
+            "/assets/three.module-BVO8XblM.js",
+            0,
+            189526,
+            1324,
+            0,
+            "script"
+          ],
+          [
+            "/assets/react-three-fiber.esm-Cw05z9a7.js",
+            0,
+            43548,
+            1474,
+            0,
+            "script"
+          ],
+          [
+            "/assets/Scissors3D-BKWByxkT.js",
+            0,
+            25331,
+            1521,
+            0,
+            "script"
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876,
+            127576,
+            1539,
+            789,
+            "fetch"
+          ]
+        ],
+        "model": [
+          [
+            true,
+            "1"
+          ]
+        ],
+        "connection": "4g"
+      },
+      "summary": {
+        "lcp": [
+          828,
+          "H1",
+          ""
+        ],
+        "cls": 0,
+        "ttfb": 151.70000000298023,
+        "fcp": 828,
+        "transferred": 300536,
+        "js": 0,
+        "longTasks": 4,
+        "maxTask": 387,
+        "assets": [
+          [
+            "/fonts/montserrat-cyrillic-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-latin-wght-normal.woff2",
+            0
+          ],
+          [
+            "/fonts/montserrat-cyrillic-ext-wght-normal.woff2",
+            0
+          ],
+          [
+            "/models/scissors-mobile.glb",
+            127876
+          ]
+        ]
+      },
+      "metrics": {
+        "Timestamp": 88093.97086,
+        "AudioHandlers": 0,
+        "AudioWorkletProcessors": 0,
+        "Documents": 3,
+        "Frames": 3,
+        "JSEventListeners": 760,
+        "LayoutObjects": 1025,
+        "MediaKeySessions": 0,
+        "MediaKeys": 0,
+        "Nodes": 1689,
+        "Resources": 30,
+        "ContextLifecycleStateObservers": 38,
+        "V8PerContextDatas": 3,
+        "WorkerGlobalScopes": 0,
+        "UACSSResources": 0,
+        "RTCPeerConnections": 0,
+        "ResourceFetchers": 3,
+        "AdSubframes": 0,
+        "DetachedScriptStates": 0,
+        "ArrayBufferContents": 153,
+        "LayoutCount": 59,
+        "RecalcStyleCount": 427,
+        "LayoutDuration": 0.101919,
+        "RecalcStyleDuration": 0.353462,
+        "DevToolsCommandDuration": 0.065598,
+        "ScriptDuration": 1.432592,
+        "V8CompileDuration": 0.000018,
+        "TaskDuration": 4.068548,
+        "TaskOtherDuration": 2.114959,
+        "ThreadTime": 0.992103,
+        "ProcessTime": 14.680784,
+        "JSHeapUsedSize": 13568620,
+        "JSHeapTotalSize": 30547968,
+        "FirstMeaningfulPaint": 88088.776419,
+        "DomContentLoaded": 88088.311677,
+        "NavigationStart": 88087.948822
+      }
+    },
+    "gestures": {
+      "p95": 34.5,
+      "frames": 225,
+      "maxEvent": 232,
+      "events": [
+        [
+          "pointerdown",
+          232,
+          5553
+        ],
+        [
+          "pointerup",
+          232,
+          5553
+        ],
+        [
+          "click",
+          232,
+          5553
+        ],
+        [
+          "keydown",
+          56,
+          5560
+        ],
+        [
+          "keyup",
+          56,
+          5560
+        ]
+      ],
+      "y": 255
+    },
+    "scroll": {
+      "LayoutCount": 90,
+      "RecalcStyleCount": 405,
+      "LayoutDuration": 0.114668,
+      "ScriptDuration": 1.1728760000000003,
+      "TaskDuration": 3.5155840000000005,
+      "JSHeapUsedSize": 958272,
+      "Nodes": -33
+    }
+  }
+}
