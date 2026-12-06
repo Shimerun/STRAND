@@ -1,5 +1,5 @@
 // ALL content lives here. Components never hardcode strings, prices or paths.
-// Prices in ₴, PER BARBER, taken from the current Strand booking system (Nov 2026).
+// Prices in ₴, PER BARBER, verified against the EasyWeek booking widget (6 Dec 2026).
 // A barber missing from `prices` does not offer that service. `from: true` means "від N".
 // hours: { open, close } per weekday, `null` = closed.
 
@@ -29,12 +29,10 @@ export const site = {
     externalServiceUrl: "https://booking.easyweek.com.ua/strand/team/303068/{id}/{service}?lang=uk-UA&theme=custom",
     // A service the same for every barber who does it (one id shared by all of them): EasyWeek asks for the barber.
     externalAnyBarberUrl: "https://booking.easyweek.com.ua/strand/303068/{service}?lang=uk-UA&theme=custom",
-    // EasyWeek's id of each barber's own variant of a service, read from the public booking widget on 2026-11-26
-    // (names, prices and lengths checked there). A pair not listed opens the barber's page, where the visitor picks
-    // the service: Люба's "Коротка стрижка під насадку" is "Стрижка машинкою" there, at another price.
+    // Public widget service IDs checked against each barber’s catalog on 2026-12-06.
     externalServices: {
       "oleh-dok": { haircut: 961628, scissors: 967112, clipper: 961634, beard: 961631, kids: 961643, "gray-head": 961640, "gray-beard": 961700, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
-      "liubov-zainchkovska": { haircut: 961325, scissors: 961484, beard: 961490, kids: 961502, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
+      "liubov-zainchkovska": { haircut: 961325, scissors: 961484, clipper: 961496, beard: 961490, kids: 961502, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
       "liliia-pavlenko": { haircut: 994714, clipper: 994717, beard: 994720, kids: 994723, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
       "daryna-badio": { haircut: 995008, clipper: 995014, beard: 995017, kids: 995020, "gray-head": 961640, "gray-beard": 961700, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
       "roman-mykhailovskyi": { haircut: 1058261, clipper: 1058267, beard: 1058264, kids: 1058270 },
@@ -101,15 +99,15 @@ export const site = {
   // featured: shown as a large card in Services (the cuts); the rest make up the compact price menu below them.
   services: [
     { id: "haircut", featured: true, name: "Стрижка", durationMin: 60, description: "Класична чоловіча стрижка: верх опрацьовується ножицями, боки та потилиця — машинкою. Точність, акуратність і сучасний вигляд.",
-      prices: { "oleh-dok": 900, "liubov-zainchkovska": 1000, "liliia-pavlenko": 800, "daryna-badio": 650, "roman-mykhailovskyi": 400, "dmytro-puhach": 400 } },
+      prices: { "oleh-dok": 900, "liubov-zainchkovska": 1200, "liliia-pavlenko": 900, "daryna-badio": 650, "roman-mykhailovskyi": 400, "dmytro-puhach": 400 } },
     { id: "scissors", featured: true, name: "Стрижка ножицями", durationMin: 60, description: "Повне виконання стрижки виключно ножицями, без використання машинки.",
       prices: { "oleh-dok": 1000, "liubov-zainchkovska": 1300 } },
     { id: "clipper", featured: true, name: "Коротка стрижка під насадку", durationMin: 60, description: "Стрижка машинкою з однією або кількома насадками. Для тих, хто цінує практичність, акуратність і мінімум догляду.",
-      prices: { "oleh-dok": 800, "liubov-zainchkovska": 900, "liliia-pavlenko": 700, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
+      prices: { "oleh-dok": 800, "liubov-zainchkovska": 1000, "liliia-pavlenko": 800, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
     { id: "beard", featured: true, name: "Стрижка бороди", durationMin: 60, description: "Моделювання бороди з урахуванням рис обличчя: розпарювання гарячими рушниками, підрівнювання довжини, гоління лезом для чітких контурів.",
-      prices: { "oleh-dok": 800, "liubov-zainchkovska": 900, "liliia-pavlenko": 700, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
+      prices: { "oleh-dok": 800, "liubov-zainchkovska": 1000, "liliia-pavlenko": 800, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
     { id: "kids", featured: true, name: "Дитяча стрижка", durationMin: 60, note: "Для дітей від 5 до 12 років", description: "Стильна та акуратна стрижка для наймолодших клієнтів.",
-      prices: { "oleh-dok": 800, "liubov-zainchkovska": 1000, "liliia-pavlenko": 700, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
+      prices: { "oleh-dok": 800, "liubov-zainchkovska": 1100, "liliia-pavlenko": 800, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
     { id: "gray-head", name: "Камуфляж сивини голови", durationMin: 60, description: "Делікатне тонування, яке природно маскує сивину без ефекту фарбованого волосся.",
       prices: { "oleh-dok": 600, "liubov-zainchkovska": 600, "liliia-pavlenko": 600, "daryna-badio": 600 } },
     { id: "gray-beard", name: "Камуфляж сивини бороди", durationMin: 60, description: "Професійне тонування, що м'яко приховує сивину бороди.",
@@ -185,11 +183,13 @@ export const site = {
       skip: "Перейти до вмісту",
       skipIntro: "Пропустити анімацію", // jumps past the hero's cut and flight to the section under it
       bookWithBarber: "Записатись до майстра",
+      bookingCue: "EasyWeek · нова вкладка",
+      bookShort: "Запис",
       newTab: "відкриється EasyWeek у новій вкладці", // screen readers only, after a book button's label
       // What is still to choose once EasyWeek opens (booking.js externalChoiceFor), shown beside price-row links.
       handoff: {
-        time: "У EasyWeek майстер і послуга вже обрані — залишиться вибрати час.",
-        barber: "У EasyWeek послуга вже обрана — залишиться вибрати майстра й час.",
+        time: "Оберіть рядок для запису. Майстер і послуга перейдуть в EasyWeek. Додаткові послуги можна пропустити й перейти до вибору часу.",
+        barber: "Послуга перейде в EasyWeek. Оберіть майстра й час. Додаткові послуги можна пропустити.",
         service: "У EasyWeek майстер уже обраний — залишиться вибрати послугу й час.",
         all: "У EasyWeek оберете майстра, послугу й час."
       },

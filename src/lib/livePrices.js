@@ -1,5 +1,5 @@
 import { useEffect, useSyncExternalStore } from 'react';
-import { fetchPrices } from './booking.js';
+import { bookingEnabled, fetchPrices } from './booking.js';
 import { applyPrices, pricesVersion, subscribePrices } from './pricing.js';
 
 const CACHE_KEY = 'strand:prices';
@@ -32,7 +32,7 @@ function writeCache(table) {
  */
 export function useLivePrices(ready) {
   useEffect(() => {
-    if (!ready) return undefined;
+    if (!ready || !bookingEnabled) return undefined;
     applyPrices(readCache());
     let alive = true;
     fetchPrices()

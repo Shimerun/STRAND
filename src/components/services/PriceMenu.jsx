@@ -66,6 +66,7 @@ function BarberPrices({ service }) {
   const common = choices.includes('time') ? 'time' : choices[0];
   return (
     <>
+      <Handoff choice={common} className="mt-3" />
       <ul className="mt-4 border-t border-line">
         {barbers.map(({ slug, name }, index) => (
           <li key={slug} className="border-b border-line">
@@ -87,7 +88,6 @@ function BarberPrices({ service }) {
           </li>
         ))}
       </ul>
-      <Handoff choice={common} className="mt-3" />
     </>
   );
 }

@@ -63,9 +63,9 @@ export default function HeroContent({ photoUrl, mobilePhotoUrl, video, form, ini
         magnetic={!initial} onClick={form && !initial ? (event) => followSection(event, BOOKING_ID) : undefined}
         track={{ name: phoneOnly ? EVENTS.callClick : EVENTS.bookClick, where: 'hero' }}
         data-own-cta={(!cut && !copy) || undefined}
-        className={'[overflow-wrap:anywhere]' + (cut ? ' relative' : '')}>
+        className={'flex-col !gap-0.5 [overflow-wrap:anywhere]' + (cut ? ' relative' : '')}>
         {phoneOnly ? cta.bookByPhone : cta.book}
-        {external && <span className="sr-only"> ({cta.newTab})</span>}
+        {external && <span className="text-xs font-medium normal-case tracking-normal">{cta.bookingCue}</span>}
         {cut && <motion.span ref={cut.ref} aria-hidden="true" data-own-cta style={{ y: cut.away }} className="pointer-events-none absolute inset-0" />}
       </Button>
       <div className="flex gap-3">

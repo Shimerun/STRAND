@@ -87,6 +87,7 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
 
       <section aria-label={team.prices} className="mt-10">
         <h3 className={LABEL}>{team.prices}</h3>
+        {externalBookingUrl && <p className="mt-3 text-xs leading-relaxed text-concrete">{cta.handoff.time}</p>}
         <ul className="mt-3 border-t border-line">
           {servicesFor(slug).map((service) => {
             const bookable = bookingEnabled || Boolean(externalBookingUrl);
@@ -133,7 +134,6 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
             );
           })}
         </ul>
-        {externalBookingUrl && <p className="mt-3 text-xs leading-relaxed text-concrete">{cta.handoff.time}</p>}
       </section>
 
     </div>

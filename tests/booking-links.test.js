@@ -14,8 +14,14 @@ test('a barber price row opens EasyWeek with that barber and that service', () =
   assert.notEqual(haircut.url, scissors.url, 'two services of one barber must not share a link');
 });
 
-test('a pair without a checked EasyWeek id falls back to the barber page', () => {
+test('Lyuba’s clipper cut preserves the verified service and barber', () => {
   const link = easyweekLink('liubov-zainchkovska', 'clipper');
+  assert.equal(link.choice, 'time');
+  assert.equal(new URL(link.url).pathname, '/strand/team/303068/319649/961496');
+});
+
+test('a pair without a checked EasyWeek id falls back to the barber page', () => {
+  const link = easyweekLink('liubov-zainchkovska', 'unknown-service');
   assert.equal(link.choice, 'service');
   assert.match(link.url, /\/team\/303068\/319649\?/);
 });
