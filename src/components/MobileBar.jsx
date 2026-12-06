@@ -60,11 +60,11 @@ function useOwnCtaOnScreen(tallHero) {
   return onScreen;
 }
 
-export default function MobileBar({ tallHero }) {
+export default function MobileBar({ tallHero, cutHandoff }) {
   const ownOnScreen = useOwnCtaOnScreen(tallHero);
   // Kept up while it holds keyboard focus: made inert, it would drop that focus on <body>.
   const [focused, setFocused] = useState(false);
-  const hidden = ownOnScreen && !focused;
+  const hidden = ownOnScreen && !cutHandoff && !focused;
   const { cta } = site.ui;
 
   return (
@@ -73,19 +73,18 @@ export default function MobileBar({ tallHero }) {
       onBlur={(event) => !event.currentTarget.contains(event.relatedTarget) && setFocused(false)}
       aria-hidden={hidden || undefined}
       inert={hidden ? '' : undefined}
-      className={`safe-area-x fixed inset-x-0 bottom-0 z-[45] border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] transition-transform duration-300 motion-reduce:transition-none lg:hidden ${
+      className={`safe-area-x fixed inset-x-0 bottom-0 z-[45] border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] lg:hidden ${
         hidden ? 'translate-y-full' : 'translate-y-0'
       }`}
     >
       <div className="flex gap-[12px] px-[20px] py-[12px]">
-        {/* min-w-0 + anywhere: at 200% text the label wraps inside the bar instead of running off the screen. */}
-        <BookButton className="min-w-0 flex-1 !min-h-[48px] !px-[12px] !py-[12px] text-center !tracking-[1.68px] [overflow-wrap:anywhere]" track={{ where: 'sticky' }} />
+        <BookButton data-sticky-action="book" label={cta.bookShort} className="min-w-0 flex-1 !min-h-[48px] !px-[12px] !py-[12px] text-center !tracking-normal" track={{ where: 'sticky' }} />
         {/* The call as an icon, so the main action keeps its full label at 320px; when booking is by phone
             only, the main action is the call itself. */}
         {!phoneOnly && (
           <Button
             variant="ghost"
-            aria-label={cta.call}
+            data-sticky-action="call" aria-label={cta.call}
             className="w-[48px] shrink-0 !min-h-[48px] !px-0 !py-[12px]"
             href={`tel:${site.phone}`}
             track={{ name: EVENTS.callClick, where: 'sticky' }}

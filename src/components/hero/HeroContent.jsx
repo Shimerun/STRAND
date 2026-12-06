@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { site } from '../../data/site.js';
 import { BOOKING_ID, scrollToId } from '../../lib/scroll.js';
+import { formatDuration, formatPriceRange, formatServicePrice } from '../../lib/format.js';
 import { EVENTS } from '../../lib/track.js';
 import Button from '../Button.jsx';
 import Img from '../Img.jsx';
@@ -26,6 +27,27 @@ export function HeroBookingFallback() {
     <section id={BOOKING_ID} tabIndex={-1} aria-label={site.ui.form.title}
       className="mx-auto hidden max-w-6xl py-8 pl-[var(--content-left)] pr-[var(--content-gutter)] target:block">
       <Button href={PHONE} magnetic={false}>{site.ui.cta.bookByPhone}</Button>
+    </section>
+  );
+}
+
+export function HeroPriceFallback() {
+  return (
+    <section id={SERVICES_ID} tabIndex={-1} className="mx-auto hidden max-w-3xl px-5 py-8 target:block">
+      <h2>{site.ui.cta.services}</h2>
+      {site.services.map(service => (
+        <details key={service.id} className="border-b border-line">
+          <summary className="cursor-pointer py-4 font-bold">
+            {service.name} · {formatPriceRange(service.prices, { from: service.from })} · {formatDuration(service.durationMin)}
+          </summary>
+          {service.note && <p>{service.note}</p>}
+          <ul className="space-y-2 py-3">
+            {site.team.filter(member => Object.hasOwn(service.prices, member.slug)).map(member => (
+              <li key={member.slug}>{member.name} · {formatServicePrice(service, member.slug)}</li>
+            ))}
+          </ul>
+        </details>
+      ))}
     </section>
   );
 }
@@ -70,7 +92,7 @@ export default function HeroContent({ photoUrl, mobilePhotoUrl, video, form, ini
       </Button>
       <div className="flex gap-3">
         <Button data-hero-action="services" tabIndex={tabIndex} variant="ghost" className="flex-1 !px-3"
-          href={'#' + SERVICES_ID} onClick={(event) => followSection(event, SERVICES_ID)}>{cta.services}</Button>
+          href={'#' + SERVICES_ID} onClick={initial ? undefined : (event) => followSection(event, SERVICES_ID)}>{cta.services}</Button>
         {!phoneOnly && (
           <Button data-hero-action="call" tabIndex={tabIndex} variant="ghost" aria-label={cta.call}
             className="w-12 shrink-0 !px-0 lg:hidden" href={PHONE} track={{ name: EVENTS.callClick, where: 'hero' }}>

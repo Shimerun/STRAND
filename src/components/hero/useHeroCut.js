@@ -65,7 +65,7 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, ready, enabled, on
   return {
     state,
     split,
-    cta: { ref: ctaRef, usable: ctaUsable, away: useTransform(ctaUsable, (usable) => (usable ? 0 : CTA_AWAY)) },
+    cta: { ref: ctaRef, usable: ctaUsable, handoff: useTransform(progress, p => p > 0.01 && p < 1), away: useTransform(ctaUsable, (usable) => (usable ? 0 : CTA_AWAY)) },
     soFar,
     size: { width, height },
     camera,

@@ -56,15 +56,12 @@ export function useDialog(rootRef, initialRef, onClose, { opener: givenOpener = 
     // Only what is shown: a control hidden at this width (display: none) can never take focus, and the wrap
     // would wait for it while Tab walks out of the dialog.
     const focusable = [...rootRef.current.querySelectorAll(FOCUSABLE)].filter((el) => el.getClientRects().length > 0);
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-    if (!first) return;
-    if (event.shiftKey && (document.activeElement === first || document.activeElement === rootRef.current)) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
+    if (!focusable.length) return;
+    // WebKit can skip links under its default Tab preference. Step through every visible control explicitly.
+    const current = focusable.indexOf(document.activeElement);
+    const next = current < 0 ? (event.shiftKey ? focusable.length - 1 : 0)
+      : (current + (event.shiftKey ? -1 : 1) + focusable.length) % focusable.length;
+    event.preventDefault();
+    focusable[next].focus();
   };
 }

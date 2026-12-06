@@ -94,11 +94,17 @@ function BarberPrices({ service }) {
 
 function PriceRow({ service }) {
   // The summary and description are present immediately. Mount the booking controls once it opens.
-  const [visited, setVisited] = useState(false);
+  const [restored] = useState(() => history.state?.openService === service.id);
+  const [visited, setVisited] = useState(restored);
   return (
     <li className="break-inside-avoid border-b border-line">
-      <details name={GROUP} className="group/row" onToggle={(event) => {
-        if (event.currentTarget.open) setVisited(true);
+      <details open={restored} name={GROUP} className="group/row" onToggle={(event) => {
+        if (event.currentTarget.open) {
+          setVisited(true);
+          history.replaceState({ ...history.state, openService: service.id }, '');
+        } else if (history.state?.openService === service.id) {
+          history.replaceState({ ...history.state, openService: null }, '');
+        }
       }}>
         <summary className="flex min-h-11 cursor-pointer list-none flex-wrap items-start justify-between gap-x-4 gap-y-2 py-4 lg:flex-nowrap [&::-webkit-details-marker]:hidden">
           <span className="min-w-0 flex-[1_1_min(10ch,100%)] [overflow-wrap:anywhere] lg:flex-initial">

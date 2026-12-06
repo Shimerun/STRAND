@@ -69,6 +69,7 @@ export default function App() {
   usePlaceOnLoad(ready);
   useLivePrices(ready);
   const [showCursor] = useState(hasMouse);
+  const [cutHandoff, setCutHandoff] = useState(false);
   const [tallHero, setTallHero] = useState(false);
 
   return (
@@ -77,7 +78,7 @@ export default function App() {
       {ready && <Header />}
       <main id={MAIN_ID} tabIndex={-1} data-initial-hero={ready ? undefined : ''}>
         {/* The section inside the hero is what shows through its cut. */}
-        <Hero ready={ready} tall={tallHero} onTallChange={setTallHero}>
+        <Hero ready={ready} tall={tallHero} onTallChange={setTallHero} onCutHandoff={setCutHandoff}>
           {ready && <About />}
         </Hero>
         {ready && (
@@ -94,7 +95,7 @@ export default function App() {
       {ready && (
         <>
           <Footer />
-          <MobileBar tallHero={tallHero} />
+          <MobileBar tallHero={tallHero} cutHandoff={!reduce && !tallHero && cutHandoff} />
           <ErrorBoundary>
             <ScissorsLayer />
           </ErrorBoundary>

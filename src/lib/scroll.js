@@ -51,7 +51,7 @@ function arriveAt(el, id) {
   if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
   el.focus({ preventScroll: true });
   pendingFocus = document.activeElement === el ? null : el;
-  history.replaceState(null, '', `#${id}`);
+  history.replaceState(history.state, '', `#${id}`);
 }
 
 // immediate: jump without the smooth scroll (opening a link with #id).

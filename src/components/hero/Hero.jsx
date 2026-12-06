@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { motion, useMotionValueEvent, useTransform } from 'framer-motion';
 import { site } from '../../data/site.js';
 import { assetUrl } from '../../lib/assetUrl.js';
@@ -8,7 +8,7 @@ import { scrollToId } from '../../lib/scroll.js';
 import CutDebris from './CutDebris.jsx';
 import CutMarks, { FlapEdge, useCutMarks } from './CutMarks.jsx';
 import CutSlivers from './CutSlivers.jsx';
-import HeroContent, { HeroBookingFallback } from './HeroContent.jsx';
+import HeroContent, { HeroBookingFallback, HeroPriceFallback } from './HeroContent.jsx';
 import HeroFrame from './HeroFrame.jsx';
 import { HERO_DESKTOP_MEDIA } from './HeroLayout.js';
 import { PortalCamera } from './portalPlanes.js';
@@ -28,7 +28,7 @@ const PIN_ROOM = {
   style: { '--pin': HERO_CUT.pin.mobile, '--pin-lg': HERO_CUT.pin.desktop },
 };
 
-export default function Hero({ children, ready, tall, onTallChange }) {
+export default function Hero({ children, ready, tall, onTallChange, onCutHandoff }) {
   const reduce = usePrefersReducedMotion();
   const pinned = ready && !reduce && !tall;
   const desktop = useMediaQuery(HERO_DESKTOP_MEDIA);
@@ -47,7 +47,20 @@ export default function Hero({ children, ready, tall, onTallChange }) {
   // Until the first gap opens, the opaque Hero covers this part of About, including on reverse scroll.
   const covered = useTransform(cut.flap.visibility, (visibility) => visibility === 'hidden' ? 'inset(100svh 0 0)' : 'none');
   const [actionsAvailable, setActionsAvailable] = useState(true);
-  useMotionValueEvent(cut.cta.usable, 'change', setActionsAvailable);
+  const transferFocus = useRef(null);
+  useMotionValueEvent(cut.cta.usable, 'change', usable => {
+    if (!usable) transferFocus.current = document.activeElement?.dataset.heroAction;
+    setActionsAvailable(usable);
+  });
+  useMotionValueEvent(cut.cta.handoff, 'change', onCutHandoff);
+  useLayoutEffect(() => {
+    if (!pinned || actionsAvailable || !transferFocus.current) return;
+    const action = transferFocus.current;
+    transferFocus.current = null;
+    const target = document.querySelector('[data-sticky-action="' + (action === 'call' ? 'call' : 'book') + '"]');
+    if (target?.offsetWidth) target.focus({ preventScroll: true });
+    else document.querySelector('header a[href*="easyweek"], header button')?.focus({ preventScroll: true });
+  }, [pinned, actionsAvailable]);
   const jolt = useSnipJolt(cut.state);
   const cueOpacity = useTransform(cut.aim, [0, CUE_GONE_AT], [1, 0]);
   const skipOpacity = useTransform(cut.split, [0, SKIP_GONE_AT], [1, 0]);
@@ -65,13 +78,13 @@ export default function Hero({ children, ready, tall, onTallChange }) {
           point. Only the clipped piece takes taps: the full-frame wrapper caught the ones meant for the
           booking button still uncut beneath it. */}
       <motion.div
-        aria-hidden="true"
+        aria-hidden="true" inert=""
         style={{ ...flap.fall, originX: '50%', originY: FALL_ORIGIN_Y, visibility: flap.visibility }}
         className="pointer-events-none absolute inset-0 will-change-transform"
       >
         <motion.div
           style={{ transform: flap.transform, transformOrigin: flap.origin, clipPath: flap.clip }}
-          className="pointer-events-auto absolute inset-0 will-change-transform"
+          className="pointer-events-none absolute inset-0 will-change-transform"
         >
           <HeroContent {...photos} video={flapFrame} form={bookingEnabled} parallaxY={parallaxY} copy />
           {/* Shade over the strip, darker the further it lifts; only its opacity moves, on its own
@@ -120,6 +133,7 @@ export default function Hero({ children, ready, tall, onTallChange }) {
           actionsAvailable={!pinned || actionsAvailable} />}
       />
       {!ready && bookingEnabled && <HeroBookingFallback />}
+      {!ready && <HeroPriceFallback />}
       {/* About shares the hero's start and stays pinned for the same scroll distance. */}
       {pinned ? (
         <div data-hero-underlay>

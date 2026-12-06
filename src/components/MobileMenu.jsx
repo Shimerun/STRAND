@@ -70,14 +70,14 @@ export default function MobileMenu({ id, opener, onClose }) {
           <CloseButton ref={closeRef} onClick={onClose} />
         </div>
 
-        <nav aria-label={cta.menu} className="flex flex-1 flex-col justify-center px-5 py-8">
-          <motion.ul variants={list} initial="hidden" animate="visible">
+        <nav aria-label={cta.menu} className="flex flex-1 flex-col justify-center px-5 py-8 short:py-1">
+          <motion.ul className="short:grid short:grid-cols-2 short:gap-x-6" variants={list} initial="hidden" animate="visible">
             {nav.map(({ id: target, label }) => (
               <motion.li key={target} variants={reduce ? itemFade : item}>
                 <a
                   href={`#${target}`}
                   onClick={go(target)}
-                  className="block py-2 text-3xl font-extrabold uppercase tracking-heading transition-colors duration-300 [overflow-wrap:anywhere] hover:text-concrete"
+                  className="flex min-h-11 items-center py-2 text-3xl short:py-1 short:text-xl font-extrabold uppercase tracking-heading transition-colors duration-300 [overflow-wrap:anywhere] hover:text-concrete"
                 >
                   {label}
                 </a>
@@ -86,7 +86,7 @@ export default function MobileMenu({ id, opener, onClose }) {
           </motion.ul>
         </nav>
 
-        <div className="shrink-0 space-y-5 px-5 pb-[max(2rem,env(safe-area-inset-bottom))]">
+        <div className="shrink-0 space-y-5 px-5 pb-[max(2rem,env(safe-area-inset-bottom))] short:grid short:grid-cols-2 short:items-center short:gap-4 short:space-y-0 short:pb-[max(0.5rem,env(safe-area-inset-bottom))]">
           <BookButton className="w-full" track={{ where: 'menu' }} onClick={go(BOOKING_ID)} />
           {/* When booking is by phone only, the button above is the call already. */}
           {!phoneOnly && (
