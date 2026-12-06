@@ -29,7 +29,7 @@
 
 - [Lighthouse, 3 пари](performance/lighthouse-summary.json) · [Сирі звіти](performance/lighthouse/).
 - [Cold/warm CDP](performance/warm-cache.json) · [Зведення з кандидатами](performance/analysis.json).
-- [Проходи коридору](performance/corridor-plain.json) · [Проба eager+decode](performance/corridor-paired-decode.json) · [Трасований запуск](performance/corridor-trace.json) · [Chrome trace gzip](performance/corridor-trace-trace.json.gz).
+- [Проходи коридору](performance/corridor-plain.json) · [Проба eager+decode](performance/corridor-paired-decode.json) · [Трасований запуск](performance/corridor-trace.json) · [Chrome trace, без параметрів запитів і мережевих облікових даних](performance/corridor-trace-redacted.json.gz).
 
 ## Збірки й живі відповіді
 
