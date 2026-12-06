@@ -1,6 +1,6 @@
 import { loadEnv } from 'vite';
 import { site } from '../src/data/site.js';
-import { HERO_DESKTOP_MEDIA, HERO_MOBILE_MEDIA } from '../src/components/hero/HeroLayout.js';
+import { HERO_DESKTOP_MEDIA, HERO_MOBILE_MEDIA, portraitSources } from '../src/components/hero/HeroLayout.js';
 import { initialHero } from './initialHero.js';
 
 const THEME_COLOR = '#0A0A0A';
@@ -88,8 +88,11 @@ function headTags(siteUrl, baseUrl) {
       meta('name', 'twitter:card', 'summary_large_image'),
     );
   }
-  for (const [path, media] of [[site.images.hero, HERO_DESKTOP_MEDIA], [site.images.heroMobile, HERO_MOBILE_MEDIA]]) {
-    if (path) tags.push(`<link rel="preload" as="image" href="${escapeHtml(assetUrl(path, baseUrl))}" media="${escapeHtml(media)}" fetchpriority="high" />`);
+  const { hero, heroMobile, heroMobileSmall } = site.images;
+  if (hero) tags.push(`<link rel="preload" as="image" href="${escapeHtml(assetUrl(hero, baseUrl))}" media="${HERO_DESKTOP_MEDIA}" fetchpriority="high" />`);
+  if (heroMobile) {
+    const sources = portraitSources(assetUrl(heroMobileSmall, baseUrl), assetUrl(heroMobile, baseUrl));
+    tags.push(`<link rel="preload" as="image" imagesrcset="${escapeHtml(sources)}" imagesizes="100vw" media="${escapeHtml(HERO_MOBILE_MEDIA)}" fetchpriority="high" />`);
   }
   tags.push(jsonLd(siteUrl));
   return tags.map((tag) => `    ${tag}`).join('\n');
@@ -119,6 +122,7 @@ export default function siteMeta() {
       siteUrl = readSiteUrl(env.VITE_SITE_URL);
       const photos = {
         photoUrl: site.images.hero && assetUrl(site.images.hero, baseUrl),
+        smallPhotoUrl: assetUrl(site.images.heroMobileSmall, baseUrl),
         mobilePhotoUrl: site.images.heroMobile && assetUrl(site.images.heroMobile, baseUrl),
       };
       shell = initialHero(photos, Boolean(env.VITE_BOOKING_ENDPOINT) || config.command === 'serve');

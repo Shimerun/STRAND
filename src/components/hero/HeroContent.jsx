@@ -8,7 +8,7 @@ import Button from '../Button.jsx';
 import Img from '../Img.jsx';
 import OpenBadge from '../OpenBadge.jsx';
 import PhoneIcon from '../PhoneIcon.jsx';
-import HeroLayout, { HERO_MOBILE_MEDIA, HERO_PHOTO } from './HeroLayout.js';
+import HeroLayout, { HERO_DESKTOP_MEDIA, HERO_PHOTO, portraitSources } from './HeroLayout.js';
 
 const SERVICES_ID = 'services';
 const PHONE = 'tel:' + site.phone;
@@ -53,7 +53,7 @@ export function HeroPriceFallback() {
 }
 
 /** The painted face is shared by the build, hydrated hero and the decorative flap. */
-export default function HeroContent({ photoUrl, mobilePhotoUrl, video, form, initial = false, parallaxY, copy = false, cta: cut, actionsAvailable = true }) {
+export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, video, form, initial = false, parallaxY, copy = false, cta: cut, actionsAvailable = true }) {
   const { cta, status } = site.ui;
   const external = !form && site.booking.externalUrl;
   const phoneOnly = !form && !external;
@@ -72,8 +72,8 @@ export default function HeroContent({ photoUrl, mobilePhotoUrl, video, form, ini
       photo={
         <motion.div className={HERO_PHOTO + (parallaxY ? ' will-change-transform' : '')} style={parallaxY ? { y: parallaxY } : undefined}>
           <picture className="block h-full w-full">
-            {mobilePhotoUrl && <source media={HERO_MOBILE_MEDIA} srcSet={mobilePhotoUrl} width="864" height="1080" />}
-            <Img src={photoUrl} alt={copy ? '' : site.ui.alt.hero} width={1440} height={810} priority
+            {photoUrl && <source media={HERO_DESKTOP_MEDIA} srcSet={photoUrl} width="1440" height="810" />}
+            <Img src={mobilePhotoUrl || photoUrl} srcSet={portraitSources(smallPhotoUrl, mobilePhotoUrl)} sizes="100vw" alt={copy ? '' : site.ui.alt.hero} width={864} height={1080} priority
               checkEarlyFailure={!copy} className="h-full w-full object-contain object-[center_45%] lg:object-cover lg:object-center" />
           </picture>
           {video}
@@ -85,7 +85,7 @@ export default function HeroContent({ photoUrl, mobilePhotoUrl, video, form, ini
         magnetic={!initial} onClick={form && !initial ? (event) => followSection(event, BOOKING_ID) : undefined}
         track={{ name: phoneOnly ? EVENTS.callClick : EVENTS.bookClick, where: 'hero' }}
         data-own-cta={(!cut && !copy) || undefined}
-        className={'flex-col !gap-0.5 [overflow-wrap:anywhere]' + (cut ? ' relative' : '')}>
+        className={'flex-col !gap-0.5 !py-1 [overflow-wrap:anywhere]' + (cut ? ' relative' : '')}>
         {phoneOnly ? cta.bookByPhone : cta.book}
         {external && <span className="text-xs font-medium normal-case tracking-normal">{cta.bookingCue}</span>}
         {cut && <motion.span ref={cut.ref} aria-hidden="true" data-own-cta style={{ y: cut.away }} className="pointer-events-none absolute inset-0" />}

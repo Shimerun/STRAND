@@ -6,6 +6,7 @@ const TAGLINE =
 
 export const HERO_MOBILE_MEDIA = '(width < 1024px)';
 export const HERO_DESKTOP_MEDIA = '(min-width: 1024px)';
+export const portraitSources = (small, large) => small && large ? `${small} 480w, ${large} 864w` : undefined;
 export const HERO_PHOTO = 'absolute inset-x-0 top-0 h-[120%]';
 const PHOTO_SHADE = 'absolute inset-0 bg-gradient-to-b from-bg/80 via-bg/40 to-bg ' +
   '[@media(orientation:portrait)_and_(max-height:767px)]:via-bg/[.55] ' +
