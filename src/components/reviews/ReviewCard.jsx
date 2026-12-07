@@ -1,5 +1,4 @@
 import { site } from '../../data/site.js';
-import { formatDate } from '../../lib/format.js';
 import StarIcon from '../StarIcon.jsx';
 
 const STARS = 5;
@@ -59,27 +58,6 @@ export function GoogleReview({ review, placeUrl }) {
           </a>
         )}
       </p>
-    </figure>
-  );
-}
-
-// A review kept in site.js (shown when Google reviews are not set up or cannot be reached): a line or two, so it
-// is set large and bare instead of boxed like the long Google ones.
-export function SiteReview({ review }) {
-  return (
-    <figure>
-      <blockquote className="text-balance text-2xl font-medium leading-snug [overflow-wrap:anywhere] md:text-4xl md:leading-tight">
-        <p>«{review.text}»</p>
-      </blockquote>
-      <figcaption className="mt-4 text-xs uppercase tracking-heading text-concrete">
-        <cite className="font-bold not-italic text-text">{review.name}</cite>
-        {review.date && (
-          <>
-            {' · '}
-            <time dateTime={review.date}>{formatDate(review.date)}</time>
-          </>
-        )}
-      </figcaption>
     </figure>
   );
 }

@@ -33,12 +33,12 @@ export default function BarberWorks({ barber, inProfile = false }) {
           <div className="mt-1 grid grid-cols-3 gap-1.5">
             {photos.slice(0, 3).map((work, i) => (
               <button key={work.src} type="button" aria-haspopup="dialog"
-                aria-label={`${labels.openPhoto} ${i + 1} / ${photos.length} · ${barber.name}`}
                 onClick={event => open(i, event.currentTarget)}
                 className="relative z-10 aspect-[4/5] overflow-hidden rounded bg-surface">
+                <span className="sr-only">{`${labels.openPhoto} ${i + 1} / ${photos.length} · ${barber.name}`}</span>
                 <Img src={assetUrl(work.thumb ?? work.src)} alt="" className="h-full w-full object-cover" />
                 {i === 2 && photos.length > 3 && (
-                  <span aria-hidden="true" className="absolute bottom-1 right-1 rounded bg-bg/85 px-1.5 py-0.5 text-xs font-bold text-text">+{photos.length - 3}</span>
+                  <span className="absolute bottom-1 right-1 rounded bg-bg/85 px-1.5 py-0.5 text-xs font-bold text-text">+{photos.length - 3}</span>
                 )}
               </button>
             ))}

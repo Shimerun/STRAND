@@ -83,7 +83,10 @@ export function useBookingForm(availability) {
 
   // The form replaces the ticket: focus its first choice, as the focused "again" button is gone.
   useEffect(() => {
-    if (round) formRef.current?.querySelector('input:checked, input')?.focus({ preventScroll: true });
+    if (!round) return;
+    const first = formRef.current?.querySelector('input:checked') ?? formRef.current?.querySelector('input');
+    first?.focus({ preventScroll: true });
+    first?.closest('label')?.scrollIntoView({ block: 'center', behavior: 'instant' });
   }, [round]);
 
   // Re-validates live only once a field already shows an error.

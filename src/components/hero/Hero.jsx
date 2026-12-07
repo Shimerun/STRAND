@@ -74,9 +74,7 @@ export default function Hero({ children, ready, tall, onTallChange, onCutHandoff
   const { flap, parallaxY } = cut;
   const layers = pinned && (
     <>
-      {/* The cut-off strip: the wrapper carries its fall, the inner piece its sag and fold about the cutting
-          point. Only the clipped piece takes taps: the full-frame wrapper caught the ones meant for the
-          booking button still uncut beneath it. */}
+      {/* The falling strip is decorative. All interaction stays on the intact face or the mobile bar. */}
       <motion.div
         aria-hidden="true" inert=""
         style={{ ...flap.fall, originX: '50%', originY: FALL_ORIGIN_Y, visibility: flap.visibility }}

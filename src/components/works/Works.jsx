@@ -18,9 +18,7 @@ import { useColumnSides } from './useColumnSides.js';
 import { usePrefersReducedMotion } from '../../lib/useMediaQuery.js';
 
 const PHOTO_SIZE = { width: 1200, height: 1500 };
-// The first LIMIT works walk past in the mirror corridor; the rest come as a grid under it when asked for. Without
-// the corridor (reduced motion, no photos yet) it is an even grid of 4:5 frames: LIMIT at first (three rows of two on
-// phones, two rows of three from md), then a button for the rest. The lightbox pages through all of them.
+// The corridor previews the first six works. The expanded grid and lightbox cover the whole portfolio.
 const LIMIT = 6;
 const FRAME = 'aspect-[4/5] rounded';
 const GRID_GAP = 16; // px between the header and the grid after the jump from the corridor
@@ -55,14 +53,12 @@ export default function Works() {
   const { works, social, ui } = site;
   const corridor = !reduce && works.length > 0;
   const [expanded, setExpanded] = useState(false);
-  // The grid's first work is works[start].
-  const start = corridor ? LIMIT : 0;
-  const grid = works.slice(start, expanded ? undefined : LIMIT);
+  const grid = expanded ? works : works.slice(0, corridor ? 0 : LIMIT);
 
   // Move focus to the first added work so keyboard users can explore the expanded grid.
   useEffect(() => {
-    if (expanded) listRef.current?.children[LIMIT - start]?.querySelector('button')?.focus({ preventScroll: true });
-  }, [expanded, start]);
+    if (expanded) listRef.current?.children[corridor ? 0 : LIMIT]?.querySelector('button')?.focus({ preventScroll: true });
+  }, [expanded, corridor]);
 
   // From the corridor's start: the grid opens as "show all" opens it, and the page jumps past the walk to it, keyboard
   // focus on its first work. A jump, not a smooth scroll, which would rush the camera through the corridor.
@@ -74,9 +70,9 @@ export default function Works() {
   useEffect(() => {
     const list = listRef.current;
     if (!jumps || !list) return;
-    list.children[LIMIT - start]?.querySelector('button')?.focus({ preventScroll: true });
+    list.firstElementChild?.querySelector('button')?.focus({ preventScroll: true });
     scrollToY(list.getBoundingClientRect().top + window.scrollY - headerHeight() - GRID_GAP, { immediate: true });
-  }, [jumps, start]);
+  }, [jumps]);
 
   const toggleWorks = (event) => {
     setExpanded(!expanded);
@@ -109,7 +105,7 @@ export default function Works() {
                   <motion.button
                     type="button"
                     aria-haspopup="dialog"
-                    onClick={(event) => open(start + index, event.currentTarget)}
+                    onClick={(event) => open(index, event.currentTarget)}
                     whileHover={reduce ? undefined : hoverLift}
                     className="block w-full rounded"
                   >
@@ -133,7 +129,7 @@ export default function Works() {
             })}
       </ul>
 
-      {works.length > LIMIT && (
+      {(corridor || works.length > LIMIT) && (
         <Button
           variant="ghost"
           aria-expanded={expanded}
@@ -180,7 +176,7 @@ export default function Works() {
   return (
     <section id="works" className="band relative scroll-mt-header pb-20 md:pb-28">
       <div aria-hidden="true" className="band-bg" />
-      <Corridor works={works.slice(0, LIMIT)} title={title} onOpen={open} onGrid={works.length > LIMIT ? toGrid : null} />
+      <Corridor works={works.slice(0, LIMIT)} title={title} onOpen={open} onGrid={toGrid} />
       <div className="mx-auto max-w-6xl pl-[var(--content-left)] pr-[var(--content-gutter)]">{rest}</div>
     </section>
   );

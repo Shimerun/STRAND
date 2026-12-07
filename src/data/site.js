@@ -139,29 +139,23 @@ export const site = {
   // barber: team slug; the barber's profile lists their works. thumb: a 600px copy for phones and the orbit
   // (photos that are small already have none).
   works: [
-    { src: "/images/works/work-01.webp", thumb: "/images/works/thumbs/work-01.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-02.webp", thumb: "/images/works/thumbs/work-02.webp", width: 1000, height: 1333, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-03.webp", width: 612, height: 654, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
-    { src: "/images/works/work-04.webp", thumb: "/images/works/thumbs/work-04.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-05.webp", thumb: "/images/works/thumbs/work-05.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-06.webp", thumb: "/images/works/thumbs/work-06.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
+    { src: "/images/works/work-01.webp", thumb: "/images/works/thumbs/work-01.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 1, Strand" },
+    { src: "/images/works/work-02.webp", thumb: "/images/works/thumbs/work-02.webp", width: 1000, height: 1333, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 2, Strand" },
+    { src: "/images/works/work-03.webp", width: 612, height: 654, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 3, Strand" },
+    { src: "/images/works/work-04.webp", thumb: "/images/works/thumbs/work-04.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 4, Strand" },
+    { src: "/images/works/work-05.webp", thumb: "/images/works/thumbs/work-05.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 5, Strand" },
+    { src: "/images/works/work-06.webp", thumb: "/images/works/thumbs/work-06.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 6, Strand" },
     // TODO: work-07, 09, 11, 13–15 are ~400px screenshots, soft on retina and in the lightbox; swap for originals.
-    { src: "/images/works/work-07.webp", width: 426, height: 391, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
-    { src: "/images/works/work-08.webp", thumb: "/images/works/thumbs/work-08.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-09.webp", width: 399, height: 351, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
-    { src: "/images/works/work-10.webp", thumb: "/images/works/thumbs/work-10.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-11.webp", width: 398, height: 415, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
-    { src: "/images/works/work-12.webp", thumb: "/images/works/thumbs/work-12.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, Strand" },
-    { src: "/images/works/work-13.webp", width: 462, height: 401, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
-    { src: "/images/works/work-14.webp", width: 404, height: 333, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
-    { src: "/images/works/work-15.webp", width: 480, height: 462, barber: "oleh-dok", alt: "Робота барбера Олега Дока, Strand" },
+    { src: "/images/works/work-07.webp", width: 426, height: 391, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 7, Strand" },
+    { src: "/images/works/work-08.webp", thumb: "/images/works/thumbs/work-08.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 8, Strand" },
+    { src: "/images/works/work-09.webp", width: 399, height: 351, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 9, Strand" },
+    { src: "/images/works/work-10.webp", thumb: "/images/works/thumbs/work-10.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 10, Strand" },
+    { src: "/images/works/work-11.webp", width: 398, height: 415, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 11, Strand" },
+    { src: "/images/works/work-12.webp", thumb: "/images/works/thumbs/work-12.webp", width: 1200, height: 1600, barber: "liubov-zainchkovska", alt: "Робота барбера Люби Зайнчковської, фото 12, Strand" },
+    { src: "/images/works/work-13.webp", width: 462, height: 401, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 13, Strand" },
+    { src: "/images/works/work-14.webp", width: 404, height: 333, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 14, Strand" },
+    { src: "/images/works/work-15.webp", width: 480, height: 462, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 15, Strand" },
   ],
-  reviews: [
-    { name: "Анонімно", date: "2026-09-05", text: "Дуже атмосферно і професійно" },
-    { name: "Сергій", date: "2026-08-23", text: "Майстер свого діла" }
-  ],
-  rating: { value: 5.0, count: 5 },
-
   // ---- UI copy (every visible string that is not business data) ----
   // Need a new string later? Add it here first, then use it in the component.
   ui: {

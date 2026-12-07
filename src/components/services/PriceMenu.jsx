@@ -80,7 +80,7 @@ function BarberPrices({ service }) {
               onClick={() => openBooking({ service: service.id, barber: slug })}
             >
               <span className="ml-auto flex max-w-full items-center gap-3 tabular-nums [overflow-wrap:anywhere]">
-                {formatPrice(service.prices[slug])}
+                {formatPrice(service.prices[slug], { from: service.from })}
                 <ArrowIcon className="text-concrete transition-[transform,color] duration-150 group-hover:translate-x-1 group-hover:text-text" />
               </span>
             </BookButton>
@@ -120,9 +120,10 @@ function PriceRow({ service }) {
         </summary>
         <div className="pb-5 pr-7">
           <p className="max-w-prose text-sm leading-relaxed text-concrete [overflow-wrap:anywhere]">{service.description}</p>
-          {visited && (new Set(Object.values(service.prices)).size > 1
-            ? <BarberPrices service={service} />
-            : <BookLink service={service} />)}
+          {visited && <>
+            <BarberPrices service={service} />
+            {new Set(Object.values(service.prices)).size === 1 && <BookLink service={service} />}
+          </>}
         </div>
       </details>
     </li>
