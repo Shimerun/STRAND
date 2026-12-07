@@ -53,7 +53,7 @@ export function HeroPriceFallback() {
 }
 
 /** The painted face is shared by the build, hydrated hero and the decorative flap. */
-export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, video, form, initial = false, parallaxY, copy = false, cta: cut, actionsAvailable = true }) {
+export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, desktopPhoto, video, form, initial = false, parallaxY, copy = false, cta: cut, actionsAvailable = true }) {
   const { cta, status } = site.ui;
   const external = !form && site.booking.externalUrl;
   const phoneOnly = !form && !external;
@@ -73,7 +73,7 @@ export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, v
         <motion.div className={HERO_PHOTO + (parallaxY ? ' will-change-transform' : '')} style={parallaxY ? { y: parallaxY } : undefined}>
           <picture className="block h-full w-full">
             {photoUrl && <source media={HERO_DESKTOP_MEDIA} srcSet={photoUrl} width="1440" height="810" />}
-            <Img src={mobilePhotoUrl || photoUrl} srcSet={portraitSources(smallPhotoUrl, mobilePhotoUrl)} sizes="100vw" alt={copy ? '' : site.ui.alt.hero} width={864} height={1080} priority
+            <Img src={desktopPhoto ? photoUrl : mobilePhotoUrl || photoUrl} srcSet={desktopPhoto ? undefined : portraitSources(smallPhotoUrl, mobilePhotoUrl)} sizes="100vw" alt={copy ? '' : site.ui.alt.hero} width={864} height={1080} priority
               checkEarlyFailure={!copy} className="h-full w-full object-contain object-[center_45%] lg:object-cover lg:object-center" />
           </picture>
           {video}
