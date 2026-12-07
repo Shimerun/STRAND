@@ -1,0 +1,632 @@
+{
+  "tapsChrome": [
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "delayed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "failed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 390,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 390,
+      "mode": "delayed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 390,
+      "mode": "failed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 430,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 430,
+      "mode": "delayed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 430,
+      "mode": "failed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    }
+  ],
+  "tapsWebKit": [
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 1,
+      "models": 1,
+      "hits": [
+        "hero"
+      ],
+      "focus": "book",
+      "error": "no target at 240"
+    },
+    {
+      "width": 320,
+      "mode": "delayed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "failed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 390,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 390,
+      "mode": "delayed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "sticky",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 390,
+      "mode": "failed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "sticky",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 430,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "sticky",
+        "sticky",
+        "sticky",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 430,
+      "mode": "delayed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "sticky",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 430,
+      "mode": "failed",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "sticky",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    }
+  ],
+  "repeatWebKit": [
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    },
+    {
+      "width": 320,
+      "mode": "normal",
+      "popups": 4,
+      "models": 1,
+      "hits": [
+        "hero",
+        "sticky",
+        "hero",
+        "hero"
+      ],
+      "focus": "book"
+    }
+  ],
+  "contrast": [
+    {
+      "name": "320x568",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 7057,
+          "worst": 4.185451768594163,
+          "p05": 6.495203092544055,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 191,
+          "worst": 5.9457038352117255,
+          "p05": 6.678540554779592,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "390x844",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 7037,
+          "worst": 6.44196514177719,
+          "p05": 6.738230890778963,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 194,
+          "worst": 6.514743227698304,
+          "p05": 6.693702813569288,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "412x915",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 7017,
+          "worst": 7.5131964823618675,
+          "p05": 11.0896165057581,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 186,
+          "worst": 7.246491880080677,
+          "p05": 7.4390149222494975,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "430x932",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 7035,
+          "worst": 16.734034721106067,
+          "p05": 17.243946524470985,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 186,
+          "worst": 7.172620008924259,
+          "p05": 7.5363075071463275,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "667x375",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 5328,
+          "worst": 3.4939960124073095,
+          "p05": 7.080896119711482,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 144,
+          "worst": 9.737310241467707,
+          "p05": 10.037319408305489,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "844x390",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 5854,
+          "worst": 3.854298922298141,
+          "p05": 7.9212051429596695,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 144,
+          "worst": 10.523001013852202,
+          "p05": 10.60462267948007,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "768x1024",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 21515,
+          "worst": 6.265298475372776,
+          "p05": 8.300759722558121,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 549,
+          "worst": 9.26193251073816,
+          "p05": 9.429529618578622,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    },
+    {
+      "name": "1440x900",
+      "contrasts": [
+        {
+          "selector": "#top h1",
+          "minimum": 3,
+          "count": 31586,
+          "worst": 3.7007866919473185,
+          "p05": 5.657291017781234,
+          "below": 0,
+          "rgb": "rgb(242, 242, 242)"
+        },
+        {
+          "selector": "#top [data-hero-band=bottom]",
+          "minimum": 4.5,
+          "count": 546,
+          "worst": 5.114095463493575,
+          "p05": 5.712464564182979,
+          "below": 0,
+          "rgb": "rgba(242, 242, 242, 0.8)"
+        }
+      ]
+    }
+  ],
+  "axeChrome": [
+    {
+      "state": "landing",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "state": "menu",
+      "violations": [],
+      "incomplete": [],
+      "passed": 17
+    },
+    {
+      "state": "prices",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 7
+    },
+    {
+      "state": "profile",
+      "violations": [],
+      "incomplete": [],
+      "passed": 19
+    },
+    {
+      "state": "lightbox",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 14
+    }
+  ],
+  "axeWebKitSettled": [
+    {
+      "state": "landing",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "state": "menu",
+      "violations": [],
+      "incomplete": [],
+      "passed": 17
+    },
+    {
+      "state": "prices",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 7
+    },
+    {
+      "state": "profile",
+      "violations": [],
+      "incomplete": [],
+      "passed": 19
+    },
+    {
+      "state": "lightbox",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 14
+    }
+  ]
+}

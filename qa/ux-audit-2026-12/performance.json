@@ -1,0 +1,322 @@
+[
+  {
+    "build": "baseline",
+    "i": 0,
+    "visit": "cold",
+    "lcp": 4124,
+    "cls": 0,
+    "cta": 838,
+    "fcp": 1024,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        408398
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 0,
+    "visit": "warm",
+    "lcp": 276,
+    "cls": 0,
+    "cta": 255,
+    "fcp": 276,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 1,
+    "visit": "cold",
+    "lcp": 4020,
+    "cls": 0,
+    "cta": 748,
+    "fcp": 768,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        408398
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 1,
+    "visit": "warm",
+    "lcp": 224,
+    "cls": 0,
+    "cta": 203,
+    "fcp": 224,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 2,
+    "visit": "cold",
+    "lcp": 4024,
+    "cls": 0,
+    "cta": 746,
+    "fcp": 772,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        408398
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 2,
+    "visit": "warm",
+    "lcp": 236,
+    "cls": 0,
+    "cta": 221,
+    "fcp": 236,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 3,
+    "visit": "cold",
+    "lcp": 4024,
+    "cls": 0,
+    "cta": 746,
+    "fcp": 776,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        408398
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 3,
+    "visit": "warm",
+    "lcp": 224,
+    "cls": 0,
+    "cta": 209,
+    "fcp": 224,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 4,
+    "visit": "cold",
+    "lcp": 3932,
+    "cls": 0,
+    "cta": 741,
+    "fcp": 768,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        408398
+      ]
+    ]
+  },
+  {
+    "build": "baseline",
+    "i": 4,
+    "visit": "warm",
+    "lcp": 236,
+    "cls": 0,
+    "cta": 212,
+    "fcp": 236,
+    "hero": [
+      [
+        "hero-mobile.webp",
+        408098,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 0,
+    "visit": "cold",
+    "lcp": 1312,
+    "cls": 0,
+    "cta": 748,
+    "fcp": 884,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        56158
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 0,
+    "visit": "warm",
+    "lcp": 276,
+    "cls": 0,
+    "cta": 255,
+    "fcp": 276,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 1,
+    "visit": "cold",
+    "lcp": 1324,
+    "cls": 0,
+    "cta": 748,
+    "fcp": 768,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        56158
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 1,
+    "visit": "warm",
+    "lcp": 224,
+    "cls": 0,
+    "cta": 211,
+    "fcp": 224,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 2,
+    "visit": "cold",
+    "lcp": 1328,
+    "cls": 0,
+    "cta": 742,
+    "fcp": 768,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        56158
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 2,
+    "visit": "warm",
+    "lcp": 228,
+    "cls": 0,
+    "cta": 215,
+    "fcp": 228,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 3,
+    "visit": "cold",
+    "lcp": 1308,
+    "cls": 0,
+    "cta": 761,
+    "fcp": 792,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        56158
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 3,
+    "visit": "warm",
+    "lcp": 232,
+    "cls": 0,
+    "cta": 216,
+    "fcp": 232,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        0
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 4,
+    "visit": "cold",
+    "lcp": 1320,
+    "cls": 0,
+    "cta": 740,
+    "fcp": 764,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        56158
+      ]
+    ]
+  },
+  {
+    "build": "candidate",
+    "i": 4,
+    "visit": "warm",
+    "lcp": 256,
+    "cls": 0,
+    "cta": 214,
+    "fcp": 256,
+    "hero": [
+      [
+        "hero-portrait-864.webp",
+        55858,
+        0
+      ]
+    ]
+  }
+]
