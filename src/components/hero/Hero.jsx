@@ -36,8 +36,8 @@ export default function Hero({ children, ready, tall, onTallChange, onCutHandoff
   const frameRef = useRef(null);
   const underlayRef = useRef(null);
   const cut = useHeroCut(sectionRef, frameRef, underlayRef, ready, pinned, onTallChange);
-  const media = useHeroVideo(pinned && desktop, cut.aim, cut.frameVisibility);
-  const photos = { photoUrl: assetUrl(media.ended ? site.images.heroEnd : site.images.hero), mobilePhotoUrl: assetUrl(site.images.heroMobile), smallPhotoUrl: assetUrl(site.images.heroMobileSmall), desktopPhoto: ready && desktop };
+  const media = useHeroVideo(pinned && desktop, cut.aim);
+  const photos = { photoUrl: assetUrl(site.images.hero), mobilePhotoUrl: assetUrl(site.images.heroMobile), smallPhotoUrl: assetUrl(site.images.heroMobileSmall), desktopPhoto: ready && desktop };
   const videoClass = 'pointer-events-none absolute inset-0 h-full w-full object-cover';
   const heroVideo = media.visible && (
     <video ref={media.video} aria-hidden="true" src={assetUrl(site.images.heroVideo)} poster={photos.photoUrl}

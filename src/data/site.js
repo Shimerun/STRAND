@@ -44,7 +44,6 @@ export const site = {
   social: { instagram: "https://www.instagram.com/strand_barbershop/" },
   images: {
     hero: "/images/strand/hero-desktop.webp",
-    heroEnd: "/images/strand/hero-end.webp",
     heroMobile: "/images/strand/hero-portrait-864.webp",
     heroMobileSmall: "/images/strand/hero-portrait-480.webp",
     heroVideo: "/images/strand/hero.mp4",
