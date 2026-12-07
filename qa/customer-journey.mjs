@@ -1,8 +1,12 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { site } from '../src/data/site.js';
+import easyweekPrices from '../src/data/easyweek-prices.json' with { type: 'json' };
 import { easyweekLink } from '../src/lib/easyweek.js';
 import { formatDuration, formatPriceRange, formatServicePrice } from '../src/lib/format.js';
+import { applyPrices } from '../src/lib/pricing.js';
+
+applyPrices(easyweekPrices);
 
 // Run against a local production preview with Playwright installed in the QA environment.
 const require = createRequire(import.meta.url);

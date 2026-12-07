@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { site } from '../../data/site.js';
 import { BOOKING_ID, scrollToId } from '../../lib/scroll.js';
-import { formatDuration, formatPriceRange, formatServicePrice } from '../../lib/format.js';
+import { formatDuration, formatPrice, formatPriceRange } from '../../lib/format.js';
 import { EVENTS } from '../../lib/track.js';
 import Button from '../Button.jsx';
 import Img from '../Img.jsx';
@@ -31,23 +31,26 @@ export function HeroBookingFallback() {
   );
 }
 
-export function HeroPriceFallback() {
+export function HeroPriceFallback({ prices }) {
   return (
     <section id={SERVICES_ID} tabIndex={-1} className="mx-auto hidden max-w-3xl px-5 py-8 target:block">
       <h2>{site.ui.cta.services}</h2>
-      {site.services.map(service => (
-        <details key={service.id} className="border-b border-line">
-          <summary className="cursor-pointer py-4 font-bold">
-            {service.name} · {formatPriceRange(service.prices, { from: service.from })} · {formatDuration(service.durationMin)}
-          </summary>
-          {service.note && <p>{service.note}</p>}
-          <ul className="space-y-2 py-3">
-            {site.team.filter(member => Object.hasOwn(service.prices, member.slug)).map(member => (
-              <li key={member.slug}>{member.name} · {formatServicePrice(service, member.slug)}</li>
-            ))}
-          </ul>
-        </details>
-      ))}
+      {site.services.map(service => {
+        const row = prices?.[service.id] ?? service.prices;
+        return (
+          <details key={service.id} className="border-b border-line">
+            <summary className="cursor-pointer py-4 font-bold">
+              {service.name} · {formatPriceRange(row, { from: service.from })} · {formatDuration(service.durationMin)}
+            </summary>
+            {service.note && <p>{service.note}</p>}
+            <ul className="space-y-2 py-3">
+              {site.team.filter(member => Object.hasOwn(row, member.slug)).map(member => (
+                <li key={member.slug}>{member.name} · {formatPrice(row[member.slug], { from: service.from })}</li>
+              ))}
+            </ul>
+          </details>
+        );
+      })}
     </section>
   );
 }

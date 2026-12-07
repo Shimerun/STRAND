@@ -1,0 +1,80 @@
+{
+  "haircut": {
+    "oleh-dok": 900,
+    "liubov-zainchkovska": 1200,
+    "liliia-pavlenko": 900,
+    "daryna-badio": 650,
+    "roman-mykhailovskyi": 400,
+    "dmytro-puhach": 400
+  },
+  "scissors": {
+    "oleh-dok": 1000,
+    "liubov-zainchkovska": 1300
+  },
+  "clipper": {
+    "oleh-dok": 800,
+    "liubov-zainchkovska": 1000,
+    "liliia-pavlenko": 800,
+    "daryna-badio": 600,
+    "roman-mykhailovskyi": 350,
+    "dmytro-puhach": 350
+  },
+  "beard": {
+    "oleh-dok": 800,
+    "liubov-zainchkovska": 1000,
+    "liliia-pavlenko": 800,
+    "daryna-badio": 600,
+    "roman-mykhailovskyi": 350,
+    "dmytro-puhach": 350
+  },
+  "kids": {
+    "oleh-dok": 800,
+    "liubov-zainchkovska": 1100,
+    "liliia-pavlenko": 800,
+    "daryna-badio": 600,
+    "roman-mykhailovskyi": 350,
+    "dmytro-puhach": 350
+  },
+  "gray-head": {
+    "oleh-dok": 600,
+    "liubov-zainchkovska": 600,
+    "liliia-pavlenko": 600,
+    "daryna-badio": 600
+  },
+  "gray-beard": {
+    "oleh-dok": 550,
+    "liubov-zainchkovska": 550,
+    "liliia-pavlenko": 550,
+    "daryna-badio": 550
+  },
+  "perm": {
+    "liubov-zainchkovska": 3000,
+    "liliia-pavlenko": 3000
+  },
+  "face-care": {
+    "oleh-dok": 600,
+    "liubov-zainchkovska": 600,
+    "liliia-pavlenko": 600,
+    "daryna-badio": 600
+  },
+  "scalp-care": {
+    "oleh-dok": 350,
+    "liubov-zainchkovska": 350,
+    "liliia-pavlenko": 350,
+    "daryna-badio": 350,
+    "dmytro-puhach": 350
+  },
+  "scalp-peeling": {
+    "oleh-dok": 150,
+    "liubov-zainchkovska": 150,
+    "liliia-pavlenko": 150,
+    "daryna-badio": 150,
+    "dmytro-puhach": 150
+  },
+  "styling": {
+    "oleh-dok": 150,
+    "liubov-zainchkovska": 150,
+    "liliia-pavlenko": 150,
+    "daryna-badio": 150
+  }
+}

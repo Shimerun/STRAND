@@ -1,5 +1,5 @@
-// ALL content lives here. Components never hardcode strings, prices or paths.
-// Prices in ₴, PER BARBER, verified against the EasyWeek booking widget (6 Dec 2026).
+// Site content and fallback prices for the native booking form live here.
+// The EasyWeek booking route gets its prices from easyweek-prices.json.
 // A barber missing from `prices` does not offer that service. `from: true` means "від N".
 // hours: { open, close } per weekday, `null` = closed.
 
