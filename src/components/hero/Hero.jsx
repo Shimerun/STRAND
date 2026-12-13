@@ -8,7 +8,7 @@ import { scrollToId } from '../../lib/scroll.js';
 import CutDebris from './CutDebris.jsx';
 import CutMarks, { FlapEdge, useCutMarks } from './CutMarks.jsx';
 import CutSlivers from './CutSlivers.jsx';
-import HeroContent, { HeroBookingFallback } from './HeroContent.jsx';
+import HeroContent, { HeroBookingFallback, HeroPriceFallback } from './HeroContent.jsx';
 import HeroFrame from './HeroFrame.jsx';
 import { HERO_DESKTOP_MEDIA } from './HeroLayout.js';
 import { PortalCamera } from './portalPlanes.js';
@@ -120,6 +120,7 @@ export default function Hero({ children, ready, tall, onTallChange }) {
           actionsAvailable={!pinned || actionsAvailable} />}
       />
       {!ready && bookingEnabled && <HeroBookingFallback />}
+      {!ready && <HeroPriceFallback />}
       {/* About shares the hero's start and stays pinned for the same scroll distance. */}
       {pinned ? (
         <div data-hero-underlay>

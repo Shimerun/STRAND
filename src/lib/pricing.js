@@ -16,7 +16,7 @@ export function subscribePrices(listener) {
 }
 
 /**
- * Takes { serviceId: { barberSlug: price } } (the "Ціни" sheet). Unknown services and barbers and prices that
+ * Takes { serviceId: { barberSlug: price } }. Unknown services and barbers and prices that
  * are not positive numbers are ignored; a service left with no valid price keeps the prices from site.js.
  */
 export function applyPrices(table) {
@@ -29,7 +29,7 @@ export function applyPrices(table) {
     const prices = {};
     Object.entries(row).forEach(([slug, value]) => {
       const price = Number(value);
-      if (slugs.has(slug) && Number.isFinite(price) && price > 0 && price < MAX_PRICE) prices[slug] = Math.round(price);
+      if (slugs.has(slug) && Number.isFinite(price) && price > 0 && price < MAX_PRICE) prices[slug] = price;
     });
     if (Object.keys(prices).length === 0) return;
     service.prices = prices;

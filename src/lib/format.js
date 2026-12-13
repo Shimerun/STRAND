@@ -3,7 +3,7 @@ import { isFromPrice, minPrice, priceFor } from './pricing.js';
 
 const NBSP = ' ';
 const { units } = site.ui;
-const priceFormatter = new Intl.NumberFormat('uk-UA', { maximumFractionDigits: 0 });
+const priceFormatter = new Intl.NumberFormat('uk-UA', { maximumFractionDigits: 2 });
 
 export function pluralUk(n, [one, few, many]) {
   const mod100 = Math.abs(n) % 100;
