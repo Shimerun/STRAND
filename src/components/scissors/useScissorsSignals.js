@@ -17,9 +17,8 @@ function offsetTopIn(el, frame) {
 }
 
 /**
- * The free band between the hero's headline and its address, in frame px ({ top, bottom }), where a phone too short
- * for the usual resting pose lays the shears (pose.js fitHeroPose); null without a hero. The first match is the
- * uncut piece (the strip's copy follows it).
+ * The free band between the hero's headline and address in frame px ({ top, bottom }). The mobile resting pose
+ * fits inside it. The first match is the uncut hero face, followed by the strip's copy.
  */
 export function measureHeroBand(frame = document.querySelector(FRAME_SELECTOR)) {
   const top = frame?.querySelector('[data-hero-band="top"]');

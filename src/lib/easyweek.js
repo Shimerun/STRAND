@@ -7,8 +7,8 @@ import { site } from '../data/site.js';
 // EasyWeek's id of a service as `barber` does it, or (no barber) the one id every barber who does it shares.
 function easyweekService(barber, service) {
   const ids = site.booking.externalServices ?? {};
-  if (barber) return ids[barber]?.[service] ?? null;
   const offered = site.services.find(({ id }) => id === service)?.prices ?? {};
+  if (barber) return Object.hasOwn(offered, barber) ? ids[barber]?.[service] ?? null : null;
   const shared = new Set(Object.keys(offered).map((slug) => ids[slug]?.[service]));
   return shared.size === 1 ? ([...shared][0] ?? null) : null;
 }

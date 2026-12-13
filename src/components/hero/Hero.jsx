@@ -40,27 +40,33 @@ export default function Hero({ children, ready, tall, onTallChange, onCutHandoff
   const photos = { photoUrl: assetUrl(site.images.hero), mobilePhotoUrl: assetUrl(site.images.heroMobile), smallPhotoUrl: assetUrl(site.images.heroMobileSmall), desktopPhoto: ready && desktop };
   const videoClass = 'pointer-events-none absolute inset-0 h-full w-full object-cover';
   const heroVideo = media.visible && (
-    <video ref={media.video} aria-hidden="true" src={assetUrl(site.images.heroVideo)} poster={photos.photoUrl}
+    <video ref={media.video} aria-hidden="true" src={media.src} poster={photos.photoUrl}
       muted playsInline className={videoClass} {...media.events} />
   );
   const flapFrame = media.visible && <canvas ref={media.flap} aria-hidden="true" className={videoClass} />;
   // Until the first gap opens, the opaque Hero covers this part of About, including on reverse scroll.
   const covered = useTransform(cut.flap.visibility, (visibility) => visibility === 'hidden' ? 'inset(100svh 0 0)' : 'none');
-  const [actionsAvailable, setActionsAvailable] = useState(true);
+  const [actionState, setActionState] = useState('hero');
   const transferFocus = useRef(null);
-  useMotionValueEvent(cut.cta.usable, 'change', usable => {
-    if (!usable) transferFocus.current = document.activeElement?.dataset.heroAction;
-    setActionsAvailable(usable);
+  useMotionValueEvent(cut.actions, 'change', state => {
+    const active = document.activeElement;
+    transferFocus.current = state === 'hero' ? active?.dataset.stickyAction : active?.dataset.heroAction;
+    setActionState(state);
+    onCutHandoff(state === 'handoff');
   });
-  useMotionValueEvent(cut.cta.handoff, 'change', onCutHandoff);
   useLayoutEffect(() => {
-    if (!pinned || actionsAvailable || !transferFocus.current) return;
+    if (!pinned || !transferFocus.current) return;
     const action = transferFocus.current;
     transferFocus.current = null;
-    const target = document.querySelector('[data-sticky-action="' + (action === 'call' ? 'call' : 'book') + '"]');
-    if (target?.offsetWidth) target.focus({ preventScroll: true });
-    else document.querySelector('header a[href*="easyweek"], header button')?.focus({ preventScroll: true });
-  }, [pinned, actionsAvailable]);
+    if (actionState === 'hero') {
+      sectionRef.current.querySelector(`[data-hero-action="${action}"]`)?.focus({ preventScroll: true });
+      return;
+    }
+    const sticky = document.querySelector(`[data-sticky-action="${action === 'call' ? 'call' : 'book'}"]`);
+    const target = [sticky, ...document.querySelectorAll('header [data-header-booking], header button[aria-controls]')]
+      .find(element => element?.offsetWidth && !element.closest('[inert]'));
+    target?.focus({ preventScroll: true });
+  }, [pinned, actionState]);
   const jolt = useSnipJolt(cut.state);
   const cueOpacity = useTransform(cut.aim, [0, CUE_GONE_AT], [1, 0]);
   const skipOpacity = useTransform(cut.split, [0, SKIP_GONE_AT], [1, 0]);
@@ -127,11 +133,11 @@ export default function Hero({ children, ready, tall, onTallChange, onCutHandoff
         frameRef={frameRef}
         cut={pinned ? cut : undefined} jolt={jolt} layers={layers} controls={controls} pinRoom={PIN_ROOM}
         face={<HeroContent {...photos} video={heroVideo} form={bookingEnabled} initial={!ready}
-          parallaxY={pinned ? parallaxY : undefined} cta={pinned ? cut.cta : undefined}
-          actionsAvailable={!pinned || actionsAvailable} />}
+          parallaxY={pinned ? parallaxY : undefined} ctaAway={pinned ? cut.ctaAway : undefined}
+          actionsAvailable={!pinned || actionState === 'hero'} />}
       />
       {!ready && bookingEnabled && <HeroBookingFallback />}
-      {!ready && <HeroPriceFallback />}
+      {!ready && <HeroPriceFallback form={bookingEnabled} />}
       {/* About shares the hero's start and stays pinned for the same scroll distance. */}
       {pinned ? (
         <div data-hero-underlay>

@@ -4,6 +4,8 @@ import { easyweekLink } from './easyweek.js';
 // The only module that knows the Google Apps Script web app (see integrations/google-sheets): bookings,
 // busy slots, prices from the sheet and Google reviews.
 const ENDPOINT = import.meta.env.VITE_BOOKING_ENDPOINT;
+const REVIEWS_ENDPOINT = import.meta.env.VITE_REVIEWS_ENDPOINT || ENDPOINT;
+export const hasPriceFeed = Boolean(ENDPOINT);
 // A production build without the web app cannot take bookings: the section points elsewhere instead of the form.
 // Kept a constant at build time, so a build without the endpoint leaves the form's code out.
 export const bookingEnabled = Boolean(ENDPOINT) || import.meta.env.DEV;
@@ -19,7 +21,7 @@ const FETCH_TIMEOUT_MS = 15_000;
 // Apps Script can cold-start and then wait up to 10 s for its lock.
 const SUBMIT_TIMEOUT_MS = 30_000;
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
-const HH_MM = /^\d{2}:\d{2}$/;
+const HH_MM = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
 
 export class BookingError extends Error {
   constructor(code) {
@@ -50,20 +52,24 @@ async function request(url, init, timeoutMs) {
 }
 
 function toBusyItem(item) {
-  if (!item || !ISO_DATE.test(item.date) || !HH_MM.test(item.time) || typeof item.barber !== 'string') return null;
-  return { date: item.date, time: item.time, blocks: Number(item.blocks) || 1, barber: item.barber };
+  const blocks = Number(item?.blocks ?? 1);
+  if (!item || !ISO_DATE.test(item.date) || !HH_MM.test(item.time) || !item.barber ||
+    typeof item.barber !== 'string' || !Number.isSafeInteger(blocks) || blocks < 1) throw new BookingError('server');
+  return { date: item.date, time: item.time, blocks, barber: item.barber };
 }
 
-function get(action, params = {}) {
-  const url = new URL(ENDPOINT);
-  url.search = new URLSearchParams({ action, ...params }).toString();
-  return request(url, { method: 'GET' }, FETCH_TIMEOUT_MS);
+function get(action, params = {}, endpoint = ENDPOINT) {
+  const url = new URL(endpoint);
+  url.searchParams.set('action', action);
+  for (const [name, value] of Object.entries(params)) url.searchParams.set(name, value);
+  return request(url, { method: 'GET', cache: 'no-store' }, FETCH_TIMEOUT_MS);
 }
 
 export async function fetchBusy({ from, to }) {
   if (!ENDPOINT) return [];
   const json = await get('busy', { from, to });
-  return Array.isArray(json.busy) ? json.busy.map(toBusyItem).filter(Boolean) : [];
+  if (!Array.isArray(json.busy)) throw new BookingError('server');
+  return json.busy.map(toBusyItem);
 }
 
 /** Prices from the "Ціни" sheet: { serviceId: { barberSlug: price } }, or null without an endpoint. */
@@ -95,8 +101,8 @@ function toReview(item) {
 
 /** Google reviews through the web app: { rating, count, url, reviews }, or null without an endpoint. */
 export async function fetchReviews() {
-  if (!ENDPOINT) return null;
-  const json = await get('reviews');
+  if (!REVIEWS_ENDPOINT) return null;
+  const json = await get('reviews', {}, REVIEWS_ENDPOINT);
   const reviews = Array.isArray(json.reviews) ? json.reviews.map(toReview).filter(Boolean) : [];
   const rating = Number(json.rating);
   if (!reviews.length || !(rating > 0)) return null;

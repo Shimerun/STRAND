@@ -48,7 +48,7 @@ export function GoogleReview({ review, placeUrl }) {
         </span>
       </figcaption>
       <blockquote className="mt-4 flex-1 leading-relaxed [overflow-wrap:anywhere]">
-        <p className="line-clamp-[8]">{review.text}</p>
+        <p className="whitespace-pre-line">{review.text}</p>
       </blockquote>
       <p className="mt-5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-concrete">
         {review.translated && <span>{translated}</span>}

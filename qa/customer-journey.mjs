@@ -5,6 +5,7 @@ import easyweekPrices from '../src/data/easyweek-prices.json' with { type: 'json
 import { easyweekLink } from '../src/lib/easyweek.js';
 import { formatDuration, formatPriceRange, formatServicePrice } from '../src/lib/format.js';
 import { applyPrices } from '../src/lib/pricing.js';
+import { isolate } from './refinement-fixtures.mjs';
 
 applyPrices(easyweekPrices);
 
@@ -12,9 +13,42 @@ applyPrices(easyweekPrices);
 const require = createRequire(import.meta.url);
 const { chromium, webkit, devices } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const base = new URL(process.argv[2] || 'http://127.0.0.1:4173/');
+const buildFixture = process.env.STRAND_BUILD_FIXTURE;
 assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));
 const normalize = value => value.replace(/\s+/g, ' ').trim();
 const includes = (text, value) => assert.ok(normalize(text).toLowerCase().includes(normalize(value).toLowerCase()), JSON.stringify({ text, value }));
+
+async function checkWidget(page) {
+  const provider = new URL(site.booking.externalUrl).origin;
+  const isEasyWeek = url => url.origin === provider;
+  const requests = [];
+  await page.route(isEasyWeek, route => {
+    requests.push(route.request().url());
+    return route.fulfill({ contentType: 'text/html', body: '<!doctype html><h1>EasyWeek</h1>' });
+  });
+  await page.goto(base.href);
+  await page.locator('header').waitFor();
+  assert.deepEqual(requests, [], 'EasyWeek stays unloaded until a booking action');
+
+  const row = page.locator('#services details').filter({ has: page.getByText(site.services.find(service => service.id === 'haircut').name, { exact: true }) });
+  const summary = row.locator('summary');
+  await summary.click();
+  const url = easyweekLink('oleh-dok', 'haircut').url;
+  const offer = row.getByRole('link').filter({ hasText: site.team.find(member => member.slug === 'oleh-dok').name });
+  await offer.click();
+  const dialog = page.getByRole('dialog', { name: site.ui.form.title });
+  await dialog.frameLocator('iframe').getByRole('heading', { name: 'EasyWeek' }).waitFor();
+  const expected = new URL(url);
+  expected.searchParams.set('ref', 'embed_widget');
+  assert.deepEqual(requests, [expected.href]);
+  assert.equal(await dialog.getByRole('link', { name: site.ui.bookingWidget.openDirect }).getAttribute('href'), url);
+  assert.equal(page.url(), base.href);
+  await page.keyboard.press('Escape');
+  await dialog.waitFor({ state: 'detached' });
+  assert.ok(await offer.evaluate(el => el === document.activeElement));
+  await summary.click();
+  await page.unroute(isEasyWeek);
+}
 
 async function checkPrices(page) {
   for (const service of site.services) {
@@ -69,6 +103,7 @@ async function checkFallback(page) {
   await page.goto(base.href);
   assert.equal(await page.locator('[data-hero-action=call]').getAttribute('href'), 'tel:' + site.phone);
   assert.equal(await page.locator('[data-hero-action=book]').getAttribute('href'), site.booking.externalUrl);
+  assert.equal(await page.locator('[data-hero-action=book]').getAttribute('target'), null);
   await page.locator('[data-hero-action=services]').tap();
   for (const [index, service] of site.services.entries()) {
     const row = page.locator('#services details').nth(index);
@@ -81,19 +116,19 @@ async function checkFallback(page) {
 }
 
 for (const engine of [chromium, webkit]) {
-  const browser = await engine.launch(engine === chromium ? { channel: 'chrome' } : {});
+  const browser = await engine.launch(engine === chromium ? { channel: 'chrome' } : { executablePath: process.env.STRAND_WEBKIT });
   try {
     const context = await browser.newContext({
       ...devices[engine === chromium ? 'Pixel 7' : 'iPhone 13'], viewport: { width: 390, height: 844 },
     });
+    if (buildFixture) await isolate(context, base, buildFixture, true);
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
-    await page.goto(base.href);
-    await page.locator('header').waitFor();
+    await checkWidget(page);
     await checkPrices(page);
     await checkPortfolio(page);
     await checkFallback(page);
-    console.log(engine.name(), browser.version(), 'passed catalog, profile, gallery and JS-failure journeys');
+    console.log(engine.name(), browser.version(), 'passed booking widget, catalog, profile, gallery and JS-failure journeys');
   } finally {
     await browser.close();
   }

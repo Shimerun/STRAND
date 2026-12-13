@@ -8,6 +8,7 @@ import Button from '../Button.jsx';
 import Img from '../Img.jsx';
 import OpenBadge from '../OpenBadge.jsx';
 import PhoneIcon from '../PhoneIcon.jsx';
+import { useOpenEasyWeek } from '../booking/EasyWeekWidget.jsx';
 import HeroLayout, { HERO_DESKTOP_MEDIA, HERO_PHOTO, portraitSources } from './HeroLayout.js';
 
 const SERVICES_ID = 'services';
@@ -31,10 +32,12 @@ export function HeroBookingFallback() {
   );
 }
 
-export function HeroPriceFallback({ prices }) {
+export function HeroPriceFallback({ prices, form }) {
+  const notice = site.ui.services.priceNotice[!form && site.booking.externalUrl ? 'easyweek' : 'fallback'];
   return (
     <section id={SERVICES_ID} tabIndex={-1} className="mx-auto hidden max-w-3xl px-5 py-8 target:block">
       <h2>{site.ui.cta.services}</h2>
+      <p className="mt-2 text-sm text-concrete">{notice}</p>
       {site.services.map(service => {
         const row = prices?.[service.id] ?? service.prices;
         return (
@@ -56,9 +59,11 @@ export function HeroPriceFallback({ prices }) {
 }
 
 /** The painted face is shared by the build, hydrated hero and the decorative flap. */
-export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, desktopPhoto, video, form, initial = false, parallaxY, copy = false, cta: cut, actionsAvailable = true }) {
+export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, desktopPhoto, video, form, initial = false, parallaxY, copy = false, ctaAway, actionsAvailable = true }) {
   const { cta, status } = site.ui;
   const external = !form && site.booking.externalUrl;
+  const openEasyWeek = useOpenEasyWeek();
+  const openWidget = external && !copy ? openEasyWeek : undefined;
   const phoneOnly = !form && !external;
   const tabIndex = copy ? -1 : undefined;
   const badge = initial ? (
@@ -84,21 +89,20 @@ export default function HeroContent({ photoUrl, mobilePhotoUrl, smallPhotoUrl, d
       }
     >
       <Button data-hero-action="book" tabIndex={tabIndex} href={form ? '#' + BOOKING_ID : external || PHONE}
-        target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined}
-        magnetic={!initial} onClick={form && !initial ? (event) => followSection(event, BOOKING_ID) : undefined}
+        aria-haspopup={!initial && openWidget ? 'dialog' : undefined}
+        magnetic={!initial} onClick={form && !initial ? (event) => followSection(event, BOOKING_ID) : openWidget}
         track={{ name: phoneOnly ? EVENTS.callClick : EVENTS.bookClick, where: 'hero' }}
-        data-own-cta={(!cut && !copy) || undefined}
-        className={'flex-col !gap-0.5 !py-1 [overflow-wrap:anywhere]' + (cut ? ' relative' : '')}>
+        data-own-cta={(!ctaAway && !copy) || undefined}
+        className={'[overflow-wrap:anywhere]' + (ctaAway ? ' relative' : '')}>
         {phoneOnly ? cta.bookByPhone : cta.book}
-        {external && <span className="text-xs font-medium normal-case tracking-normal">{cta.bookingCue}</span>}
-        {cut && <motion.span ref={cut.ref} aria-hidden="true" data-own-cta style={{ y: cut.away }} className="pointer-events-none absolute inset-0" />}
+        {ctaAway && <motion.span aria-hidden="true" data-own-cta style={{ y: ctaAway }} className="pointer-events-none absolute inset-0" />}
       </Button>
       <div className="flex gap-3">
-        <Button data-hero-action="services" tabIndex={tabIndex} variant="ghost" className="flex-1 !px-3"
+        <Button data-hero-action="services" tabIndex={tabIndex} variant="ghost" className="min-w-0 flex-1 !px-3 [overflow-wrap:anywhere]"
           href={'#' + SERVICES_ID} onClick={initial ? undefined : (event) => followSection(event, SERVICES_ID)}>{cta.services}</Button>
         {!phoneOnly && (
           <Button data-hero-action="call" tabIndex={tabIndex} variant="ghost" aria-label={cta.call}
-            className="w-12 shrink-0 !px-0 lg:hidden" href={PHONE} track={{ name: EVENTS.callClick, where: 'hero' }}>
+            className="w-[48px] shrink-0 !px-0 lg:hidden" href={PHONE} track={{ name: EVENTS.callClick, where: 'hero' }}>
             <PhoneIcon />
           </Button>
         )}

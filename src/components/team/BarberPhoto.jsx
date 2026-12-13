@@ -3,7 +3,7 @@ import { assetUrl } from '../../lib/assetUrl.js';
 import Img from '../Img.jsx';
 import { barberPhoto, initials } from './photo.js';
 
-export default function BarberPhoto({ barber, width = 800, height = 1000, fallbackClassName = '', sizes, ...props }) {
+export default function BarberPhoto({ barber, width = 480, height = 600, fallbackClassName = '', sizes, ...props }) {
   const src = barberPhoto(barber.slug);
   const thumb = site.images.teamThumbs[barber.slug];
   return (

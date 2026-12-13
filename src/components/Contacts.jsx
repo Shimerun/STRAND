@@ -33,7 +33,7 @@ export default function Contacts() {
   const rows = hoursRows(contacts);
 
   return (
-    <Section id="contacts" tone="surface">
+    <Section id="contacts" tone="surface" gutter={false}>
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <div className="min-w-0">
           <SectionTitle>{sections.contacts}</SectionTitle>

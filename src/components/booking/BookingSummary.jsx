@@ -1,5 +1,6 @@
 import { site } from '../../data/site.js';
 import { formatDuration, formatLongDay, formatPrice } from '../../lib/format.js';
+import PriceNotice from '../services/PriceNotice.jsx';
 
 // Live recap of the visit: barber, services, date and time, length and total.
 export default function BookingSummary({ form, className = '' }) {
@@ -40,6 +41,7 @@ export default function BookingSummary({ form, className = '' }) {
           {form.price ? formatPrice(form.price.value, { from: form.price.from }) : summary.empty}
         </span>
       </div>
+      {form.price && <PriceNotice className="mt-2" />}
     </aside>
   );
 }

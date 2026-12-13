@@ -7,11 +7,13 @@ import ArrowIcon from '../ArrowIcon.jsx';
 import BookButton from '../BookButton.jsx';
 import InstagramIcon from '../InstagramIcon.jsx';
 import StarIcon from '../StarIcon.jsx';
+import { useOpenEasyWeek } from '../booking/EasyWeekWidget.jsx';
+import PriceNotice from '../services/PriceNotice.jsx';
 import { initials } from './photo.js';
 import BarberWorks from './BarberWorks.jsx';
 
 const LABEL = 'text-xs font-medium tracking-heading text-concrete';
-const ROW = 'flex w-full items-start justify-between gap-4 py-4 text-left';
+const ROW = 'flex w-full flex-wrap items-start justify-between gap-x-4 gap-y-2 py-4 text-left sm:flex-nowrap';
 
 // "@name" from an Instagram profile URL; null when the URL cannot be read.
 function handleOf(url) {
@@ -31,6 +33,7 @@ function handleOf(url) {
 export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
   const { slug, name, role, rating, instagram } = barber;
   const { cta, team } = site.ui;
+  const openEasyWeek = useOpenEasyWeek();
 
   const bookService = (serviceId) => {
     track(EVENTS.bookClick, { where: 'profile-price', barber: slug, service: serviceId });
@@ -87,6 +90,7 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
 
       <section aria-label={team.prices} className="mt-10">
         <h3 className={LABEL}>{team.prices}</h3>
+        <PriceNotice className="mt-2" />
         {externalBookingUrl && <p className="mt-3 text-xs leading-relaxed text-concrete">{cta.handoff.time}</p>}
         <ul className="mt-3 border-t border-line">
           {servicesFor(slug).map((service) => {
@@ -94,7 +98,7 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
             const handoff = externalBookingUrl && externalChoiceFor(slug, service.id);
             const content = (
               <>
-                <span className="min-w-0">
+                <span className="min-w-0 [overflow-wrap:anywhere]">
                   <span className="block font-bold leading-snug">
                     {bookable && <span className="sr-only">{cta.book}: </span>}
                     {service.name}
@@ -104,10 +108,9 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
                   {/* Only where EasyWeek cannot open on this service: the barber's page there asks for it again. */}
                   {handoff && handoff !== 'time' && <span className="mt-1 block text-xs text-concrete">{cta.handoff[handoff]}</span>}
                 </span>
-                <span className="flex shrink-0 items-center gap-3 font-bold tabular-nums">
+                <span className="ml-auto flex min-w-0 items-center gap-3 text-right font-bold tabular-nums [overflow-wrap:anywhere]">
                   {formatServicePrice(service, slug)}
                   {bookable && <ArrowIcon className="text-concrete transition-[transform,color] duration-150 group-hover:translate-x-1 group-hover:text-text" />}
-                  {externalBookingUrl && <span className="sr-only"> ({cta.newTab})</span>}
                 </span>
               </>
             );
@@ -116,9 +119,11 @@ export default function ProfileDetails({ barber, titleId, monogram, onBook }) {
                 {externalBookingUrl ? (
                   <a
                     href={externalBookingUrlFor(slug, service.id)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => track(EVENTS.bookClick, { where: 'profile-price', barber: slug, service: service.id })}
+                    aria-haspopup={openEasyWeek ? 'dialog' : undefined}
+                    onClick={(event) => {
+                      track(EVENTS.bookClick, { where: 'profile-price', barber: slug, service: service.id });
+                      openEasyWeek?.(event);
+                    }}
                     className={`group ${ROW}`}
                   >
                     {content}

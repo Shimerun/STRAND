@@ -35,7 +35,7 @@ export const site = {
       "liubov-zainchkovska": { haircut: 961325, scissors: 961484, clipper: 961496, beard: 961490, kids: 961502, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
       "liliia-pavlenko": { haircut: 994714, clipper: 994717, beard: 994720, kids: 994723, "gray-head": 961640, "gray-beard": 961700, perm: 961715, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
       "daryna-badio": { haircut: 995008, clipper: 995014, beard: 995017, kids: 995020, "gray-head": 961640, "gray-beard": 961700, "face-care": 961706, "scalp-care": 1012288, "scalp-peeling": 961505, styling: 961703 },
-      "roman-mykhailovskyi": { haircut: 1058261, clipper: 1058267, beard: 1058264, kids: 1058270 },
+      "roman-mykhailovskyi": { haircut: 1058261, clipper: 1058267, beard: 1058264, kids: 1058270, "scalp-peeling": 961505 },
       "dmytro-puhach": { haircut: 1058261, clipper: 1058267, beard: 1058264, kids: 1058270, "scalp-care": 1012288, "scalp-peeling": 961505 }
     },
     // Services offered as extras to the main one in the booking form (ids from `services`, in display order).
@@ -47,6 +47,7 @@ export const site = {
     heroMobile: "/images/strand/hero-portrait-864.webp",
     heroMobileSmall: "/images/strand/hero-portrait-480.webp",
     heroVideo: "/images/strand/hero.mp4",
+    heroVideoAv1: "/images/strand/hero-av1.mp4",
     about: "/images/strand/interior.webp",
     aboutTools: "/images/strand/tools.webp",
     facade: "/images/strand/facade.webp",
@@ -83,8 +84,22 @@ export const site = {
       // TODO: "scalp-care" (Nevitaly) has no photo yet
     },
     // Barber portraits by slug, 4:5. Only the ones that exist: a barber without one shows initials, no request.
-    team: { "oleh-dok": "/images/team/oleh-dok.jpg" },
-    teamThumbs: { "oleh-dok": { src: "/images/team/oleh-dok-768.webp", width: 768, fullWidth: 1440 } },
+    team: {
+      "oleh-dok": "/images/team/oleh-dok-portrait.webp",
+      "liubov-zainchkovska": "/images/team/liubov-zainchkovska.webp",
+      "liliia-pavlenko": "/images/team/liliia-pavlenko.webp",
+      "daryna-badio": "/images/team/daryna-badio.webp",
+      "roman-mykhailovskyi": "/images/team/roman-mykhailovskyi.webp",
+      "dmytro-puhach": "/images/team/dmytro-puhach.webp"
+    },
+    teamThumbs: {
+      "oleh-dok": { src: "/images/team/oleh-dok-168.webp", width: 168, fullWidth: 480 },
+      "liubov-zainchkovska": { src: "/images/team/liubov-zainchkovska-168.webp", width: 168, fullWidth: 480 },
+      "liliia-pavlenko": { src: "/images/team/liliia-pavlenko-168.webp", width: 168, fullWidth: 480 },
+      "daryna-badio": { src: "/images/team/daryna-badio-168.webp", width: 168, fullWidth: 480 },
+      "roman-mykhailovskyi": { src: "/images/team/roman-mykhailovskyi-168.webp", width: 168, fullWidth: 480 },
+      "dmytro-puhach": { src: "/images/team/dmytro-puhach-168.webp", width: 168, fullWidth: 480 }
+    },
     favicon: "/images/favicon.webp" // LOGO.webp at 192px
   },
   seo: {
@@ -98,15 +113,15 @@ export const site = {
   ],
   // featured: shown as a large card in Services (the cuts); the rest make up the compact price menu below them.
   services: [
-    { id: "haircut", featured: true, name: "Стрижка", durationMin: 60, description: "Класична чоловіча стрижка: верх опрацьовується ножицями, боки та потилиця — машинкою. Точність, акуратність і сучасний вигляд.",
+    { id: "haircut", featured: true, name: "Стрижка", durationMin: 60, description: "Класична чоловіча стрижка. Волосся зверху підстригаємо ножицями, боки й потилицю — машинкою.",
       prices: { "oleh-dok": 900, "liubov-zainchkovska": 1200, "liliia-pavlenko": 900, "daryna-badio": 650, "roman-mykhailovskyi": 400, "dmytro-puhach": 400 } },
-    { id: "scissors", featured: true, name: "Стрижка ножицями", durationMin: 60, description: "Повне виконання стрижки виключно ножицями, без використання машинки.",
+    { id: "scissors", featured: true, name: "Стрижка ножицями", durationMin: 60, description: "Підстригаємо все волосся ножицями.",
       prices: { "oleh-dok": 1000, "liubov-zainchkovska": 1300 } },
-    { id: "clipper", featured: true, name: "Коротка стрижка під насадку", durationMin: 60, description: "Стрижка машинкою з однією або кількома насадками. Для тих, хто цінує практичність, акуратність і мінімум догляду.",
+    { id: "clipper", featured: true, name: "Коротка стрижка під насадку", durationMin: 60, description: "Коротка стрижка машинкою з однією або кількома насадками.",
       prices: { "oleh-dok": 800, "liubov-zainchkovska": 1000, "liliia-pavlenko": 800, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
     { id: "beard", featured: true, name: "Стрижка бороди", durationMin: 60, description: "Моделювання бороди з урахуванням рис обличчя: розпарювання гарячими рушниками, підрівнювання довжини, гоління лезом для чітких контурів.",
       prices: { "oleh-dok": 800, "liubov-zainchkovska": 1000, "liliia-pavlenko": 800, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
-    { id: "kids", featured: true, name: "Дитяча стрижка", durationMin: 60, note: "Для дітей від 5 до 12 років", description: "Стильна та акуратна стрижка для наймолодших клієнтів.",
+    { id: "kids", featured: true, name: "Дитяча стрижка", durationMin: 60, note: "Для дітей від 5 до 12 років", description: "Форму й довжину стрижки можна обговорити з майстром.",
       prices: { "oleh-dok": 800, "liubov-zainchkovska": 1100, "liliia-pavlenko": 800, "daryna-badio": 600, "roman-mykhailovskyi": 350, "dmytro-puhach": 350 } },
     { id: "gray-head", name: "Камуфляж сивини голови", durationMin: 60, description: "Делікатне тонування, яке природно маскує сивину без ефекту фарбованого волосся.",
       prices: { "oleh-dok": 600, "liubov-zainchkovska": 600, "liliia-pavlenko": 600, "daryna-badio": 600 } },
@@ -119,7 +134,7 @@ export const site = {
     { id: "scalp-care", name: "Догляд за шкірою голови Nevitaly", durationMin: 15, description: "Професійний догляд для глибокого очищення, відновлення та оздоровлення шкіри голови.",
       prices: { "oleh-dok": 350, "liubov-zainchkovska": 350, "liliia-pavlenko": 350, "daryna-badio": 350, "dmytro-puhach": 350 } },
     { id: "scalp-peeling", name: "Пілінг шкіри голови Luxina", durationMin: 15, description: "Професійна процедура глибокого очищення шкіри голови.",
-      prices: { "oleh-dok": 150, "liubov-zainchkovska": 150, "liliia-pavlenko": 150, "daryna-badio": 150, "dmytro-puhach": 150 } },
+      prices: { "oleh-dok": 150, "liubov-zainchkovska": 150, "liliia-pavlenko": 150, "daryna-badio": 150, "roman-mykhailovskyi": 150, "dmytro-puhach": 150 } },
     { id: "styling", name: "Укладання волосся", durationMin: 15, description: "Професійне укладання з використанням преміальних стайлінгових засобів.",
       prices: { "oleh-dok": 150, "liubov-zainchkovska": 150, "liliia-pavlenko": 150, "daryna-badio": 150 } }
   ],
@@ -155,41 +170,64 @@ export const site = {
     { src: "/images/works/work-14.webp", width: 404, height: 333, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 14, Strand" },
     { src: "/images/works/work-15.webp", width: 480, height: 462, barber: "oleh-dok", alt: "Робота барбера Олега Дока, фото 15, Strand" },
   ],
+  googleReviews: [
+    {
+      author: "Natalya Kucheruk", rating: 5, url: "https://maps.app.goo.gl/eeA8DsvBu7vETwUQ9",
+      text: "З Лілею та її професійним підходом ми вже не перший рік і це говорить саме за себе!",
+    },
+    {
+      author: "Сніжана", rating: 5, url: "https://maps.app.goo.gl/v3ay7okW5zZhC31BA",
+      text: "Приємна атмосфера, стильний та затишний простір, де справді комфортно перебувати☺️",
+    },
+    {
+      author: "Назар Ильминский", rating: 5, url: "https://maps.app.goo.gl/HmTtA1UquSEK8V687",
+      text: "Гарний сервіс, привітний адмін.  Майстер, який надав послугу профі, врахував всі мої побажання 🤝🔥🔝",
+    },
+    {
+      author: "Анна Чуріна", rating: 5, url: "https://maps.app.goo.gl/bbCefDVvrUaLoBTS6",
+      text: "Майстри уважні до деталей, працюють якісно й акуратно. Завжди чудовий результат, сервіс і ставлення до клієнтів.",
+    },
+  ],
   // ---- UI copy (every visible string that is not business data) ----
   // Need a new string later? Add it here first, then use it in the component.
   ui: {
     nav: [
       { id: "about", label: "Про нас" },
-      { id: "services", label: "Послуги" },
-      { id: "team", label: "Команда" },
+      { id: "services", label: "Послуги й ціни" },
+      { id: "team", label: "Майстри" },
       { id: "works", label: "Роботи" },
       { id: "reviews", label: "Відгуки" },
       { id: "contacts", label: "Контакти" }
     ],
     cta: {
-      book: "Записатись онлайн",
+      book: "Записатися онлайн",
       bookByPhone: "Запис за телефоном", // the main action while the online form is off (no booking endpoint)
-      bookAgain: "Оформити ще один запис",
-      services: "Послуги та ціни",
-      call: "Подзвонити",
+      bookAgain: "Записатися ще раз",
+      services: "Послуги й ціни",
+      call: "Зателефонувати",
       route: "Маршрут",
       openMap: "Відкрити на карті",
       skip: "Перейти до вмісту",
       skipIntro: "Пропустити анімацію", // jumps past the hero's cut and flight to the section under it
-      bookWithBarber: "Записатись до майстра",
-      bookingCue: "EasyWeek · нова вкладка",
+      bookWithBarber: "Записатися до майстра",
       bookShort: "Запис",
-      newTab: "відкриється EasyWeek у новій вкладці", // screen readers only, after a book button's label
       // What is still to choose once EasyWeek opens (booking.js externalChoiceFor), shown beside price-row links.
       handoff: {
-        time: "Оберіть рядок для запису. Майстер і послуга перейдуть в EasyWeek. Додаткові послуги можна пропустити й перейти до вибору часу.",
-        barber: "Послуга перейде в EasyWeek. Оберіть майстра й час. Додаткові послуги можна пропустити.",
-        service: "У EasyWeek майстер уже обраний — залишиться вибрати послугу й час.",
+        time: "В EasyWeek майстер і послуга вже обрані. Якщо з’являться додаткові послуги, оберіть потрібні або натисніть «Пропустити». Далі оберіть час.",
+        barber: "В EasyWeek послуга вже обрана. Якщо з’являться додаткові послуги, їх можна пропустити. Далі оберіть майстра й час.",
+        service: "В EasyWeek майстер уже обраний. Оберіть послугу, за потреби пропустіть додаткові й виберіть час.",
         all: "У EasyWeek оберете майстра, послугу й час."
       },
       moreWorks: "Більше робіт в Instagram",
       menu: "Меню",
       close: "Закрити"
+    },
+    bookingWidget: {
+      frameTitle: "Онлайн-запис STRAND через EasyWeek",
+      loading: "Завантажуємо EasyWeek…",
+      loadSlow: "EasyWeek ще завантажується. Ви можете відкрити запис напряму.",
+      openDirect: "Відкрити EasyWeek напряму",
+      continue: "Продовжити запис"
     },
     status: { open: "Відчинено до {time}", reopens: "Зачинено · з {time}", closed: "Зараз зачинено" }, // {time}: HH:MM from `hours`
     hero: { subline: "Барбершоп у Житомирі", playVideo: "Відтворити відео", pauseVideo: "Призупинити відео" },
@@ -199,9 +237,34 @@ export const site = {
       aboutTools: "Машинки та інструменти на робочому місці барбера",
       facade: "Фасад барбершопу з вивіскою STRAND",
     },
-    sections: { about: "Про нас", services: "Послуги", team: "Команда", works: "Роботи", reviews: "Відгуки", contacts: "Контакти" },
+    sections: { about: "Про нас", services: "Послуги й ціни", team: "Майстри", works: "Наші роботи", reviews: "Відгуки", faq: "Поширені запитання", contacts: "Контакти" },
     amenities: "Зручності барбершопу",
-    services: { main: "Стрижки та борода", more: "Догляд і колір", priceNote: "Ціна залежить від майстра", from: "від" },
+    services: {
+      main: "Стрижки та борода", more: "Догляд і тонування", priceNote: "Відкрийте послугу, щоб побачити ціни майстрів і записатися.", from: "від",
+      priceNotice: {
+        easyweek: "Підсумкову вартість перевірте в EasyWeek під час запису.",
+        cached: "Показуємо останній збережений прайс. Якщо ціни змінилися, уточніть вартість телефоном.",
+        partial: "Частину цін показуємо за базовим прайсом. Уточніть вартість телефоном.",
+        fallback: "Показуємо орієнтовні ціни. Актуальну вартість можна уточнити телефоном."
+      }
+    },
+    faq: {
+      booking: "Як записатися?",
+      external: "В EasyWeek оберіть майстра, послугу та вільний час. Якщо з’являться додаткові послуги, їх можна пропустити. Також можна записатися телефоном.",
+      form: "Оберіть послугу й час у формі та надішліть заявку. Ми зателефонуємо для підтвердження.",
+      phone: "Зателефонуйте, щоб обрати послугу й домовитися про час.",
+      barber: "Як обрати майстра?",
+      barberAnswer: "У профілі майстра є роботи, перелік послуг, тривалість і ціни. Записатися можна одразу з профілю.",
+      price: "Де подивитися вартість і тривалість?",
+      priceAnswer: "Тривалість видно в рядку послуги. Відкрийте рядок, щоб порівняти ціни майстрів. Позначка «від» вказує на мінімальну вартість.",
+      today: "Як дізнатися, чи є місце сьогодні?",
+      todayAnswer: "Перевірте вільний час у відкритому розкладі. Якщо сьогодні зручного часу немає, можна зателефонувати й уточнити.",
+      move: "Як перенести або скасувати запис?",
+      moveAnswer: "Зателефонуйте в барбершоп. Підкажемо, як змінити ваш запис.",
+      kids: "З якого віку можна записати дитину?",
+      perm: "Чи потрібна консультація перед біозавивкою?",
+      location: "Де ви знаходитеся?"
+    },
     units: { min: "хв", hour: "год", currency: "₴" },
     team: { instagram: "Instagram", instagramProfile: "Переглянути Instagram", serviceExamples: "Приклади послуг", prices: "Ціни майстра", rating: "Рейтинг", profile: "Профіль майстра", works: "Роботи майстра" },
     works: { author: "Майстер", openPhoto: "Відкрити фото", prev: "Попереднє фото", next: "Наступне фото", showAll: "Показати всі роботи", collapse: "Згорнути роботи", toGrid: "До сітки" },
@@ -210,6 +273,9 @@ export const site = {
       count: ["відгук", "відгуки", "відгуків"],
       onGoogle: "у Google",
       googleMaps: "Google Maps", // Google's attribution: keep as is, never translate
+      url: "https://www.google.com/maps/place/Strand+Barbershop/data=!4m4!3m3!1s0x472c6571fd54746b:0xdae5e9097b57c4b!9m1!1b1",
+      all: "Усі відгуки в Google Maps",
+      excerpts: "Вибрані цитати з Google Maps",
       order: "Відгуки з Google Maps, впорядковані за релевантністю. Google не перевіряє відгуки, але видаляє неправдиві.",
       open: "Відкрити в Google Maps",
       translated: "Перекладено Google",
@@ -266,7 +332,7 @@ export const site = {
       success: "Заявку отримано. Зателефонуємо для підтвердження",
       errorText: "Не вдалося надіслати заявку. Зателефонуйте нам:",
       unavailable: "Онлайн-запис тимчасово не працює. Зателефонуйте — запишемо вас на зручний час.",
-      external: "Онлайн-запис працює через нашу сторінку в EasyWeek: там видно вільний час кожного майстра."
+      external: "В EasyWeek можна обрати майстра, послугу й вільний час."
     }
   }
 };

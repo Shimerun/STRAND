@@ -1,40 +1,57 @@
 import { site } from '../data/site.js';
 
 const servicesById = new Map(site.services.map((service) => [service.id, service]));
+const fallbackPrices = new Map(site.services.map(({ id, prices }) => [id, prices]));
+const slugs = new Set(site.team.map(({ slug }) => slug));
 const MAX_PRICE = 100_000;
 
 // Live prices: applyPrices swaps service.prices in place (every holder of a service object sees it) and bumps
 // a version that components subscribe to (lib/livePrices.js) so they re-render.
 let version = 0;
+let status = 'fallback';
 const listeners = new Set();
 
 export const pricesVersion = () => version;
+export const priceStatus = () => status;
 
 export function subscribePrices(listener) {
   listeners.add(listener);
   return () => listeners.delete(listener);
 }
 
-/**
- * Takes { serviceId: { barberSlug: price } }. Unknown services and barbers and prices that
- * are not positive numbers are ignored; a service left with no valid price keeps the prices from site.js.
- */
-export function applyPrices(table) {
-  if (!table || typeof table !== 'object') return;
-  const slugs = new Set(site.team.map(({ slug }) => slug));
-  let changed = false;
-  site.services.forEach((service) => {
-    const row = table[service.id];
-    if (!row || typeof row !== 'object') return;
+const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+
+export function normalizePrices(table) {
+  if (!isRecord(table)) return null;
+  const normalized = {};
+  for (const { id } of site.services) {
+    const row = table[id];
+    if (!isRecord(row)) continue;
     const prices = {};
-    Object.entries(row).forEach(([slug, value]) => {
+    for (const [slug, value] of Object.entries(row)) {
+      if (!slugs.has(slug) || (typeof value !== 'number' && typeof value !== 'string')) continue;
       const price = Number(value);
-      if (slugs.has(slug) && Number.isFinite(price) && price > 0 && price < MAX_PRICE) prices[slug] = price;
-    });
-    if (Object.keys(prices).length === 0) return;
+      if (Number.isFinite(price) && price > 0 && price < MAX_PRICE) prices[slug] = price;
+    }
+    if (Object.keys(prices).length) normalized[id] = prices;
+  }
+  return Object.keys(normalized).length ? normalized : null;
+}
+
+// Each response replaces the previous snapshot. As in Apps Script, a missing or empty row uses
+// the original tariff, while a missing barber in a populated row means they no longer offer it.
+export function applyPrices(table, source = 'live') {
+  const normalized = normalizePrices(table);
+  const nextStatus = !normalized ? 'fallback' : source === 'live' && Object.keys(normalized).length < site.services.length ? 'partial' : source;
+  let changed = nextStatus !== status;
+  status = nextStatus;
+  for (const service of site.services) {
+    const prices = normalized?.[service.id] ?? fallbackPrices.get(service.id);
+    if (Object.keys(prices).length === Object.keys(service.prices).length &&
+      Object.entries(prices).every(([slug, price]) => service.prices[slug] === price)) continue;
     service.prices = prices;
     changed = true;
-  });
+  }
   if (!changed) return;
   version += 1;
   listeners.forEach((listener) => listener());

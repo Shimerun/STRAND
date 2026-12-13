@@ -62,29 +62,31 @@ function BarberPrices({ service }) {
   const { openBooking } = useBooking();
   const barbers = site.team.filter(({ slug }) => offers(service, slug));
   const choices = barbers.map(({ slug }) => externalChoiceFor(slug, service.id));
+  const commonHint = `handoff-${service.id}-barbers`;
   // One note for the list; a row that EasyWeek cannot open with the service chosen says so itself.
   const common = choices.includes('time') ? 'time' : choices[0];
   return (
     <>
-      <Handoff choice={common} className="mt-3" />
+      <Handoff id={commonHint} choice={common} className="mt-3" />
       <ul className="mt-4 border-t border-line">
         {barbers.map(({ slug, name }, index) => (
           <li key={slug} className="border-b border-line">
             <BookButton
               variant="link"
-              className="w-full flex-wrap !justify-between gap-y-1 !normal-case !tracking-normal lg:flex-nowrap"
+              className="w-full flex-wrap !justify-between gap-y-1 !normal-case !tracking-normal hover:bg-surface motion-reduce:transition-none"
               label={<span className="min-w-0 text-left [overflow-wrap:anywhere]"><span className="sr-only">{site.ui.cta.book}: </span>{name}</span>}
               barber={slug}
               service={service.id}
+              aria-describedby={externalBookingUrl ? choices[index] === common ? commonHint : `${commonHint}-${slug}` : undefined}
               track={{ where: 'price-menu', service: service.id, barber: slug }}
               onClick={() => openBooking({ service: service.id, barber: slug })}
             >
-              <span className="ml-auto flex max-w-full items-center gap-3 tabular-nums [overflow-wrap:anywhere]">
-                {formatPrice(service.prices[slug], { from: service.from })}
-                <ArrowIcon className="text-concrete transition-[transform,color] duration-150 group-hover:translate-x-1 group-hover:text-text" />
+              <span className="ml-auto flex max-w-full items-center gap-2 tabular-nums">
+                <span className="min-w-0 [overflow-wrap:anywhere]">{formatPrice(service.prices[slug], { from: service.from })}</span>
+                <ArrowIcon className="shrink-0 text-accent-light transition-transform duration-150 motion-safe:group-hover:translate-x-1" />
               </span>
             </BookButton>
-            {choices[index] !== common && <Handoff choice={choices[index]} className="-mt-2 pb-3" />}
+            {choices[index] !== common && <Handoff id={`${commonHint}-${slug}`} choice={choices[index]} className="-mt-2 pb-3" />}
           </li>
         ))}
       </ul>
@@ -96,6 +98,7 @@ function PriceRow({ service }) {
   // The summary and description are present immediately. Mount the booking controls once it opens.
   const [restored] = useState(() => history.state?.openService === service.id);
   const [visited, setVisited] = useState(restored);
+  const serviceOnly = externalBookingUrl ? externalChoiceFor(null, service.id) === 'barber' : new Set(Object.values(service.prices)).size === 1;
   return (
     <li className="break-inside-avoid border-b border-line">
       <details open={restored} name={GROUP} className="group/row" onToggle={(event) => {
@@ -113,16 +116,16 @@ function PriceRow({ service }) {
             {/* Age limits and the consultation stay on the row itself, not behind the fold. */}
             {service.note && <span className="mt-1 block text-sm text-accent-light">{service.note}</span>}
           </span>
-          <span className="flex max-w-full shrink-0 items-center gap-4">
+          <span className="ml-auto flex max-w-full items-center justify-end gap-3 text-right">
             <span className="min-w-0 font-bold tabular-nums [overflow-wrap:anywhere]">{formatPriceRange(service.prices, { from: service.from === true })}</span>
             <PlusIcon />
           </span>
         </summary>
-        <div className="pb-5 pr-7">
+        <div className="pb-5 pr-2 sm:pr-5">
           <p className="max-w-prose text-sm leading-relaxed text-concrete [overflow-wrap:anywhere]">{service.description}</p>
           {visited && <>
             <BarberPrices service={service} />
-            {new Set(Object.values(service.prices)).size === 1 && <BookLink service={service} />}
+            {serviceOnly && <BookLink service={service} />}
           </>}
         </div>
       </details>

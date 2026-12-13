@@ -10,6 +10,6 @@ export function initialHero(photos, form) {
   const prices = !form && site.booking.externalUrl ? easyweekPrices : undefined;
   return renderToString(el('main', { id: MAIN_ID, tabIndex: -1, 'data-initial-hero': '' },
     el('div', { className: 'relative' }, el(HeroFrame, { face: el(HeroContent, { ...photos, form, initial: true }) }),
-      form ? el(HeroBookingFallback) : null, el(HeroPriceFallback, { prices })),
+      form ? el(HeroBookingFallback) : null, el(HeroPriceFallback, { prices, form })),
   ));
 }

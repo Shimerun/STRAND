@@ -67,13 +67,17 @@
 
 /* The system cursor goes away only once Cursor.jsx has mounted and set the class. */
 @media (hover: hover) and (pointer: fine) {
-  html.has-custom-cursor,
-  html.has-custom-cursor * {
+  html.has-custom-cursor:not(:has(.easyweek-dialog[open])),
+  html.has-custom-cursor:not(:has(.easyweek-dialog[open])) * {
     cursor: none !important;
   }
 
   html.has-custom-cursor :is(input:not([type='radio'], [type='checkbox']), textarea, [contenteditable='true']) {
     cursor: auto !important;
+  }
+
+  html:has(.easyweek-dialog[open]) .cursor {
+    visibility: hidden;
   }
 }
 

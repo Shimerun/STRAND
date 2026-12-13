@@ -22,10 +22,11 @@
  *
  * ВІДГУКИ GOOGLE:
  *  8) Google Cloud Console → увімкніть «Places API (New)» → створіть ключ API (обмежте його цим API).
- *  9) Знайдіть Place ID барбершопу: https://developers.google.com/maps/documentation/places/web-service/place-id
+ *  9) Place ID STRAND у Житомирі: ChIJa3RU_XFlLEcRS3y1l5Berg0.
  * 10) Apps Script → Налаштування проєкту → Властивості скрипта: PLACES_API_KEY = ключ, PLACE_ID = Place ID.
  * 11) Виконайте будь-яку функцію ще раз і дозвольте доступ до зовнішніх запитів, потім — нова версія розгортання.
- *     Без ключа сайт показує відгуки з src/data/site.js.
+ * 12) Для EasyWeek додайте URL веб-застосунку у VITE_REVIEWS_ENDPOINT. Для внутрішньої форми сайт може
+ *     використати VITE_BOOKING_ENDPOINT. Без підключення сайт показує вибрані цитати з посиланнями на оригінали.
  *
  * ЯК ЦЕ ПРАЦЮЄ:
  *  • Нова заявка додається рядком у «Записи» зі статусом «нова».
@@ -85,7 +86,7 @@ const INITIAL_PRICES = [
   ['perm', 'Біозавивка', '', 3000, 3000, '', '', ''],
   ['face-care', 'Догляд за обличчям Mr.Scrubber', 600, 600, 600, 600, '', ''],
   ['scalp-care', 'Догляд за шкірою голови Nevitaly', 350, 350, 350, 350, '', 350],
-  ['scalp-peeling', 'Пілінг шкіри голови Luxina', 150, 150, 150, 150, '', 150],
+  ['scalp-peeling', 'Пілінг шкіри голови Luxina', 150, 150, 150, 150, 150, 150],
   ['styling', 'Укладання волосся', 150, 150, 150, 150, '', ''],
 ];
 const MAX_PRICE = 100000;
@@ -157,7 +158,7 @@ function catalog_() {
 // Ключ і Place ID — у Властивостях скрипта (Налаштування проєкту → Властивості скрипта):
 //   PLACES_API_KEY — ключ API з увімкненим «Places API (New)»;
 //   PLACE_ID — ідентифікатор барбершопу в Google Maps.
-const PLACES_FIELDS = 'rating,userRatingCount,reviews,googleMapsUri';
+const PLACES_FIELDS = 'rating,userRatingCount,reviews,googleMapsUri,googleMapsLinks.reviewsUri';
 
 function reviews_() {
   const props = PropertiesService.getScriptProperties();
@@ -186,7 +187,8 @@ function reviews_() {
       url: r.googleMapsUri || '',
     };
   });
-  return json_({ ok: true, rating: place.rating || 0, count: place.userRatingCount || 0, url: place.googleMapsUri || '', reviews: reviews });
+  const links = place.googleMapsLinks || {};
+  return json_({ ok: true, rating: place.rating || 0, count: place.userRatingCount || 0, url: links.reviewsUri || place.googleMapsUri || '', reviews: reviews });
 }
 
 /* ---------- HTTP ---------- */

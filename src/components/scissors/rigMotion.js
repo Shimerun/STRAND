@@ -30,14 +30,14 @@ function readTrack({ heroHeight, cutPin, endTop, pageHeight, viewHeight: viewpor
  * Hero pose for a layer of `screen` size: centre and long axis in CSS px, rotation as Euler radians
  * (z = tilt in the screen plane, y = yaw, x = pitch). unit: px per world unit; length: long axis in world units.
  * idle: 0..1, how much of the float and sway plays. band: the free band under the headline ({ top, bottom } px),
- * where a phone too short for the usual pose lays the shears (fitHeroPose).
+ * where fitHeroPose places the mobile shears alongside the portrait.
  */
 export function heroPose(screen, unit, length, time = 0, idle = 1, band = null) {
   const hero = heroPoseFor(screen);
   const fit = fitHeroPose(hero, screen, hero.scale * length * unit, band);
   const y = fit ? fit.y : screen.height / 2 - hero.y * screen.height;
   return {
-    x: screen.width / 2 + hero.x * screen.width,
+    x: fit?.x ?? screen.width * (0.5 + hero.x),
     y: y - idle * FLOAT.amp * unit * Math.sin(TAU * FLOAT.hz * time),
     length: (fit?.scale ?? hero.scale) * length * unit,
     rotation: { x: 0, y: hero.yaw + idle * SWAY.amp * Math.sin(TAU * SWAY.hz * time), z: fit?.tilt ?? hero.tilt },

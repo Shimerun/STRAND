@@ -1,19 +1,23 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
+import { isolate } from './refinement-fixtures.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium, webkit } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const url = new URL(process.argv[2] ?? 'http://127.0.0.1:4173/');
+const buildFixture = process.env.STRAND_BUILD_FIXTURE;
 assert.ok(['localhost', '127.0.0.1'].includes(url.hostname));
 const playing = () => {
   const video = document.querySelector('#top video');
   return video && !video.paused && video.readyState >= 2;
 };
 
-for (const engine of [chromium, webkit]) {
-  const browser = await engine.launch(engine === chromium ? { channel: 'chrome' } : {});
+for (const engine of [chromium, webkit].filter(engine => !process.env.STRAND_VIDEO_ENGINE || engine.name() === process.env.STRAND_VIDEO_ENGINE)) {
+  const browser = await engine.launch(engine === chromium ? { channel: 'chrome' } : { executablePath: process.env.STRAND_WEBKIT });
   try {
-    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    if (buildFixture) await isolate(context, url, buildFixture, true);
+    const page = await context.newPage();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(url.href);
@@ -64,17 +68,18 @@ for (const engine of [chromium, webkit]) {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await video.waitFor({ state: 'detached' });
 
-    const fallback = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const fallback = await context.newPage();
     await fallback.addInitScript(() => {
       // WebKit may fetch video outside Playwright's network routes.
+      const brokenSource = 'data:video/mp4;base64,AAAA';
       const observer = new MutationObserver(() => {
         const video = document.querySelector('#top video');
-        if (!video) return;
-        observer.disconnect();
-        video.addEventListener('error', () => { document.documentElement.dataset.videoFailed = ''; }, { once: true });
-        video.src = 'data:video/mp4;base64,AAAA';
+        if (video && video.getAttribute('src') !== brokenSource) video.src = brokenSource;
       });
-      observer.observe(document, { childList: true, subtree: true });
+      document.addEventListener('error', ({ target }) => {
+        if (target.matches?.('#top video')) document.documentElement.dataset.videoFailed = '';
+      }, true);
+      observer.observe(document, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
     });
     await fallback.goto(url.href);
     await fallback.locator('html[data-video-failed]').waitFor({ state: 'attached', timeout: 8000 });

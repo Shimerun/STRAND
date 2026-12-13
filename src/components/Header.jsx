@@ -46,7 +46,7 @@ export default function Header() {
         {cta.skip}
       </a>
       <header
-        className={`safe-area-x fixed inset-x-0 top-0 z-50 h-header border-b pt-[var(--safe-top)] transition-colors duration-300 ${
+        className={`site-header safe-area-x fixed inset-x-0 top-0 z-50 h-header border-b pt-[var(--safe-top)] transition-colors duration-300 ${
           scrolled ? 'border-line bg-bg' : 'border-transparent bg-transparent'
         }`}
       >
@@ -58,7 +58,7 @@ export default function Header() {
             </Intro>
           </a>
 
-          <nav aria-label={cta.menu} className="hidden lg:block">
+          <nav aria-label={cta.menu} className="site-header-desktop">
             <ul className="flex items-center gap-4 xl:gap-7">
               {nav.map(({ id, label }) => (
                 <li key={id}>
@@ -74,8 +74,8 @@ export default function Header() {
             </ul>
           </nav>
 
-          <div className="hidden lg:block">
-            <BookButton track={{ where: 'header' }} className="whitespace-nowrap" />
+          <div className="site-header-booking">
+            <BookButton data-header-booking="" track={{ where: 'header' }} className="whitespace-nowrap" />
           </div>
 
           <button
@@ -85,7 +85,7 @@ export default function Header() {
             aria-expanded={menuOpen}
             aria-controls={MENU_ID}
             onClick={() => setMenuOpen(true)}
-            className="-mr-[12px] flex h-[48px] w-[48px] shrink-0 items-center justify-center rounded lg:hidden"
+            className="site-header-menu -mr-[12px] flex h-[48px] w-[48px] shrink-0 items-center justify-center rounded"
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M3 8h18M3 16h18" stroke="currentColor" strokeWidth="1.5" />

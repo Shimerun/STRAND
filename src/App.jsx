@@ -7,6 +7,7 @@ import About from './components/About.jsx';
 import Booking from './components/booking/Booking.jsx';
 import Contacts from './components/Contacts.jsx';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
+import Faq from './components/Faq.jsx';
 import Footer from './components/Footer.jsx';
 import Header from './components/Header.jsx';
 import Hero from './components/hero/Hero.jsx';
@@ -89,6 +90,7 @@ export default function App() {
             <Reviews />
             <Booking />
             <Contacts />
+            <Faq />
           </>
         )}
       </main>

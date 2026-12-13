@@ -3,7 +3,6 @@ import { site } from '../../data/site.js';
 import { formatRating, pluralUk } from '../../lib/format.js';
 import { headerHeight } from '../../lib/scroll.js';
 import { hoverLift } from '../../lib/motion.js';
-import { MAP_URL } from '../Contacts.jsx';
 import Reveal from '../Reveal.jsx';
 import Section from '../Section.jsx';
 import SectionTitle from '../SectionTitle.jsx';
@@ -14,7 +13,7 @@ import { usePrefersReducedMotion } from '../../lib/useMediaQuery.js';
 
 const MAX_STARS = 5;
 
-// Google's reviews replace the site's short ones and change the section's height, often while the visitor is
+// Live reviews replace the selected quotes and change the section's height, often while the visitor is
 // already further down (at the form, after a link to #booking). Then the page moves by the same amount, so what
 // they are looking at stays put. `ref`: an element inside the section; `content`: what changes its height.
 function useKeepPlace(ref, content) {
@@ -40,6 +39,8 @@ export default function Reviews() {
   useKeepPlace(rootRef, google);
   const { ui } = site;
   const labels = ui.reviews;
+  const reviews = google?.reviews ?? site.googleReviews;
+  const mapsUrl = google?.url ?? labels.url;
   return (
     <Section id="reviews" tone="surface">
       <div ref={rootRef} className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-16">
@@ -61,24 +62,24 @@ export default function Reviews() {
                   {google.count} {pluralUk(google.count, labels.count)} {labels.onGoogle}
                 </p>
               </>}
-              <a href={google?.url ?? MAP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-xs font-bold text-text underline-offset-4 hover:underline">
-                {google ? labels.googleMaps : labels.open}
+              <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm text-text underline underline-offset-4">
+                {google ? <span translate="no" className="whitespace-nowrap">{labels.googleMaps}</span> : labels.all}
               </a>
             </div>
           </Reveal>
         </div>
 
-        {google && <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1">
           <ul className={GOOGLE_LIST}>
-            {google.reviews.map((review, index) => (
+            {reviews.map((review, index) => (
               <Reveal as="li" key={`${review.author}-${index}`} index={index}
                 whileHover={reduce ? undefined : hoverLift} className="w-[85%] shrink-0 snap-start sm:w-[60%] md:w-auto">
-                <GoogleReview review={review} placeUrl={google.url} />
+                <GoogleReview review={review} placeUrl={mapsUrl} />
               </Reveal>
             ))}
           </ul>
-          <p className="mt-6 text-xs leading-relaxed text-concrete">{labels.order}</p>
-        </div>}
+          <p className="mt-6 text-xs leading-relaxed text-concrete">{google ? labels.order : labels.excerpts}</p>
+        </div>
       </div>
     </Section>
   );

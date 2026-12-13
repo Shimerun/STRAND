@@ -45,9 +45,61 @@
   padding-right: var(--safe-right);
 }
 
+html:has(.easyweek-dialog[open]) {
+  overflow: hidden;
+}
+
+.site-header {
+  container: site-header / inline-size;
+}
+
+.site-header-desktop,
+.site-header-booking {
+  display: none;
+}
+
+@container site-header (min-width: 64em) {
+  .site-header-booking {
+    display: block;
+    margin-inline-start: auto;
+  }
+}
+
+@container site-header (min-width: 68em) {
+  .site-header-desktop {
+    display: block;
+  }
+
+  .site-header-booking {
+    margin-inline-start: 0;
+  }
+
+  .site-header-menu {
+    display: none;
+  }
+}
+
 @media (min-width: 1024px) {
   :root {
     --gutter: 96px;
+  }
+}
+
+.hero-photo-shade {
+  @apply absolute inset-0 bg-gradient-to-b from-bg/80 via-bg/40 to-bg;
+}
+
+@media (orientation: portrait) and (max-height: 767px) {
+  .hero-photo-shade {
+    @apply via-bg/[.55] to-bg;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-photo-shade {
+    background-image:
+      linear-gradient(90deg, theme('colors.bg / 54%') 37%, theme('colors.bg / 30%') 50%, transparent 74%),
+      linear-gradient(180deg, theme('colors.bg / 80%'), theme('colors.bg / 19%') 34%, theme('colors.bg / 18%') 60%, theme('colors.bg'));
   }
 }
 

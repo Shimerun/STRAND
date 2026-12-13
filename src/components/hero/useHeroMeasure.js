@@ -2,25 +2,25 @@ import { useLayoutEffect } from 'react';
 import { offsetIn, readPlanes, writePlanes } from './portalPlanes.js';
 
 // CSS overlaps the hero and About. Measure the settled layout before paint for the moving layers.
-export function useHeroMeasure({ sectionRef, frameRef, underlayRef, ctaRef, ready, enabled, onTallChange, width, height, pin, ctaRight, flight, scene }) {
+export function useHeroMeasure({ sectionRef, frameRef, underlayRef, ready, enabled, onTallChange, width, height, pin, actionsRight, flight, scene }) {
   useLayoutEffect(() => {
     if (!ready) return undefined;
     const section = sectionRef.current;
     const frame = frameRef.current;
     const underlay = underlayRef.current;
-    const cta = ctaRef.current;
     const content = frame.querySelector('[data-hero-content]');
     const actions = content.querySelector('[data-hero-actions]');
+    const actionGroups = Array.from(actions.children);
     let measured = '';
     const measure = (entries) => {
       const sectionHeight = section.offsetHeight;
       const frameWidth = frame.offsetWidth;
       const frameHeight = frame.offsetHeight;
-      const ctaEdge = cta ? offsetIn(cta, frame).left + cta.offsetWidth : 0;
+      const right = Math.max(...actionGroups.map(group => offsetIn(group, frame).left + group.offsetWidth));
       const fits = offsetIn(actions, content).top + actions.offsetHeight <= parseFloat(getComputedStyle(content).minHeight) + 1;
       const pinPx = Math.max(sectionHeight - frameHeight, 0);
       const restTop = section.offsetTop + pinPx;
-      const key = `${frameWidth} ${frameHeight} ${sectionHeight} ${restTop} ${ctaEdge} ${fits}`;
+      const key = `${frameWidth} ${frameHeight} ${sectionHeight} ${restTop} ${right} ${fits}`;
       if (key === measured && !entries.some(({ target }) => target === underlay)) return;
       measured = key;
       // Offsets are layout only: the transforms already on the planes never skew them.
@@ -30,7 +30,7 @@ export function useHeroMeasure({ sectionRef, frameRef, underlayRef, ctaRef, read
       width.set(frameWidth);
       height.set(frameHeight);
       pin.set(pinPx);
-      ctaRight.set(ctaEdge);
+      actionsRight.set(right);
       if (!planes) return;
       underlay.dataset.restTop = String(restTop);
       scene.current = planes;
@@ -42,7 +42,7 @@ export function useHeroMeasure({ sectionRef, frameRef, underlayRef, ctaRef, read
     observer.observe(frame);
     observer.observe(actions);
     if (underlay) observer.observe(underlay);
-    if (cta) observer.observe(cta); // its label's width changes once the font is in
+    actionGroups.forEach(group => observer.observe(group)); // inline actions can resize when the font loads
     return () => {
       observer.disconnect();
       if (!underlay) return;
@@ -50,5 +50,5 @@ export function useHeroMeasure({ sectionRef, frameRef, underlayRef, ctaRef, read
       writePlanes(scene.current, null);
       scene.current = null;
     };
-  }, [sectionRef, frameRef, underlayRef, ctaRef, ready, enabled, onTallChange, width, height, pin, ctaRight, flight, scene]);
+  }, [sectionRef, frameRef, underlayRef, ready, enabled, onTallChange, width, height, pin, actionsRight, flight, scene]);
 }

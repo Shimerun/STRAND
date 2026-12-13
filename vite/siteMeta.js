@@ -112,6 +112,7 @@ export default function siteMeta() {
   let baseUrl = '/';
   let logger = null;
   let shell = '';
+  let buildTags = '';
 
   return {
     name: 'site-meta',
@@ -126,10 +127,20 @@ export default function siteMeta() {
         mobilePhotoUrl: site.images.heroMobile && assetUrl(site.images.heroMobile, baseUrl),
       };
       shell = initialHero(photos, Boolean(env.VITE_BOOKING_ENDPOINT) || config.command === 'serve');
+      if (config.command === 'build') {
+        const sha = process.env.GITHUB_SHA;
+        const booking = env.VITE_BOOKING_ENDPOINT ? 'form' : site.booking.externalUrl ? 'easyweek' : 'phone';
+        buildTags = [
+          meta('name', 'strand-build-origin', process.env.GITHUB_ACTIONS === 'true' ? 'github-actions' : 'workspace'),
+          meta('name', 'strand-built-at', new Date().toISOString()),
+          meta('name', 'strand-booking', booking),
+          ...(/^[a-f\d]{40}$/i.test(sha ?? '') ? [meta('name', 'strand-commit', sha)] : []),
+        ].map(tag => `    ${tag}`).join('\n');
+      }
     },
     transformIndexHtml(html) {
       return html
-        .replace(/\s*<\/head>/, `\n${headTags(siteUrl, baseUrl)}\n  </head>`)
+        .replace(/\s*<\/head>/, `\n${headTags(siteUrl, baseUrl)}${buildTags ? `\n${buildTags}` : ''}\n  </head>`)
         .replace('<div id="root"></div>', () => `<div id="root">${shell}</div>`);
     },
     generateBundle() {

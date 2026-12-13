@@ -18,6 +18,7 @@ const Scissors3D = lazy(() =>
 );
 
 const MODE = { webgl: 'webgl', flat: 'flat' };
+const SCROLL_QUIET_MS = 220;
 
 function pickMode() {
   if (navigator.connection?.saveData || isLowEndDevice() || isWebGLOff() || !hasWebGL()) return MODE.flat;
@@ -37,19 +38,41 @@ function MovingScissors() {
   const drawRef = useRef(null);
   const draw = useCallback(() => drawRef.current?.(), []);
   const controls = { ...useScissorsSignals(draw, poseRef), step, poseRef, drawRef };
-  // The poster follows the first scroll while the renderer starts in the background.
+  // The poster follows the first swipe. Start renderer evaluation only after that swipe settles.
   useEffect(() => {
     let idle = 0;
     let timer = 0;
-    const choose = () => setMode(pickMode());
+    let lastScroll = -Infinity;
+    let scheduled = false;
+    let finished = false;
+    const markScroll = () => { lastScroll = performance.now(); };
+    const choose = () => {
+      if (finished || document.hidden) return;
+      const wait = SCROLL_QUIET_MS - (performance.now() - lastScroll);
+      if (wait > 0) {
+        clearTimeout(timer);
+        timer = window.setTimeout(choose, wait);
+        return;
+      }
+      finished = true;
+      window.removeEventListener('scroll', markScroll);
+      document.removeEventListener('visibilitychange', onVisibility);
+      setMode(pickMode());
+    };
+    const onVisibility = () => { if (scheduled && !document.hidden) choose(); };
     const whenIdle = () => {
+      scheduled = true;
       if ('requestIdleCallback' in window) idle = window.requestIdleCallback(choose, { timeout: 2000 });
       else timer = window.setTimeout(choose, 200);
     };
+    window.addEventListener('scroll', markScroll, { passive: true });
+    document.addEventListener('visibilitychange', onVisibility);
     if (document.readyState === 'complete') whenIdle();
     else window.addEventListener('load', whenIdle, { once: true });
     return () => {
       window.removeEventListener('load', whenIdle);
+      window.removeEventListener('scroll', markScroll);
+      document.removeEventListener('visibilitychange', onVisibility);
       if (idle) window.cancelIdleCallback(idle);
       window.clearTimeout(timer);
     };
@@ -66,7 +89,7 @@ function MovingScissors() {
     <>
       <CutReveal />
       {mode === MODE.webgl && (
-        <ErrorBoundary fallback={ready ? <ScissorsFallback controls={controls} /> : null}>
+        <ErrorBoundary onError={toFlat}>
           <Suspense fallback={null}>
             <Scissors3D controls={controls} active={ready} onReady={onReady} onLost={toFlat} onSlow={toFlatForSession} />
           </Suspense>

@@ -12,8 +12,6 @@ import PhoneLink from './PhoneLink.jsx';
 import SpinningPole from './SpinningPole.jsx';
 import { usePrefersReducedMotion } from '../lib/useMediaQuery.js';
 
-const DESKTOP_QUERY = '(min-width: 1024px)';
-
 const list = { visible: { transition: { staggerChildren: 0.05, delayChildren: 0.1 } } };
 const item = {
   hidden: { opacity: 0, y: 16 },
@@ -30,12 +28,11 @@ export default function MobileMenu({ id, opener, onClose }) {
   const { nav, cta } = site.ui;
 
   useEffect(() => {
-    const desktop = window.matchMedia(DESKTOP_QUERY);
-    const onChange = (event) => event.matches && onClose();
-    desktop.addEventListener('change', onChange);
-    if (desktop.matches) onClose();
-    return () => desktop.removeEventListener('change', onChange);
-  }, [onClose]);
+    if (!opener) return undefined;
+    const observer = new ResizeObserver(() => { if (!opener.getClientRects().length) onClose(); });
+    observer.observe(opener);
+    return () => observer.disconnect();
+  }, [onClose, opener]);
 
   // Scroll must be unlocked before scrolling: a stopped Lenis ignores scrollTo. The section takes focus once the menu
   // has gone and the page behind it is no longer inert (useDialog).
@@ -55,7 +52,7 @@ export default function MobileMenu({ id, opener, onClose }) {
       aria-label={cta.menu}
       data-lenis-prevent
       onKeyDown={onKeyDown}
-      className="safe-area-x fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-bg lg:hidden"
+      className="safe-area-x fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-bg"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}

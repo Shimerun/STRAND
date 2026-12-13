@@ -1,0 +1,12 @@
+chromium 158.0.8127.108 loop, scroll, manual pause, reduced motion and video fallback passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 12000ms exceeded.
+    at D:\Projects\STRAND\qa\hero-video.mjs:25:16 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.16.0

@@ -29,8 +29,7 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, ready, enabled, on
   const width = useMotionValue(0);
   const height = useMotionValue(0);
   const pin = useMotionValue(0);
-  const ctaRef = useRef(null); // the booking button's stand-in (HeroContent)
-  const ctaRight = useMotionValue(0);
+  const actionsRight = useMotionValue(0);
   const scene = useRef(null); // the planes of the section under the cut (portalPlanes.js)
   const progress = useTransform([scrollY, pin], ([y, p]) => (p > 0 ? clamp01(y / p) : 0));
   const phases = useTransform(progress, (value) => heroCutPhases(value, 1));
@@ -40,14 +39,15 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, ready, enabled, on
   const flight = useTransform([scrollY, pin, camera, height], ([y, p, c, h]) => (p > 0 && y < p ? { c, rise: riseAt(p - y, PORTAL.rise * h) } : null));
   useMotionValueEvent(flight, 'change', (state) => writePlanes(scene.current, state));
 
-  useHeroMeasure({ sectionRef, frameRef, underlayRef, ctaRef, ready, enabled, onTallChange, width, height, pin, ctaRight, flight, scene });
+  useHeroMeasure({ sectionRef, frameRef, underlayRef, ready, enabled, onTallChange, width, height, pin, actionsRight, flight, scene });
 
   const state = useTransform([phases, width, height], ([phase, w, h]) => (w ? cutState(phase.along, w, h) : null));
   const soFar = useTransform([state, width, height], ([s, w, h]) => (s ? cutSoFar(cutGeometry(w, h), s.cutEnd) : null));
-  // The booking button is whole, and can be used, until the cut passes its right edge or the halves part. shortcut:
-  // takes the button to lie below the line, as on every screen that has the mobile bar; test the line's height there
-  // if a layout ever puts it above.
-  const ctaUsable = useTransform([split, soFar, ctaRight], ([s, points, right]) => s === 0 && !(started(points) && points.at(-1).x < right));
+  // All hero actions are below the cut. Switch to the mobile bar before the line divides any action.
+  const actions = useTransform([split, soFar, actionsRight, progress], ([s, points, right, p]) => {
+    if (s === 0 && !(started(points) && points.at(-1).x < right)) return 'hero';
+    return p < 1 ? 'handoff' : 'past';
+  });
   const share = useTransform(state, (s) => s?.share ?? 0);
   const flapEdge = useTransform([soFar, state], ([points, s]) => (started(points) ? wedged(points, s.press) : points));
   const fold = useTransform(share, foldAt);
@@ -65,7 +65,8 @@ export function useHeroCut(sectionRef, frameRef, underlayRef, ready, enabled, on
   return {
     state,
     split,
-    cta: { ref: ctaRef, usable: ctaUsable, handoff: useTransform(progress, p => p > 0.01 && p < 1), away: useTransform(ctaUsable, (usable) => (usable ? 0 : CTA_AWAY)) },
+    actions,
+    ctaAway: useTransform(actions, (value) => (value === 'hero' ? 0 : CTA_AWAY)),
     soFar,
     size: { width, height },
     camera,

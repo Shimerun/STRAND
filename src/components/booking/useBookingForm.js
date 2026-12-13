@@ -22,6 +22,7 @@ export function useBookingForm(availability) {
   const [focusRequest, setFocusRequest] = useState(0);
   const [round, setRound] = useState(0); // bookings started after a ticket
   const formRef = useRef(null);
+  const sending = useRef(false);
 
   const { barber } = selection;
   const service = serviceById(selection.service);
@@ -122,7 +123,7 @@ export function useBookingForm(availability) {
 
   const submit = async (event) => {
     event.preventDefault();
-    if (status === 'sending') return;
+    if (sending.current || status === 'success') return;
 
     const found = validate({ ...values, time, barber, service: service?.id ?? '' });
     setErrors(found);
@@ -133,18 +134,19 @@ export function useBookingForm(availability) {
     const { data, receipt } = bookingRequest({ values, time, barber, service, extras, price });
     const meta = { barber, service: service.id, addons: extras.addons.length };
 
+    sending.current = true;
     setStatus('sending');
     setSlotTaken(false);
-    // The last refresh failed: check the time against a fresh list first (the server checks it again either way).
-    if (availability.state === 'stale') {
-      const fresh = await availability.refetch();
-      if (fresh && !freeIn(fresh).includes(time)) {
-        setStatus('idle');
-        return timeGone();
-      }
-    }
-    track(EVENTS.bookingSubmit, meta);
     try {
+      // The server checks again even when refreshing the previously loaded list fails.
+      if (availability.state === 'stale') {
+        const fresh = await availability.refetch();
+        if (fresh && !freeIn(fresh).includes(time)) {
+          setStatus('idle');
+          return timeGone();
+        }
+      }
+      track(EVENTS.bookingSubmit, meta);
       await submitBooking(data);
       availability.addBusy({ date: data.date, time, blocks: blocksFor(durationMin), barber });
       void availability.refetch();
@@ -159,6 +161,8 @@ export function useBookingForm(availability) {
       setStatus('idle');
       timeGone();
       void availability.refetch();
+    } finally {
+      sending.current = false;
     }
   };
 

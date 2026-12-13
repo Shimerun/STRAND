@@ -9,22 +9,24 @@ const DEG = Math.PI / 180;
 // shears rest above the actions.
 export const HERO = {
   desktop: { x: 0.22, y: 0, scale: 1, tilt: 145 * DEG, yaw: 18 * DEG },
-  mobile: { x: 0, y: -0.04, scale: 0.62, tilt: 145 * DEG, yaw: 18 * DEG },
+  mobile: { x: 0.24, y: -0.04, scale: 0.36, tilt: 145 * DEG, yaw: 18 * DEG },
   landscape: { x: 0.26, y: 0.02, scale: 0.5, tilt: 145 * DEG, yaw: 18 * DEG },
 };
-// A phone in portrait whose headline leaves little room above the address (at 320x568 it wraps to four lines): the
-// shears lie along that free band (heroBand, measured in useScissorsSignals) rather than stand across the letters,
-// as large as fits there but never larger than usual. Where they fit standing (390x844) nothing changes.
-// ring: how far the rings stand out from the long axis, as a share of the length.
-const LYING = { tilt: 100 * DEG, ring: 0.18, margin: 8, side: 24 };
-const extent = (tilt) => Math.abs(Math.cos(tilt)) + LYING.ring * Math.abs(Math.sin(tilt));
-/** null, or { scale, tilt, y (px) } replacing the mobile hero pose's; size: the shears' length in px at hero.scale. */
+// Keep the mobile resting pose beside the portrait and between the headline and address. On short screens the
+// shears lie along that band. Ring is the width beyond the long axis, as a share of the length.
+const FIT = { flatTilt: 100 * DEG, ring: 0.18, margin: 8, side: 24 };
+const verticalExtent = (tilt) => Math.abs(Math.cos(tilt)) + FIT.ring * Math.abs(Math.sin(tilt));
+const horizontalExtent = (tilt) => Math.abs(Math.sin(tilt)) + FIT.ring * Math.abs(Math.cos(tilt));
+
 export function fitHeroPose(hero, screen, size, band) {
   if (hero !== HERO.mobile || !band) return null;
-  const room = band.bottom - band.top - 2 * LYING.margin;
-  if (room <= 0 || size * extent(hero.tilt) <= room) return null;
-  const k = Math.min(1, room / (size * extent(LYING.tilt)), (screen.width - 2 * LYING.side) / (size * Math.abs(Math.sin(LYING.tilt))));
-  return { scale: hero.scale * k, tilt: LYING.tilt, y: (band.top + band.bottom) / 2 };
+  const room = band.bottom - band.top - 2 * FIT.margin;
+  if (room <= 0) return null;
+  const tilt = size * verticalExtent(hero.tilt) <= room ? hero.tilt : FIT.flatTilt;
+  const width = size * horizontalExtent(tilt);
+  const scale = Math.min(1, room / (size * verticalExtent(tilt)), (screen.width - 2 * FIT.side) / width);
+  const rightmost = screen.width - FIT.side - (width * scale) / 2;
+  return { x: Math.min(screen.width * (0.5 + hero.x), rightmost), y: (band.top + band.bottom) / 2, scale: hero.scale * scale, tilt };
 }
 const SHORT_MAX_PX = 500;
 /** The `short` screen in tailwind.config.js: a phone on its side. */
