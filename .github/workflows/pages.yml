@@ -32,6 +32,7 @@ jobs:
     if: github.event_name != 'schedule' || (vars.STRAND_AUTO_SYNC_PRICES == 'true' && vars.VITE_BOOKING_ENDPOINT == '')
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       contents: read
       pages: write
       id-token: write
@@ -68,6 +69,19 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Wait for the Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages"
+          for attempt in {1..8}; do
+            if count=$(gh api "$endpoint" --jq '.total_count') && [[ "$count" -gt 0 ]]; then
+              exit 0
+            fi
+            sleep 4
+          done
+          echo "The github-pages artifact is not visible to GitHub Actions."
+          exit 1
       - name: Deploy to Pages
         id: deployment
         uses: actions/deploy-pages@v4
